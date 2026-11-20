@@ -379,9 +379,13 @@
       place();
     };
 
+    // The picture's pixels (for "On picture") are made ready while the translation is on its way.
+    let opening = null;
     const ask = async (img) => {
       loading();
-      const res = await send({ type: 'ask', img });
+      const asking = send({ type: 'ask', img }); // sent first, so the pixels don't hold it up
+      opening = SnapPixels.open(img).catch(() => null);
+      const res = await asking;
       if (!current || current.card !== card) return; // closed while waiting
       if (!res.ok) return error(res.error, img);
       render(res, img);
@@ -432,7 +436,7 @@
     // The choice is remembered for the next translation.
     const setupViews = async (blocks, img, target, source) => {
       const seg = $('.segmented');
-      const px = await SnapPixels.open(img).catch(() => null);
+      const px = await (opening || SnapPixels.open(img).catch(() => null));
       if (!px || !current || current.card !== card) return;
       seg.hidden = false;
       // Positions the model only guessed would put translations in the wrong places: the list

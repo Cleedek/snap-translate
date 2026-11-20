@@ -26,7 +26,9 @@ function startReaders() {
 }
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
-  if (msg.target !== 'offscreen' || msg.type !== 'ocr') return false;
+  if (msg.target !== 'offscreen') return false;
+  if (msg.type === 'warm') { (readers || startReaders()).catch(() => {}); reply({ ok: true }); return false; }
+  if (msg.type !== 'ocr') return false;
   read(msg.img).then((blocks) => reply({ ok: true, blocks }), (e) => reply({ ok: false, error: String(e && e.message || e) }));
   return true;
 });
@@ -35,16 +37,19 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
 // like the AI translators), so a translation can be painted line by line.
 async function read(img) {
   const [one, two] = await (readers || startReaders());
-  const src = `data:${img.mime};base64,${img.data}`;
-  const bmp = await createImageBitmap(await (await fetch(src)).blob());
+  // The picture's bytes, handed to the reader as they are (a data URL would be decoded again, slowly).
+  const bytes = Uint8Array.from(atob(img.data), (c) => c.charCodeAt(0));
+  const bmp = await createImageBitmap(new Blob([bytes], { type: img.mime }));
   const at = (k) => ({ w: Math.round(bmp.width * k), h: Math.round(bmp.height * k) });
   const pass = async (worker, pic, size) => paragraphs(await worker.recognize(pic, {}, { blocks: true }), size);
   // Two readings at once. The picture as it is, at its own size, reads big lettering best. The
   // other is a copy at twice the size with the background taken out (see cleanCopy): it reads
   // small lettering with its accents ("THÙNG NƯỚC" where the first had "THUNG NUGC"), light text
-  // on dark, and white text on a colour, which the first misses.
+  // on dark, and white text on a colour, which the first misses. The first starts right away,
+  // while the copy is still being made.
+  const first = pass(one, bytes, at(1));
   const clean = await cleanCopy(bmp, at(2));
-  const [found, small] = await Promise.all([pass(one, src, at(1)), pass(two, clean, at(2))]);
+  const [found, small] = await Promise.all([first, pass(two, clean, at(2))]);
   const ratio = bmp.height / bmp.width;
   return regroup(merge(found, small), ratio)
     .flatMap((lines) => flows(lines.map(({ text, box }) => ({ text, box })), ratio).map(blockOf))
@@ -205,44 +210,71 @@ async function cleanCopy(bmp, { w: W, h: H }) {
   g.filter = 'grayscale(1)';
   g.imageSmoothingQuality = 'high';
   g.drawImage(bmp, 0, 0, W, H);
-  const pic = g.getImageData(0, 0, W, H), d = pic.data;
-  const grey = new Uint8ClampedArray(W * H);
+  const d = g.getImageData(0, 0, W, H).data;
+  const grey = new Uint8Array(W * H);
   for (let i = 0; i < W * H; i++) grey[i] = d[i * 4];
   const R = Math.max(8, Math.round(Math.max(W, H) / 110));
-  const brighter = (a, b) => (a > b ? a : b), darker = (a, b) => (a < b ? a : b);
-  const lightGone = spread(spread(grey, W, H, R, darker), W, H, R, brighter);
-  const darkGone = spread(spread(grey, W, H, R, brighter), W, H, R, darker);
+  const lightGone = spread(spread(grey, W, H, R, false), W, H, R, true);
+  const darkGone = spread(spread(grey, W, H, R, true), W, H, R, false);
+  // Grey pixels as they are (PGM): the reader takes them without unpacking a PNG first.
+  const head = new TextEncoder().encode(`P5\n${W} ${H}\n255\n`);
+  const pgm = new Uint8Array(head.length + W * H), out = pgm.subarray(head.length);
+  pgm.set(head);
   // Between dense letters the background looks like thin strokes of the other kind, so each small
   // spot has to say which kind its letters are: those on the side away from the usual brightness
   // around it. The spots overlap, so the choice doesn't jump at the edge of a button.
+  // Counting how many pixels have each brightness gives the darkest, the usual and the brightest without sorting.
+  const counts = new Uint32Array(256);
   for (let ty = 0; ty < H; ty += R) for (let tx = 0; tx < W; tx += R) {
-    const seen = [];
     const top = Math.max(0, ty - R), bottom = Math.min(H, ty + 2 * R), left = Math.max(0, tx - R), right = Math.min(W, tx + 2 * R);
-    for (let y = top; y < bottom; y += 3) for (let x = left; x < right; x += 3) seen.push(grey[y * W + x]);
-    seen.sort((a, b) => a - b);
-    const usual = seen[seen.length >> 1], lightText = usual - seen[0] < seen[seen.length - 1] - usual;
+    counts.fill(0);
+    let n = 0;
+    for (let y = top; y < bottom; y += 3) for (let x = left; x < right; x += 3) { counts[grey[y * W + x]]++; n++; }
+    let lo = 0, hi = 255, usual = 0, need = (n >> 1) + 1;
+    while (!counts[lo]) lo++;
+    while (!counts[hi]) hi--;
+    while ((need -= counts[usual]) > 0) usual++;
+    const lightText = usual - lo < hi - usual;
     for (let y = ty; y < Math.min(H, ty + R); y++) for (let x = tx; x < Math.min(W, tx + R); x++) {
       const i = y * W + x, stroke = lightText ? grey[i] - lightGone[i] : darkGone[i] - grey[i];
       // Stretched: white on orange is only about 60 levels apart.
-      d[i * 4] = d[i * 4 + 1] = d[i * 4 + 2] = Math.max(0, 255 - stroke * 3);
+      out[i] = Math.max(0, 255 - stroke * 3);
     }
   }
-  g.putImageData(pic, 0, 0);
-  return g.canvas.convertToBlob({ type: 'image/png' });
+  return pgm;
 }
 
-// Every pixel takes the brightest (or darkest) value within R pixels, across and then up and down.
-// Running over blocks of the window's size keeps it quick, however wide the window is.
-function spread(src, W, H, R, pick) {
-  const line = (from, get, set, n) => {
-    const size = 2 * R + 1, head = new Uint8Array(n), tail = new Uint8Array(n);
-    for (let i = 0; i < n; i++) head[i] = i % size === 0 ? get(from, i) : pick(head[i - 1], get(from, i));
-    for (let i = n - 1; i >= 0; i--) tail[i] = i === n - 1 || (i + 1) % size === 0 ? get(from, i) : pick(tail[i + 1], get(from, i));
-    for (let i = 0; i < n; i++) set(from, i, i < R ? head[Math.min(n - 1, i + R)] : i + R >= n ? (Math.floor((i - R) / size) === Math.floor((n - 1) / size) ? tail[i - R] : pick(tail[i - R], head[n - 1])) : pick(tail[i - R], head[i + R]));
+// Every pixel takes the brightest (max) or darkest value within R pixels, across and then up and down.
+// Running over blocks of the window's size keeps it quick, however wide the window is. Each row and
+// column is copied into one reused buffer and worked on in place: no function call per pixel.
+function spread(src, W, H, R, max) {
+  const size = 2 * R + 1, most = Math.max(W, H);
+  const head = new Uint8Array(most), tail = new Uint8Array(most), buf = new Uint8Array(most), res = new Uint8Array(most);
+  const line = (n) => {
+    for (let i = 0; i < n; i++) {
+      const v = buf[i], p = head[i - 1];
+      head[i] = i % size === 0 ? v : max ? (p > v ? p : v) : (p < v ? p : v);
+    }
+    for (let i = n - 1; i >= 0; i--) {
+      const v = buf[i], p = tail[i + 1];
+      tail[i] = i === n - 1 || (i + 1) % size === 0 ? v : max ? (p > v ? p : v) : (p < v ? p : v);
+    }
+    const lastBlock = Math.floor((n - 1) / size);
+    for (let i = 0; i < n; i++) {
+      if (i < R) { res[i] = head[Math.min(n - 1, i + R)]; continue; }
+      const a = tail[i - R];
+      if (i + R >= n && Math.floor((i - R) / size) === lastBlock) { res[i] = a; continue; }
+      const b = i + R >= n ? head[n - 1] : head[i + R];
+      res[i] = max ? (a > b ? a : b) : (a < b ? a : b);
+    }
   };
-  const across = new Uint8ClampedArray(W * H), out = new Uint8ClampedArray(W * H);
-  for (let y = 0; y < H; y++) line(y * W, (o, i) => src[o + i], (o, i, v) => { across[o + i] = v; }, W);
-  for (let x = 0; x < W; x++) line(x, (o, i) => across[o + i * W], (o, i, v) => { out[o + i * W] = v; }, H);
+  const across = new Uint8Array(W * H), out = new Uint8Array(W * H);
+  for (let y = 0; y < H; y++) { buf.set(src.subarray(y * W, y * W + W)); line(W); across.set(res.subarray(0, W), y * W); }
+  for (let x = 0; x < W; x++) {
+    for (let y = 0; y < H; y++) buf[y] = across[y * W + x];
+    line(H);
+    for (let y = 0; y < H; y++) out[y * W + x] = res[y];
+  }
   return out;
 }
 

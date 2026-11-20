@@ -39,6 +39,7 @@ chrome.commands.onCommand.addListener((command, tab) => {
 
 // The page script is added only when asked for (activeTab), never to every site.
 async function start(tabId, msg) {
+  warmReader();
   await chrome.scripting.executeScript({ target: { tabId }, files: ['lib/i18n.js', 'lib/theme.js', 'lib/pixels.js', 'lib/typeset.js', 'overlay.js'] });
   await chrome.tabs.sendMessage(tabId, msg);
 }
@@ -192,11 +193,26 @@ const unescapeHtml = (t) => String(t).replace(/\s*<br\s*\/?>\s*/gi, '\n').replac
 // idle minutes, so the text reader doesn't hold memory all day.
 let closeTimer = null;
 
-async function readText(img) {
+async function openReader() {
   if (!(await chrome.offscreen.hasDocument())) {
     await chrome.offscreen.createDocument({ url: 'offscreen.html', reasons: ['WORKERS'], justification: 'Reads text in pictures on this computer.' })
       .catch((e) => { if (!/single offscreen/i.test(e.message)) throw e; }); // two clicks at once
   }
+}
+
+// For Quick, the reader starts while you're still choosing the area, so it's ready when you let go.
+async function warmReader() {
+  try {
+    if ((await snapLoadSettings()).provider !== 'quick') return;
+    await openReader();
+    clearTimeout(closeTimer);
+    closeTimer = setTimeout(() => chrome.offscreen.closeDocument().catch(() => {}), 5 * 60 * 1000);
+    await chrome.runtime.sendMessage({ target: 'offscreen', type: 'warm' });
+  } catch (e) { /* only a head start: reading starts it anyway */ }
+}
+
+async function readText(img) {
+  await openReader();
   clearTimeout(closeTimer);
   const res = await chrome.runtime.sendMessage({ target: 'offscreen', type: 'ocr', img });
   closeTimer = setTimeout(() => chrome.offscreen.closeDocument().catch(() => {}), 5 * 60 * 1000);
