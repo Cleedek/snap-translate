@@ -166,7 +166,10 @@
       return;
     }
     host = document.createElement('snap-translate');
-    host.style.cssText = 'position:absolute;top:0;left:0;width:0;height:0;z-index:2147483647;';
+    // Marked important so the site's CSS can't touch it: Reddit hides every element it doesn't know
+    // (:not(:defined) { visibility: hidden }), which hid the whole picker there.
+    host.style.cssText = ['all:initial', 'display:block', 'visibility:visible', 'position:absolute', 'top:0', 'left:0',
+      'width:0', 'height:0', 'z-index:2147483647'].map((d) => d + ' !important').join(';');
     const root = host.attachShadow({ mode: 'closed' });
     root.innerHTML = `<style>${CSS}</style><div class="ui"></div>`;
     ui = root.querySelector('.ui');
@@ -288,7 +291,7 @@
   async function run(rect) {
     clear();
     // Our own picker and old results must not be in the screenshot.
-    host.style.visibility = 'hidden';
+    host.style.setProperty('visibility', 'hidden', 'important');
     await frames();
     // The screenshot is of the zoomed-in part only, so the area is measured from its corner and
     // the screenshot's width is that part's width (a scrollbar doesn't zoom). Measured from the
@@ -299,7 +302,7 @@
       rect: { x: rect.x - v.offsetLeft, y: rect.y - v.offsetTop, w: rect.w, h: rect.h },
       vw: v.width + (innerWidth - document.documentElement.clientWidth) / v.scale,
     });
-    host.style.visibility = '';
+    host.style.setProperty('visibility', 'visible', 'important');
     // Page position, so the result stays on the picture when the page scrolls.
     const pos = { x: rect.x + scrollX, y: rect.y + scrollY, w: rect.w, h: rect.h };
     const view = show(pos);
