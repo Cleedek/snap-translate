@@ -72,7 +72,7 @@
       h1: 'Text in pictures, <em>translated where it is.</em>',
       s1: 'Right-click a picture or drag over any part of the page. The original text is wiped and the translation set in its place.',
       h2: 'Snap a picture. <em>Read it in your language.</em>',
-      s2: 'Same colour, size and weight as the original, right on the page. Free, no key, the picture stays on your computer.',
+      s2: 'Same colour, size and weight as the original, right on the page. No key needed, and the picture stays on your computer.',
       t3: 'Right-click. Translated.',
       h3: 'Right-click. <em>Translated.</em>',
       s3: 'Pick "Translate picture" on any picture, or drag over menus, posters, memes and video frames.',
@@ -93,11 +93,22 @@
     function sticker(x, y, d) {
       at(`<span>${T.free[0]}<br>${T.free[1]}</span>`, `left:${x}px;top:${y}px;width:${d}px;height:${d}px;font-size:${d * .2}px`, 'abs sticker');
     }
+    // A yellow scalloped badge with the translate glyph, the same family as Subtitle Overlay's tile.
+    function badge(x, y, d, turn = 12) {
+      const n = 14, R = 50, pts = [];
+      for (let i = 0; i <= 360; i += 2) {
+        const a = i * Math.PI / 180, r = R * (0.93 + 0.07 * Math.cos(n * a));
+        pts.push(`${(50 + r * Math.cos(a)).toFixed(2)},${(50 + r * Math.sin(a)).toFixed(2)}`);
+      }
+      at(`<svg width="${d}" height="${d}" viewBox="0 0 100 100"><polygon points="${pts.join(' ')}" fill="#ffd60a"/>
+        <g transform="translate(24 24) scale(2.17)"><path fill="#15121f" d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></g></svg>`,
+        `left:${x}px;top:${y}px;width:${d}px;height:${d}px;transform:rotate(${turn}deg);filter:drop-shadow(0 6px 14px rgb(40 10 80 / .4))`);
+    }
     // The icon's four corner marks around a box.
-    function brackets(x, y, w, h, arm, stroke, color = '#fff') {
+    function brackets(x, y, w, h, arm, stroke, color = '#fff', skipTopRight = false) {
       const s = `width:${arm}px;height:${arm}px;border-color:${color};`;
       at('', `${s}left:${x}px;top:${y}px;border-top-width:${stroke}px;border-left-width:${stroke}px`, 'bracket');
-      at('', `${s}left:${x + w - arm}px;top:${y}px;border-top-width:${stroke}px;border-right-width:${stroke}px`, 'bracket');
+      if (!skipTopRight) at('', `${s}left:${x + w - arm}px;top:${y}px;border-top-width:${stroke}px;border-right-width:${stroke}px`, 'bracket');
       at('', `${s}left:${x + w - arm}px;top:${y + h - arm}px;border-bottom-width:${stroke}px;border-right-width:${stroke}px`, 'bracket');
       at('', `${s}left:${x}px;top:${y + h - arm}px;border-bottom-width:${stroke}px;border-left-width:${stroke}px`, 'bracket');
     }
@@ -144,18 +155,63 @@
       // ---------- 2: the icon's corner marks around the translated poster, on violet ----------
       if (concept === 2) {
         canvas.classList.add('violet');
-        if (tile) {
-          brackets(150, 16, 140, 140, 34, 6);
-          pic(en, { x: 166, y: 32, size: 108 });
-          at(`<div class="title" style="font-size:38px;text-align:center">Snap Translate</div><div class="tagline" style="margin-top:8px;font-size:15px;text-align:center;color:#e9e2ff">${T.tag}</div>`,
-            'left:0;top:178px;width:440px');
+        const v = Number(params.get('v') || 0);
+        // Tile layouts to compare (?v=1…6); v=0 is the centred one (2c).
+        const name2 = (x, y, size, tagSize) => at(`<div class="title" style="font-size:${size}px;line-height:.98">Snap<br>Translate</div><div class="tagline" style="margin-top:10px;font-size:${tagSize}px;color:#e9e2ff">${T.tag}</div>`, `left:${x}px;top:${y}px`);
+        if (tile && v === 1) {          // text left on two lines, poster right, badge on the poster's top-right corner
+          at(ICON(40), 'left:24px;top:40px');
+          name2(24, 100, 40, 14);
+          brackets(210, 34, 212, 212, 40, 6, '#fff', true); // the badge takes the top-right corner
+          pic(en, { x: 226, y: 50, size: 180 });
+          badge(338, 12, 90);
+        } else if (tile && v === 2) {   // same split, badge on the poster's bottom-left corner, between text and picture
+          at(ICON(40), 'left:24px;top:40px');
+          name2(24, 100, 40, 14);
+          brackets(210, 34, 212, 212, 40, 6);
+          pic(en, { x: 226, y: 50, size: 180 });
+          badge(198, 200, 76, -10);
+        } else if (tile && v === 3) {   // like Subtitle Overlay's tile: wide picture, name over its bottom, badge on its corner
+          pic(en, { x: 50, y: -12, size: 340, clip: 'clip-path:inset(26px 0 160px 0 round 12px);' });
+          brackets(36, 2, 368, 180, 32, 5);
+          at(ICON(48), 'left:16px;top:10px');
+          badge(336, -6, 94);
+          at(`<div class="title" style="font-size:40px;text-align:center">Snap Translate</div><div class="tagline" style="margin-top:6px;font-size:15px;text-align:center;color:#e9e2ff">${T.tag}</div>`, 'left:0;top:196px;width:440px');
+        } else if (tile && v === 4) {   // centred, badge pinned on the frame's top-right corner
+          brackets(126, 10, 188, 188, 40, 6);
+          pic(en, { x: 142, y: 26, size: 156 });
+          at(`<div class="title" style="font-size:36px;text-align:center">Snap Translate</div><div class="tagline" style="margin-top:6px;font-size:14px;text-align:center;color:#e9e2ff">${T.tag}</div>`, 'left:0;top:210px;width:440px');
           at(ICON(40), 'left:18px;top:18px');
-          sticker(356, 14, 70);
+          badge(262, -6, 92);
+        } else if (tile && v === 5) {   // mirrored: poster left, text right, badge on the poster's top-left corner
+          brackets(18, 34, 212, 212, 40, 6);
+          pic(en, { x: 34, y: 50, size: 180 });
+          badge(-2, 6, 82, -12);
+          at(ICON(40), 'left:256px;top:40px');
+          name2(256, 100, 40, 14);
+        } else if (tile && v === 6) {   // text left, a big poster bleeding off the right and bottom edges, badge on its corner
+          pic(en, { x: 204, y: 44, size: 270, radius: 14 });
+          brackets(188, 28, 300, 300, 44, 6);
+          badge(150, 4, 88, -10);
+          at(ICON(40), 'left:24px;top:40px');
+          name2(24, 100, 40, 14);
+        } else if (tile) {
+          brackets(126, 10, 188, 188, 40, 6);
+          pic(en, { x: 142, y: 26, size: 156 });
+          at(`<div class="title" style="font-size:36px;text-align:center">Snap Translate</div><div class="tagline" style="margin-top:6px;font-size:14px;text-align:center;color:#e9e2ff">${T.tag}</div>`,
+            'left:0;top:210px;width:440px');
+          at(ICON(40), 'left:18px;top:18px');
+          badge(326, 6, 96);
+        } else if (v === 1) {           // the marquee of tile v1, everything twice as big
+          at(ICON(72), 'left:170px;top:96px');
+          name2(170, 196, 100, 30);
+          brackets(780, 60, 440, 440, 80, 12, '#fff', true);
+          pic(en, { x: 816, y: 96, size: 368 });
+          badge(1048, 24, 184);
         } else {
           marqueeText(2, 128);
           brackets(830, 60, 440, 440, 90, 14);
           pic(en, { x: 870, y: 100, size: 360 });
-          sticker(1228, 34, 110);
+          badge(1170, 30, 130);
         }
       }
 
