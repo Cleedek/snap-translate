@@ -5,7 +5,7 @@
   <!-- A web page with a picture on it, for the store images. Snap Translate's real page script
        (overlay.js with lib/pixels.js and lib/typeset.js) runs here, with stand-ins for chrome.*:
        "capture" crops the picture, "ask" answers with the saved Google Translate result (copy/gt).
-       ?lang=<store language> &pic=poster|menu &view=picture|list &theme=dark|light &rate=10 (the review card) &sister=1 (the Subtitle Overlay card) -->
+       ?lang=<store language> &pic=poster|menu &view=picture|list &theme=dark|light &rate=10 (the review card) &sister=1 (the Subtitle Overlay card) &auto (translate at once) -->
   <base href="../../">
   <title>Snap Translate test page</title>
   <style>
@@ -159,6 +159,8 @@
       await until(() => ui()?.querySelector('.pick'));
     };
     window.ui = ui;
+    // &auto translates the picture as soon as the page is ready (for showing the cards to someone).
+    if (params.has('auto')) translatePicture();
   </script>
 </body>
 </html>

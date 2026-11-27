@@ -198,16 +198,20 @@
     .rate .film.translated .tr { clip-path: inset(0 0 0 0); }
     .rate .film .scan { position: absolute; left: 0; bottom: 8px; height: 42px; width: 2px; background: #a78bfa; box-shadow: 0 0 12px 3px rgb(167 139 250 / .7); opacity: 0; }
     .rate .film.translated .scan { animation: so-scan .9s cubic-bezier(.45, 0, .2, 1) both; }
+    .rate .film.back .scan { animation: so-scan-back .9s cubic-bezier(.45, 0, .2, 1) both; }
     @keyframes so-scan { 0% { opacity: 1; transform: translateX(0); } 90% { opacity: 1; } 100% { opacity: 0; transform: translateX(276px); } }
+    @keyframes so-scan-back { 0% { opacity: 1; transform: translateX(276px); } 90% { opacity: 1; } 100% { opacity: 0; transform: translateX(0); } }
     .rate .film .pair {
       position: absolute; right: 8px; top: 8px; display: inline-flex; align-items: center; gap: 4px; padding-block: 3px; padding-inline: 4px 7px;
       border-radius: 99px; background: rgb(20 20 20 / .82); color: #fff; font-size: 10.5px; font-weight: 600;
-      opacity: 0; transform: translateY(4px); transition: opacity .3s .6s, transform .3s .6s;
     }
     .rate .film .pair svg { flex: none; width: 14px; height: 14px; border-radius: 4px; }
     .rate .film .pair i { color: #c4b5fd; font-style: normal; }
-    .rate .film .pair span { unicode-bidi: isolate; }
-    .rate .film.translated .pair { opacity: 1; transform: none; }
+    .rate .film .pair span { unicode-bidi: isolate; opacity: .5; transition: opacity .4s .45s; }
+    .rate .film:not(.translated) .pair .from, .rate .film.translated .pair .to { opacity: 1; }
+    .rate .film .pair i { display: inline-block; transition: transform .9s cubic-bezier(.45, 0, .2, 1); }
+    .rate .film.translated .pair i { transform: translateX(2px); }
+    .rate .film.back .pair i { transform: translateX(-2px); }
     .rate .film .bar { position: absolute; left: 8px; right: 8px; bottom: 6px; height: 2px; border-radius: 2px; background: rgb(255 255 255 / .3); }
     .rate .film .bar::after { content: ""; position: absolute; inset: 0; width: 53%; border-radius: 2px; background: #fff; animation: so-play 12s linear both; }
     @keyframes so-play { from { width: 47%; } }
@@ -222,7 +226,8 @@
       * { transition: none !important; animation: none !important; }
       .rate .film .orig { clip-path: inset(0 0 0 100%); }
       .rate .film .tr { clip-path: none; }
-      .rate .film .pair { opacity: 1; transform: none; }
+      .rate .film .pair .from { opacity: .5; }
+      .rate .film .pair .to { opacity: 1; }
     }
   `;
 
@@ -715,7 +720,7 @@
         <div class="line orig" lang="${from}">${esc(FILM_FROM[from])}</div>
         <div class="line tr" lang="${lang}" dir="${SnapI18n.dir}">${esc(t('I’m not leaving without you.'))}</div>
         <div class="scan"></div>
-        <div class="pair" dir="${SnapI18n.dir}">${so}<span>${esc(name(from))}</span><i>${SnapI18n.dir === 'rtl' ? '←' : '→'}</i><span>${esc(name(lang))}</span></div>
+        <div class="pair" dir="${SnapI18n.dir}">${so}<span class="from">${esc(name(from))}</span><i>${SnapI18n.dir === 'rtl' ? '←' : '→'}</i><span class="to">${esc(name(lang))}</span></div>
         <div class="bar"></div>
       </div>
       <span class="credit">Tears of Steel © Blender Foundation · CC BY 3.0</span>
@@ -732,17 +737,16 @@
     ui.querySelector('.rate')?.remove();
     ui.append(card);
     const $ = (s) => card.querySelector(s);
-    // The subtitle turns into the reader's language a moment after the card shows, and again on hover.
+    // The subtitle switches between the original and the reader's language by itself, over and
+    // over while the card is open (nobody has to hover): the translation stays longer.
     const film = $('.film');
-    let timer;
-    const play = () => {
-      clearTimeout(timer);
-      film.classList.remove('translated');
-      void film.offsetWidth;
-      timer = setTimeout(() => film.classList.add('translated'), 1400);
+    const step = (translated) => {
+      if (!film.isConnected) return; // the card is gone (closed, or thanked)
+      film.classList.toggle('translated', translated);
+      film.classList.toggle('back', !translated);
+      setTimeout(() => step(!translated), translated ? 3600 : 2000);
     };
-    play();
-    film.addEventListener('mouseenter', play);
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setTimeout(() => step(true), 1400);
     $('.x').addEventListener('click', () => { send({ type: 'sister' }); card.remove(); });
     $('.add').addEventListener('click', () => {
       send({ type: 'sister', open: true });
