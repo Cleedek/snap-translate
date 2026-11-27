@@ -58,8 +58,13 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
       answer(capture(sender.tab.windowId, msg.rect, msg.vw));
       return true;
     case 'ask':
-      answer(ask(msg.img));
+      answer(ask(msg.img).then(countPicture));
       return true;
+    case 'rated': // the review card on the page (overlay.js): rated, supported or shared
+      chrome.storage.local.set({ rateAsk: { done: true } });
+      if (msg.open === 'store') chrome.tabs.create({ url: STORE_URL + '/reviews' });
+      if (msg.open === 'support') chrome.tabs.create({ url: chrome.runtime.getURL('popup.html#support') });
+      return false;
     case 'dict': // for the page script, which can't read the extension's files itself
       answer(fetch(chrome.runtime.getURL(`lib/ui/${msg.lang}.json`)).then((r) => r.json()).then((dict) => ({ dict })));
       return true;
@@ -142,6 +147,30 @@ async function ask(img) {
   else if (s.provider === 'claude') text = await askClaude(img, lang, cfg);
   else text = await askOpenAI(img, lang, s.provider, cfg);
   return labelled(parse(text), s.target, cfg.model);
+}
+
+// ---------- the review card (overlay.js) ----------
+
+// Every translated picture with text in it is counted. The review card shows in the page's
+// corner after the 10th, and once more after the 100th for anyone who didn't rate, share or
+// support the first time. Never after that. It counts as shown the moment it is sent, so a
+// card closed with Esc or by leaving the page isn't asked again sooner.
+const STORE_URL = 'https://chromewebstore.google.com/detail/snap-translate/pdahepnkecgdmkflhciplolgmbaaedhi';
+const ASK_FIRST = 10, ASK_AGAIN = 100;
+let counting = Promise.resolve(0);
+function countPicture(res) {
+  if (!res.result.blocks.length) return res;
+  counting = counting.then(async () => {
+    const { pictures = 0, rateAsk = {} } = await chrome.storage.local.get(['pictures', 'rateAsk']);
+    const n = pictures + 1;
+    const next = rateAsk.next || ASK_FIRST;
+    const show = !rateAsk.done && n >= next;
+    const save = { pictures: n };
+    if (show) save.rateAsk = next >= ASK_AGAIN ? { done: true } : { next: ASK_AGAIN };
+    await chrome.storage.local.set(save);
+    return show ? n : 0;
+  }).catch(() => 0);
+  return counting.then((rate) => ({ ...res, rate, storeUrl: STORE_URL }));
 }
 
 // Names in the interface language, with flags, for the card's title.

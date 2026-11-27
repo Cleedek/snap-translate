@@ -139,5 +139,12 @@
  "The interface comes in 31 languages, plus a light look.": "界面支持 31 种语言，还有浅色外观。",
  "Translation bubbles no longer overlap.": "翻译气泡不再互相重叠。",
  "Alipay": "支付宝",
- "QR code for the Alipay and card payment page": "支付宝和银行卡付款页面的二维码"
+ "QR code for the Alipay and card payment page": "支付宝和银行卡付款页面的二维码",
+ "{n} pictures translated": "已翻译 {n} 张图片",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Snap Translate 由我一个人制作。一条简短的评价能帮更多人找到它。",
+ "Rate it in the Chrome Web Store": "在 Chrome 应用商店评分",
+ "Share with a friend": "分享给朋友",
+ "Not now": "以后再说",
+ "Thank you!": "谢谢！",
+ "The link is copied. Send it to someone who’d like it.": "链接已复制。发给可能用得上的人吧。"
 }

@@ -137,5 +137,12 @@
  "Connected, but no models": "Ühendatud, aga mudeleid pole",
  "The original text is wiped and the translation set in its place.": "Algne tekst kustutatakse ja tõlge pannakse selle asemele.",
  "The interface comes in 31 languages, plus a light look.": "Liides on 31 keeles, lisaks hele välimus.",
- "Translation bubbles no longer overlap.": "Tõlkemullid ei kata enam üksteist."
+ "Translation bubbles no longer overlap.": "Tõlkemullid ei kata enam üksteist.",
+ "{n} pictures translated": "{n} pilti tõlgitud",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Teen Snap Translated üksi. Lühike arvustus aitab teistel selle üles leida.",
+ "Rate it in the Chrome Web Store": "Hinda Chrome'i veebipoes",
+ "Share with a friend": "Jaga sõbraga",
+ "Not now": "Mitte praegu",
+ "Thank you!": "Aitäh!",
+ "The link is copied. Send it to someone who’d like it.": "Link on kopeeritud. Saada see kellelegi, kellele see meeldiks."
 }

@@ -137,5 +137,12 @@
  "Connected, but no models": "Συνδέθηκε, αλλά χωρίς μοντέλα",
  "The original text is wiped and the translation set in its place.": "Το αρχικό κείμενο σβήνεται και η μετάφραση μπαίνει στη θέση του.",
  "The interface comes in 31 languages, plus a light look.": "Η διεπαφή διατίθεται σε 31 γλώσσες, με ανοιχτόχρωμη εμφάνιση.",
- "Translation bubbles no longer overlap.": "Τα συννεφάκια μετάφρασης δεν επικαλύπτονται πια."
+ "Translation bubbles no longer overlap.": "Τα συννεφάκια μετάφρασης δεν επικαλύπτονται πια.",
+ "{n} pictures translated": "{n} εικόνες μεταφράστηκαν",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Φτιάχνω το Snap Translate μόνος μου. Μια σύντομη κριτική βοηθά κι άλλους να το βρουν.",
+ "Rate it in the Chrome Web Store": "Αξιολόγηση στο Chrome Web Store",
+ "Share with a friend": "Κοινοποίηση σε φίλο",
+ "Not now": "Όχι τώρα",
+ "Thank you!": "Ευχαριστώ!",
+ "The link is copied. Send it to someone who’d like it.": "Ο σύνδεσμος αντιγράφηκε. Στείλ’ τον σε κάποιον που θα του άρεσε."
 }

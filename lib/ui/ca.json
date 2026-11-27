@@ -137,5 +137,12 @@
  "Connected, but no models": "Connectat, però sense models",
  "The original text is wiped and the translation set in its place.": "El text original s'esborra i la traducció es col·loca al seu lloc.",
  "The interface comes in 31 languages, plus a light look.": "La interfície està en 31 idiomes, i també té un aspecte clar.",
- "Translation bubbles no longer overlap.": "Les bombolles de traducció ja no se superposen."
+ "Translation bubbles no longer overlap.": "Les bombolles de traducció ja no se superposen.",
+ "{n} pictures translated": "{n} imatges traduïdes",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Faig Snap Translate tot sol. Una ressenya breu ajuda que altres persones la trobin.",
+ "Rate it in the Chrome Web Store": "Valora-la a Chrome Web Store",
+ "Share with a friend": "Comparteix-la amb un amic",
+ "Not now": "Ara no",
+ "Thank you!": "Gràcies!",
+ "The link is copied. Send it to someone who’d like it.": "L'enllaç s'ha copiat. Envia'l a algú a qui li pugui agradar."
 }

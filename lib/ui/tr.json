@@ -137,5 +137,12 @@
  "Connected, but no models": "Bağlandı, ama model yok",
  "The original text is wiped and the translation set in its place.": "Orijinal metin silinir ve çeviri onun yerine yerleştirilir.",
  "The interface comes in 31 languages, plus a light look.": "Arayüz 31 dilde sunuluyor, açık bir görünümle birlikte.",
- "Translation bubbles no longer overlap.": "Çeviri balonları artık üst üste binmiyor."
+ "Translation bubbles no longer overlap.": "Çeviri balonları artık üst üste binmiyor.",
+ "{n} pictures translated": "{n} resim çevrildi",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Snap Translate eklentisini tek başıma yapıyorum. Kısa bir değerlendirme, başkalarının da onu bulmasına yardım eder.",
+ "Rate it in the Chrome Web Store": "Chrome Web Mağazası’nda puan ver",
+ "Share with a friend": "Bir arkadaşınla paylaş",
+ "Not now": "Şimdi değil",
+ "Thank you!": "Teşekkürler!",
+ "The link is copied. Send it to someone who’d like it.": "Bağlantı kopyalandı. Beğeneceğini düşündüğün birine gönder."
 }

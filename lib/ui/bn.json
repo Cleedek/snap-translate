@@ -137,5 +137,12 @@
  "Connected, but no models": "সংযুক্ত, কিন্তু কোনো মডেল নেই",
  "The original text is wiped and the translation set in its place.": "মূল লেখা মুছে ফেলা হয় এবং তার জায়গায় অনুবাদ বসানো হয়।",
  "The interface comes in 31 languages, plus a light look.": "ইন্টারফেস ৩১টি ভাষায়, সঙ্গে হালকা রঙের চেহারা।",
- "Translation bubbles no longer overlap.": "অনুবাদের বাবলগুলো আর একটার ওপর আরেকটা পড়ে না।"
+ "Translation bubbles no longer overlap.": "অনুবাদের বাবলগুলো আর একটার ওপর আরেকটা পড়ে না।",
+ "{n} pictures translated": "{n}টি ছবি অনুবাদ করা হয়েছে",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Snap Translate আমি একাই বানাই। ছোট একটি রিভিউ অন্যদের এটি খুঁজে পেতে সাহায্য করে।",
+ "Rate it in the Chrome Web Store": "Chrome Web Store-এ রেটিং দিন",
+ "Share with a friend": "বন্ধুর সাথে শেয়ার করুন",
+ "Not now": "এখন না",
+ "Thank you!": "ধন্যবাদ!",
+ "The link is copied. Send it to someone who’d like it.": "লিংক কপি হয়েছে। যার ভালো লাগবে তাকে পাঠান।"
 }

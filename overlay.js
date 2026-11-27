@@ -147,6 +147,33 @@
     .spinner { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--line-strong); border-top-color: var(--accent); animation: spin .8s linear infinite; }
     @keyframes spin { to { transform: rotate(360deg); } }
 
+    /* ---------- the review card, top right on the page in every language (as Subtitle Overlay's card over the video) ---------- */
+
+    .rate {
+      position: fixed; top: 16px; right: 16px; width: 300px; display: flex; flex-direction: column; gap: 10px;
+      padding: 14px 12px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 12px;
+      box-shadow: 0 12px 36px var(--shadow-strong); animation: rate-in .4s var(--ease) both;
+    }
+    @keyframes rate-in { from { opacity: 0; transform: translateY(-6px) scale(.98); } }
+    .rate .x { position: absolute; top: 8px; inset-inline-end: 8px; width: 24px; height: 24px; }
+    .rate .hello { display: flex; align-items: center; gap: 11px; padding-inline-end: 24px; }
+    .rate .count {
+      flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+      border: 3px solid var(--accent); font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums;
+    }
+    .rate .hello div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .rate .hello strong { font-size: 14px; font-weight: 700; }
+    .rate .hello span { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .rate .store { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; padding: 9px 10px; }
+    .rate .stars { display: flex; gap: 2px; color: oklch(0.86 0.16 85); }
+    .rate .row { display: flex; gap: 6px; }
+    .rate .row button { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 6px 8px; font-size: 12px; }
+    .rate .row svg { flex: none; }
+    .rate .heart { color: oklch(0.68 0.2 15); }
+    .rate.thanks { flex-direction: row; align-items: flex-start; gap: 10px; padding-inline-end: 36px; }
+    .rate.thanks div { display: flex; flex-direction: column; gap: 2px; }
+    .rate.thanks div span { font-size: 12px; color: var(--muted); line-height: 1.4; }
+
     @media (prefers-reduced-motion: reduce) {
       * { transition: none !important; animation: none !important; }
     }
@@ -392,6 +419,7 @@
       if (!current || current.card !== card) return; // closed while waiting
       if (!res.ok) return error(res.error, img);
       render(res, img);
+      if (res.rate) rateCard(res.rate, res.storeUrl);
     };
 
     const render = ({ result, source, target, model }, img) => {
@@ -568,6 +596,46 @@
     };
 
     return { ask, error };
+  }
+
+  // ---------- the review card ----------
+
+  // After the 10th translated picture, and once more after the 100th for anyone who didn't act
+  // (background.js counts and decides). Rate, share and support each end it for good; × only
+  // closes it. It stays when the translation is closed: it isn't part of it.
+  function rateCard(n, storeUrl) {
+    const star = '<svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.95 4.02 4.43.62-3.22 3.1.78 4.4L8 11.65l-3.94 2.09.78-4.4L1.62 6.24l4.43-.62L8 1.6Z" fill="currentColor"/></svg>';
+    const heart = '<svg class="heart" width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13.5S2 10 2 6a3 3 0 0 1 6-1 3 3 0 0 1 6 1c0 4-6 7.5-6 7.5Z" fill="currentColor"/></svg>';
+    const link = '<svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.6 9.4l2.8-2.8M7.2 4.6l1.1-1.1a2.8 2.8 0 0 1 4 4l-1.1 1.1M8.8 11.4l-1.1 1.1a2.8 2.8 0 0 1-4-4l1.1-1.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+    const count = n.toLocaleString(SnapI18n.lang);
+    const card = el('div', 'rate', `
+      <button class="icon x" title="${esc(t('Not now'))}" aria-label="${esc(t('Not now'))}">${ICON.close}</button>
+      <div class="hello">
+        <b class="count" aria-hidden="true">${esc(count)}</b>
+        <div><strong>${esc(t('{n} pictures translated', { n: count }))}</strong><span>${esc(t('I make Snap Translate on my own. A short review helps other people find it.'))}</span></div>
+      </div>
+      <button class="primary store"><span class="stars">${star.repeat(5)}</span><span>${esc(t('Rate it in the Chrome Web Store'))}</span></button>
+      <div class="row">
+        <button class="support">${heart}<span>${esc(t('Support the creator'))}</span></button>
+        <button class="share">${link}<span>${esc(t('Share with a friend'))}</span></button>
+      </div>`);
+    card.setAttribute('role', 'dialog');
+    card.setAttribute('aria-label', t('Rate it in the Chrome Web Store'));
+    ui.querySelector('.rate')?.remove();
+    ui.append(card);
+    const $ = (s) => card.querySelector(s);
+    $('.x').addEventListener('click', () => card.remove());
+    $('.store').addEventListener('click', () => { send({ type: 'rated', open: 'store' }); card.remove(); });
+    $('.support').addEventListener('click', () => { send({ type: 'rated', open: 'support' }); card.remove(); });
+    $('.share').addEventListener('click', async () => {
+      await copy(storeUrl);
+      send({ type: 'rated' });
+      card.className = 'rate thanks';
+      card.innerHTML = `<button class="icon x" title="${esc(t('Close'))}" aria-label="${esc(t('Close'))}">${ICON.close}</button>
+        <span class="stars">${star}</span><div><strong>${esc(t('Thank you!'))}</strong><span>${esc(t('The link is copied. Send it to someone who’d like it.'))}</span></div>`;
+      $('.x').addEventListener('click', () => card.remove());
+      setTimeout(() => card.remove(), 8000);
+    });
   }
 
   // Some models read a picture well but only guess where its text is (gemma3 put made-up boxes

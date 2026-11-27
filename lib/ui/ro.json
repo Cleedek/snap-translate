@@ -137,5 +137,12 @@
  "Connected, but no models": "Conectat, dar fără modele",
  "The original text is wiped and the translation set in its place.": "Textul original este șters, iar traducerea este pusă în locul lui.",
  "The interface comes in 31 languages, plus a light look.": "Interfața este disponibilă în 31 de limbi, plus un aspect luminos.",
- "Translation bubbles no longer overlap.": "Bulele cu traducerea nu se mai suprapun."
+ "Translation bubbles no longer overlap.": "Bulele cu traducerea nu se mai suprapun.",
+ "{n} pictures translated": "{n} imagini traduse",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Fac Snap Translate singur. O recenzie scurtă îi ajută pe alții să-l găsească.",
+ "Rate it in the Chrome Web Store": "Evaluează în Chrome Web Store",
+ "Share with a friend": "Trimite unui prieten",
+ "Not now": "Nu acum",
+ "Thank you!": "Mulțumesc!",
+ "The link is copied. Send it to someone who’d like it.": "Linkul e copiat. Trimite-l cuiva căruia i-ar plăcea."
 }

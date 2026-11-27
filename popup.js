@@ -90,6 +90,8 @@ function setupSupport() {
     (on ? $('supportBack') : $('supportOpen')).focus();
   };
   $('supportOpen').addEventListener('click', () => showSupport(true));
+  // Opened from the review card on a page (overlay.js): this screen first.
+  if (location.hash === '#support') showSupport(true);
   $('supportBack').addEventListener('click', () => showSupport(false));
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && document.body.classList.contains('support')) { e.preventDefault(); showSupport(false); }

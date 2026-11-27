@@ -137,5 +137,12 @@
  "Connected, but no models": "연결됨, 모델 없음",
  "The original text is wiped and the translation set in its place.": "원래 글자를 지우고 그 자리에 번역을 넣습니다.",
  "The interface comes in 31 languages, plus a light look.": "인터페이스가 31개 언어를 지원하며 밝은 테마도 있습니다.",
- "Translation bubbles no longer overlap.": "번역 말풍선이 더 이상 겹치지 않습니다."
+ "Translation bubbles no longer overlap.": "번역 말풍선이 더 이상 겹치지 않습니다.",
+ "{n} pictures translated": "이미지 {n}개 번역 완료",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Snap Translate는 혼자 만들고 있어요. 짧은 리뷰 하나가 다른 사람들이 찾는 데 도움이 돼요.",
+ "Rate it in the Chrome Web Store": "Chrome 웹 스토어에서 평가하기",
+ "Share with a friend": "친구에게 공유",
+ "Not now": "나중에",
+ "Thank you!": "고맙습니다!",
+ "The link is copied. Send it to someone who’d like it.": "링크가 복사됐어요. 좋아할 만한 사람에게 보내 보세요."
 }

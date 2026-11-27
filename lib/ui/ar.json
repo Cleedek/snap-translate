@@ -137,5 +137,15 @@
  "Connected, but no models": "متصل، لكن لا توجد نماذج",
  "The original text is wiped and the translation set in its place.": "يُمحى النص الأصلي وتوضع الترجمة في مكانه.",
  "The interface comes in 31 languages, plus a light look.": "الواجهة متوفرة بـ 31 لغة، مع مظهر فاتح.",
- "Translation bubbles no longer overlap.": "فقاعات الترجمة لم تعد تتداخل."
+ "Translation bubbles no longer overlap.": "فقاعات الترجمة لم تعد تتداخل.",
+ "{n} pictures translated": {
+  "few": "تُرجمت {n} صور",
+  "other": "تُرجمت {n} صورة"
+ },
+ "I make Snap Translate on my own. A short review helps other people find it.": "أصنع Snap Translate وحدي. مراجعة قصيرة تساعد الآخرين على العثور عليه.",
+ "Rate it in the Chrome Web Store": "قيّمه في Chrome Web Store",
+ "Share with a friend": "مشاركة مع صديق",
+ "Not now": "ليس الآن",
+ "Thank you!": "شكرًا لك!",
+ "The link is copied. Send it to someone who’d like it.": "تم نسخ الرابط. أرسله إلى من قد يعجبه."
 }

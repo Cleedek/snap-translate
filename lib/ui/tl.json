@@ -137,5 +137,12 @@
  "Connected, but no models": "Konektado, pero walang model",
  "The original text is wiped and the translation set in its place.": "Binubura ang orihinal na teksto at inilalagay ang salin sa puwesto nito.",
  "The interface comes in 31 languages, plus a light look.": "Ang interface ay nasa 31 wika, at may maliwanag na hitsura.",
- "Translation bubbles no longer overlap.": "Hindi na nagpapatong-patong ang mga bubble ng salin."
+ "Translation bubbles no longer overlap.": "Hindi na nagpapatong-patong ang mga bubble ng salin.",
+ "{n} pictures translated": "{n} larawan ang naisalin",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Ako lang ang gumagawa ng Snap Translate. Nakakatulong ang maikling review para mahanap ito ng iba.",
+ "Rate it in the Chrome Web Store": "I-rate sa Chrome Web Store",
+ "Share with a friend": "Ibahagi sa kaibigan",
+ "Not now": "Hindi ngayon",
+ "Thank you!": "Salamat!",
+ "The link is copied. Send it to someone who’d like it.": "Nakopya ang link. Ipadala ito sa taong magugustuhan ito."
 }

@@ -137,5 +137,12 @@
  "Connected, but no models": "Savienots, bet nav modeļu",
  "The original text is wiped and the translation set in its place.": "Oriģinālais teksts tiek izdzēsts, un tā vietā tiek ievietots tulkojums.",
  "The interface comes in 31 languages, plus a light look.": "Saskarne ir pieejama 31 valodā, un ir arī gaišs izskats.",
- "Translation bubbles no longer overlap.": "Tulkojuma burbuļi vairs nepārklājas."
+ "Translation bubbles no longer overlap.": "Tulkojuma burbuļi vairs nepārklājas.",
+ "{n} pictures translated": "Iztulkoti attēli: {n}",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Snap Translate veidoju viens. Īsa atsauksme palīdz citiem to atrast.",
+ "Rate it in the Chrome Web Store": "Novērtēt Chrome interneta veikalā",
+ "Share with a friend": "Dalīties ar draugu",
+ "Not now": "Ne tagad",
+ "Thank you!": "Paldies!",
+ "The link is copied. Send it to someone who’d like it.": "Saite nokopēta. Nosūti to kādam, kam tā patiktu."
 }

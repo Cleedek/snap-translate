@@ -137,5 +137,12 @@
  "Connected, but no models": "Yhdistetty, mutta ei malleja",
  "The original text is wiped and the translation set in its place.": "Alkuperäinen teksti pyyhitään ja käännös asetetaan sen paikalle.",
  "The interface comes in 31 languages, plus a light look.": "Käyttöliittymä on 31 kielellä, ja tarjolla on vaalea ulkoasu.",
- "Translation bubbles no longer overlap.": "Käännöskuplat eivät enää mene päällekkäin."
+ "Translation bubbles no longer overlap.": "Käännöskuplat eivät enää mene päällekkäin.",
+ "{n} pictures translated": "{n} kuvaa käännetty",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Teen Snap Translateta yksin. Lyhyt arvio auttaa muita löytämään sen.",
+ "Rate it in the Chrome Web Store": "Arvostele Chrome Web Storessa",
+ "Share with a friend": "Jaa ystävälle",
+ "Not now": "Ei nyt",
+ "Thank you!": "Kiitos!",
+ "The link is copied. Send it to someone who’d like it.": "Linkki on kopioitu. Lähetä se jollekulle, joka voisi pitää siitä."
 }

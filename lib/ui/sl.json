@@ -137,5 +137,12 @@
  "Connected, but no models": "Povezano, a brez modelov",
  "The original text is wiped and the translation set in its place.": "Izvirno besedilo se izbriše, prevod pa se postavi na njegovo mesto.",
  "The interface comes in 31 languages, plus a light look.": "Vmesnik je na voljo v 31 jezikih, poleg tega še svetla podoba.",
- "Translation bubbles no longer overlap.": "Oblački s prevodom se ne prekrivajo več."
+ "Translation bubbles no longer overlap.": "Oblački s prevodom se ne prekrivajo več.",
+ "{n} pictures translated": "Prevedenih slik: {n}",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Snap Translate delam sam. Kratka ocena pomaga, da ga najdejo tudi drugi.",
+ "Rate it in the Chrome Web Store": "Oceni v Spletni trgovini Chrome",
+ "Share with a friend": "Deli s prijateljem",
+ "Not now": "Ne zdaj",
+ "Thank you!": "Hvala!",
+ "The link is copied. Send it to someone who’d like it.": "Povezava je kopirana. Pošlji jo nekomu, ki mu bo všeč."
 }

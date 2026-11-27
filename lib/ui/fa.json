@@ -137,5 +137,12 @@
  "Connected, but no models": "وصل شد، ولی مدلی نیست",
  "The original text is wiped and the translation set in its place.": "متن اصلی پاک می‌شود و ترجمه جای آن می‌نشیند.",
  "The interface comes in 31 languages, plus a light look.": "رابط کاربری به ۳۱ زبان است، به‌علاوهٔ ظاهر روشن.",
- "Translation bubbles no longer overlap.": "حباب‌های ترجمه دیگر روی هم نمی‌افتند."
+ "Translation bubbles no longer overlap.": "حباب‌های ترجمه دیگر روی هم نمی‌افتند.",
+ "{n} pictures translated": "{n} تصویر ترجمه شد",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Snap Translate را به‌تنهایی می‌سازم. یک نقد کوتاه کمک می‌کند دیگران هم آن را پیدا کنند.",
+ "Rate it in the Chrome Web Store": "امتیاز در Chrome Web Store",
+ "Share with a friend": "معرفی به یک دوست",
+ "Not now": "الان نه",
+ "Thank you!": "سپاسگزارم!",
+ "The link is copied. Send it to someone who’d like it.": "پیوند کپی شد. آن را برای کسی بفرستید که خوشش می‌آید."
 }

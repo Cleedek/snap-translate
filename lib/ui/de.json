@@ -137,5 +137,12 @@
  "Connected, but no models": "Verbunden, aber keine Modelle",
  "The original text is wiped and the translation set in its place.": "Der Originaltext wird entfernt und die Übersetzung an seine Stelle gesetzt.",
  "The interface comes in 31 languages, plus a light look.": "Die Oberfläche gibt es in 31 Sprachen, dazu ein helles Design.",
- "Translation bubbles no longer overlap.": "Übersetzungsblasen überlappen sich nicht mehr."
+ "Translation bubbles no longer overlap.": "Übersetzungsblasen überlappen sich nicht mehr.",
+ "{n} pictures translated": "{n} Bilder übersetzt",
+ "I make Snap Translate on my own. A short review helps other people find it.": "Ich mache Snap Translate allein. Eine kurze Bewertung hilft anderen, es zu finden.",
+ "Rate it in the Chrome Web Store": "Im Chrome Web Store bewerten",
+ "Share with a friend": "Mit Freunden teilen",
+ "Not now": "Nicht jetzt",
+ "Thank you!": "Danke!",
+ "The link is copied. Send it to someone who’d like it.": "Der Link ist kopiert. Schick ihn jemandem, dem es gefallen könnte."
 }

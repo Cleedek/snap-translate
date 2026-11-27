@@ -137,5 +137,12 @@
  "Connected, but no models": "Csatlakozva, de nincs modell",
  "The original text is wiped and the translation set in its place.": "Az eredeti szöveg eltűnik, és a helyére kerül a fordítás.",
  "The interface comes in 31 languages, plus a light look.": "A felület 31 nyelven érhető el, világos megjelenéssel is.",
- "Translation bubbles no longer overlap.": "A fordítási buborékok már nem fedik egymást."
+ "Translation bubbles no longer overlap.": "A fordítási buborékok már nem fedik egymást.",
+ "{n} pictures translated": "{n} kép lefordítva",
+ "I make Snap Translate on my own. A short review helps other people find it.": "A Snap Translate bővítményt egyedül készítem. Egy rövid értékelés segít, hogy mások is megtalálják.",
+ "Rate it in the Chrome Web Store": "Értékelés a Chrome Web Store-ban",
+ "Share with a friend": "Megosztás egy baráttal",
+ "Not now": "Most nem",
+ "Thank you!": "Köszönöm!",
+ "The link is copied. Send it to someone who’d like it.": "A link másolva. Küldd el valakinek, akinek tetszene."
 }

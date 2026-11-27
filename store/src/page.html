@@ -5,7 +5,7 @@
   <!-- A web page with a picture on it, for the store images. Snap Translate's real page script
        (overlay.js with lib/pixels.js and lib/typeset.js) runs here, with stand-ins for chrome.*:
        "capture" crops the picture, "ask" answers with the saved Google Translate result (copy/gt).
-       ?lang=<store language> &pic=poster|menu &view=picture|list -->
+       ?lang=<store language> &pic=poster|menu &view=picture|list &theme=dark|light &rate=10 (the review card) -->
   <base href="../../">
   <title>Snap Translate test page</title>
   <style>
@@ -41,7 +41,7 @@
     const attach = Element.prototype.attachShadow;
     Element.prototype.attachShadow = function (init) { return attach.call(this, { ...init, mode: 'open' }); };
 
-    const store = { uiLang, theme: 'dark', view: params.get('view') || 'picture' };
+    const store = { uiLang, theme: params.get('theme') || 'dark', view: params.get('view') || 'picture' };
     let listener = null, picture = null, gt = null;
     const b64 = (canvas) => canvas.toDataURL('image/png').split(',')[1];
 
@@ -100,6 +100,9 @@
         source: { code: gt.code, name: snapLangName(gt.code, uiLang), flag: snapFlag(gt.code) },
         target: { code: target, name: snapLangName(target, uiLang), flag: snapFlag(target) },
         model: `${SnapI18n.t('Quick')} · Google Translate`,
+        // &rate=10 shows the review card, as background.js does after the 10th picture.
+        rate: Number(params.get('rate')) || 0,
+        storeUrl: 'https://chromewebstore.google.com/detail/snap-translate/pdahepnkecgdmkflhciplolgmbaaedhi',
       };
     }
   </script>
