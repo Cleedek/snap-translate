@@ -53,5 +53,6 @@
   "optional_host_permissions": [
     "https://*/*",
     "http://*/*"
-  ]
+  ],
+  "web_accessible_resources": [{ "resources": ["icons/filip.jpg", "icons/film.jpg"], "matches": ["<all_urls>"] }]
 }

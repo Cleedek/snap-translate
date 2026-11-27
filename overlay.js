@@ -174,8 +174,55 @@
     .rate.thanks div { display: flex; flex-direction: column; gap: 2px; }
     .rate.thanks div span { font-size: 12px; color: var(--muted); line-height: 1.4; }
 
+    /* the Subtitle Overlay card (as Subtitle Overlay's own card about Snap Translate, variant D):
+       Filip with the Subtitle Overlay icon, then a frame from the film in its store screenshots whose
+       subtitle turns into the reader's language by itself, as Subtitle Overlay does; three facts */
+    .rate .who { display: flex; align-items: flex-start; gap: 10px; padding-inline-end: 24px; }
+    .rate .pic { position: relative; flex: none; width: 38px; height: 38px; }
+    .rate .pic img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; display: block; }
+    .rate .pic svg { position: absolute; right: -5px; bottom: -4px; width: 20px; height: 20px; border-radius: 5px; box-shadow: 0 0 0 2px var(--bg); }
+    .rate .who div { display: flex; flex-direction: column; gap: 2px; }
+    .rate .who strong { font-size: 13.5px; font-weight: 700; }
+    .rate .who span { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .rate .who span b { color: var(--text); font-weight: 650; }
+    .rate .film { position: relative; aspect-ratio: 16 / 9; border-radius: 9px; overflow: hidden; background: #111 center / cover; direction: ltr; }
+    .rate .film .line {
+      position: absolute; left: 8px; right: 8px; bottom: 16px; text-align: center; color: #fff;
+      font-size: 13px; font-weight: 600; line-height: 1.25; text-shadow: 0 1px 2px #000, 0 0 6px rgb(0 0 0 / .7);
+    }
+    /* The two subtitles: the original is wiped away as the translation comes in. */
+    .rate .film .orig, .rate .film .tr { transition: clip-path .9s cubic-bezier(.45, 0, .2, 1); }
+    .rate .film .orig { clip-path: inset(0 0 0 0); }
+    .rate .film .tr { clip-path: inset(0 100% 0 0); }
+    .rate .film.translated .orig { clip-path: inset(0 0 0 100%); }
+    .rate .film.translated .tr { clip-path: inset(0 0 0 0); }
+    .rate .film .scan { position: absolute; left: 0; bottom: 8px; height: 42px; width: 2px; background: #a78bfa; box-shadow: 0 0 12px 3px rgb(167 139 250 / .7); opacity: 0; }
+    .rate .film.translated .scan { animation: so-scan .9s cubic-bezier(.45, 0, .2, 1) both; }
+    @keyframes so-scan { 0% { opacity: 1; transform: translateX(0); } 90% { opacity: 1; } 100% { opacity: 0; transform: translateX(276px); } }
+    .rate .film .pair {
+      position: absolute; right: 8px; top: 8px; display: inline-flex; align-items: center; gap: 4px; padding-block: 3px; padding-inline: 4px 7px;
+      border-radius: 99px; background: rgb(20 20 20 / .82); color: #fff; font-size: 10.5px; font-weight: 600;
+      opacity: 0; transform: translateY(4px); transition: opacity .3s .6s, transform .3s .6s;
+    }
+    .rate .film .pair svg { flex: none; width: 14px; height: 14px; border-radius: 4px; }
+    .rate .film .pair i { color: #c4b5fd; font-style: normal; }
+    .rate .film .pair span { unicode-bidi: isolate; }
+    .rate .film.translated .pair { opacity: 1; transform: none; }
+    .rate .film .bar { position: absolute; left: 8px; right: 8px; bottom: 6px; height: 2px; border-radius: 2px; background: rgb(255 255 255 / .3); }
+    .rate .film .bar::after { content: ""; position: absolute; inset: 0; width: 53%; border-radius: 2px; background: #fff; animation: so-play 12s linear both; }
+    @keyframes so-play { from { width: 47%; } }
+    .rate .credit { margin-top: -6px; font-size: 9.5px; color: var(--muted); text-align: center; opacity: .8; }
+    .rate .facts { margin: 0; padding: 0; list-style: none; display: grid; gap: 5px; font-size: 12px; }
+    .rate .facts li { display: flex; align-items: flex-start; gap: 7px; line-height: 1.35; }
+    .rate .facts svg { flex: none; margin-top: 1px; color: var(--success); }
+    .rate .add { width: 100%; padding: 9px 10px; }
+    .rate.thanks .pic { margin-top: 1px; }
+
     @media (prefers-reduced-motion: reduce) {
       * { transition: none !important; animation: none !important; }
+      .rate .film .orig { clip-path: inset(0 0 0 100%); }
+      .rate .film .tr { clip-path: none; }
+      .rate .film .pair { opacity: 1; transform: none; }
     }
   `;
 
@@ -420,6 +467,7 @@
       if (!res.ok) return error(res.error, img);
       render(res, img);
       if (res.rate) rateCard(res.rate, res.storeUrl);
+      else if (res.sister) sisterCard();
     };
 
     const render = ({ result, source, target, model }, img) => {
@@ -633,6 +681,75 @@
       card.className = 'rate thanks';
       card.innerHTML = `<button class="icon x" title="${esc(t('Close'))}" aria-label="${esc(t('Close'))}">${ICON.close}</button>
         <span class="stars">${star}</span><div><strong>${esc(t('Thank you!'))}</strong><span>${esc(t('The link is copied. Send it to someone who’d like it.'))}</span></div>`;
+      $('.x').addEventListener('click', () => card.remove());
+      setTimeout(() => card.remove(), 8000);
+    });
+  }
+
+  // ---------- Subtitle Overlay, the creator's other extension ----------
+
+  // Once, after the 30th translated picture (background.js decides). Both the button and ×
+  // end it for good, and the popup's footer card about it with it. The same card as Subtitle
+  // Overlay's about Snap Translate, turned around: Filip's photo, a frame from Tears of Steel
+  // (as in Subtitle Overlay's store screenshots) whose subtitle turns into the reader's
+  // language, three facts. The subtitle starts in Japanese, or in French for anyone who reads
+  // Japanese, Chinese or Korean. The lines are the ones Subtitle Overlay's screenshots show.
+  const FILM_FROM = { ja: 'あなたなしでは出発しません。', fr: 'Je ne pars pas sans toi.' };
+  function sisterCard() {
+    const so = '<svg viewBox="0 0 128 128" aria-hidden="true"><rect width="128" height="128" rx="28" fill="#7c3aed"/><rect x="26" y="66" width="76" height="12" fill="#fff"/><rect x="38" y="90" width="52" height="12" fill="#fff"/></svg>';
+    const pic = `<div class="pic"><img src="${chrome.runtime.getURL('icons/filip.jpg')}" alt="" width="38" height="38">${so}</div>`;
+    const check = '<svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const lang = SnapI18n.lang;
+    const from = /^(ja|zh|ko)/.test(lang) ? 'fr' : 'ja';
+    const name = (code) => {
+      let n = code;
+      try { n = new Intl.DisplayNames([lang], { type: 'language' }).of(code); } catch (e) {}
+      return n.charAt(0).toLocaleUpperCase(lang) + n.slice(1);
+    };
+    // "Subtitle Overlay" in the sentence is bold: the sentence is split around the name.
+    const intro = esc(t('I also make Subtitle Overlay: subtitles on any video, translated into your language.')).replace('Subtitle Overlay', '<b>Subtitle Overlay</b>');
+    const card = el('div', 'rate', `
+      <button class="icon x" title="${esc(t('Not now'))}" aria-label="${esc(t('Not now'))}">${ICON.close}</button>
+      <div class="who">${pic}<div><strong>${esc(t('Hi, Filip here'))}</strong><span>${intro}</span></div></div>
+      <div class="film" aria-hidden="true" style="background-image: url('${chrome.runtime.getURL('icons/film.jpg')}')">
+        <div class="line orig" lang="${from}">${esc(FILM_FROM[from])}</div>
+        <div class="line tr" lang="${lang}" dir="${SnapI18n.dir}">${esc(t('I’m not leaving without you.'))}</div>
+        <div class="scan"></div>
+        <div class="pair" dir="${SnapI18n.dir}">${so}<span>${esc(name(from))}</span><i>${SnapI18n.dir === 'rtl' ? '←' : '→'}</i><span>${esc(name(lang))}</span></div>
+        <div class="bar"></div>
+      </div>
+      <span class="credit">Tears of Steel © Blender Foundation · CC BY 3.0</span>
+      <ul class="facts">
+        <li>${check}${esc(t('The same languages as Snap Translate'))}</li>
+        <li>${check}${esc(t('Free and open source'))}</li>
+        <li>${check}${esc(t('YouTube, Netflix and other video sites'))}</li>
+      </ul>
+      <button class="primary add">${esc(t('Add to Chrome'))}</button>`);
+    card.setAttribute('role', 'dialog');
+    card.setAttribute('aria-label', 'Subtitle Overlay');
+    // A page that refuses the photo gets the icon alone.
+    card.querySelector('.pic img').addEventListener('error', (e) => e.target.remove());
+    ui.querySelector('.rate')?.remove();
+    ui.append(card);
+    const $ = (s) => card.querySelector(s);
+    // The subtitle turns into the reader's language a moment after the card shows, and again on hover.
+    const film = $('.film');
+    let timer;
+    const play = () => {
+      clearTimeout(timer);
+      film.classList.remove('translated');
+      void film.offsetWidth;
+      timer = setTimeout(() => film.classList.add('translated'), 1400);
+    };
+    play();
+    film.addEventListener('mouseenter', play);
+    $('.x').addEventListener('click', () => { send({ type: 'sister' }); card.remove(); });
+    $('.add').addEventListener('click', () => {
+      send({ type: 'sister', open: true });
+      card.className = 'rate thanks';
+      card.innerHTML = `<button class="icon x" title="${esc(t('Close'))}" aria-label="${esc(t('Close'))}">${ICON.close}</button>
+        ${pic}<div><strong>${esc(t('Thanks, that makes me happy ♥'))}</strong><span>${esc(t('Subtitle Overlay opened in a new tab.'))}</span></div>`;
+      card.querySelector('.pic img').addEventListener('error', (e) => e.target.remove());
       $('.x').addEventListener('click', () => card.remove());
       setTimeout(() => card.remove(), 8000);
     });
