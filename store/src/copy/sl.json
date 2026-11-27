@@ -1,0 +1,57 @@
+{
+  "k1": "Snap Translate",
+  "h1": "Besedilo na slikah, <em>prevedeno kar tam, kjer je.</em>",
+  "s1": "Z desnim klikom na sliko ali s potegom čez kateri koli del strani. Izvirno besedilo izgine, na njegovem mestu pa je prevod.",
+  "before": "Izvirnik",
+  "after": "S Snap Translate",
+  "k2": "Kar na strani",
+  "h2": "Desni klik. <em>Prevedeno.</em>",
+  "s2": "Na kateri koli sliki izberi <q>Prevedi sliko</q>. Prevod prevzame barvo, velikost in debelino izvirnika, klik na <q>Seznam</q> pa ga pokaže kot besedilo.",
+  "k3": "Kateri koli del strani",
+  "h3": "Ali povleci čez <em>karkoli vidiš.</em>",
+  "s3": "Pritisni <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>T</kbd> ali gumb v pojavnem oknu in povleci čez besedilo. Deluje tudi na sličicah iz videa, ozadjih in platnih.",
+  "k4": "Ali kot seznam",
+  "h4": "Vsaka vrstica <em>pripravljena za kopiranje.</em>",
+  "s4": "Vsako besedilo s prevodom v kartici ob sliki. Klikni vrstico, da jo kopiraš, ali kopiraj vse naenkrat.",
+  "k5": "Izberi prevajalnik",
+  "h5": "Takoj brezplačno. <em>Pametneje z AI.</em>",
+  "s5": "Hitro ne potrebuje ključa: sliko prebere na tvojem računalniku, besedilo pa prevede Google Prevajalnik. Gemini, Claude ali lokalni model preberejo meme, rokopis in kateri koli jezik.",
+  "promises": [
+    [
+      "Brezplačno, brez oglasov",
+      "Brez računa"
+    ],
+    [
+      "Slika ostane pri tebi",
+      "Hitro pošlje le besedilo"
+    ],
+    [
+      "Odprta koda",
+      "Vsaka vrstica na GitHubu"
+    ],
+    [
+      "42 jezikov",
+      "Slovenščina, angleščina, japonščina…"
+    ]
+  ],
+  "page_poster": {
+    "site": "Saigon Eats",
+    "nav": [
+      "Kraji",
+      "Vodniki",
+      "Zemljevid"
+    ],
+    "title": "Kje jesti suši v 1. okrožju",
+    "meta": "Kulinarični vodnik · 5 min branja"
+  },
+  "page_menu": {
+    "site": "Saigon Eats",
+    "nav": [
+      "Kraji",
+      "Vodniki",
+      "Zemljevid"
+    ],
+    "title": "Zajtrk v Starem mestu",
+    "meta": "Potopisni dnevnik · Hanoj"
+  }
+}

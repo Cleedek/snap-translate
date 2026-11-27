@@ -1,0 +1,57 @@
+{
+  "k1": "Snap Translate",
+  "h1": "Text a les imatges, <em>traduït on és.</em>",
+  "s1": "Fes clic amb el botó dret sobre una imatge o arrossega per sobre de qualsevol part de la pàgina. El text original s'esborra i la traducció ocupa el seu lloc.",
+  "before": "Original",
+  "after": "Amb Snap Translate",
+  "k2": "Des de la mateixa pàgina",
+  "h2": "Clic dret. <em>Traduït.</em>",
+  "s2": "A qualsevol imatge, tria <q>Tradueix la imatge</q>. La traducció pren el color, la mida i el gruix de l'original, i un clic a <q>Llista</q> la mostra com a text.",
+  "k3": "Qualsevol part de la pàgina",
+  "h3": "O arrossega per sobre de <em>tot el que vegis.</em>",
+  "s3": "Prem <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>T</kbd> o el botó de la finestra emergent i arrossega per sobre del text. També en fotogrames de vídeo, fons i llenços.",
+  "k4": "O com a llista",
+  "h4": "Cada línia, <em>a punt per copiar.</em>",
+  "s4": "Cada text amb la seva traducció, en una targeta al costat de la imatge. Fes clic en una línia per copiar-la, o copia-les totes alhora.",
+  "k5": "Tria el traductor",
+  "h5": "Gratuït des del principi. <em>Més llest amb IA.</em>",
+  "s5": "Ràpid no necessita clau: llegeix la imatge al teu ordinador i Google Translate en tradueix el text. Gemini, Claude o un model local llegeixen mems, lletra manuscrita i qualsevol idioma.",
+  "promises": [
+    [
+      "Gratuït, sense anuncis",
+      "Sense compte"
+    ],
+    [
+      "La imatge es queda aquí",
+      "Ràpid només envia el text"
+    ],
+    [
+      "Codi obert",
+      "Cada línia a GitHub"
+    ],
+    [
+      "42 idiomes",
+      "Català, anglès, japonès…"
+    ]
+  ],
+  "page_poster": {
+    "site": "Saigon Eats",
+    "nav": [
+      "Llocs",
+      "Guies",
+      "Mapa"
+    ],
+    "title": "On menjar sushi al Districte 1",
+    "meta": "Guia gastronòmica · 5 min de lectura"
+  },
+  "page_menu": {
+    "site": "Saigon Eats",
+    "nav": [
+      "Llocs",
+      "Guies",
+      "Mapa"
+    ],
+    "title": "Esmorzar al Barri Vell",
+    "meta": "Diari de viatge · Hanoi"
+  }
+}

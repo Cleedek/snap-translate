@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Snap Translate"
+  },
+  "extDescription": {
+    "message": "Tõlgib piltidel oleva teksti otse kohapeal: paremklõpsa pildil või lohista üle mis tahes lehe osa."
+  },
+  "cmdSelect": {
+    "message": "Vali tõlgitav ala"
+  }
+}

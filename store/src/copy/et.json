@@ -1,0 +1,57 @@
+{
+  "k1": "Snap Translate",
+  "h1": "Tekst piltidel, <em>tõlgitud otse kohapeal.</em>",
+  "s1": "Paremklõpsa pildil või lohista üle mis tahes lehe osa. Algne tekst kaob ja selle asemele tuleb tõlge.",
+  "before": "Originaal",
+  "after": "Snap Translate'iga",
+  "k2": "Otse lehel",
+  "h2": "Paremklõps. <em>Tõlgitud.</em>",
+  "s2": "Vali mis tahes pildil <q>Tõlgi pilt</q>. Tõlge võtab üle originaali värvi, suuruse ja paksuse ning klõps nupul <q>Loend</q> näitab seda tekstina.",
+  "k3": "Mis tahes lehe osa",
+  "h3": "Või lohista üle <em>kõige, mida näed.</em>",
+  "s3": "Vajuta <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>T</kbd> või hüpikakna nuppu ja lohista üle teksti. Töötab ka videokaadritel, taustadel ja lõuenditel.",
+  "k4": "Või loendina",
+  "h4": "Iga rida <em>kopeerimiseks valmis.</em>",
+  "s4": "Iga tekst koos tõlkega kaardil pildi kõrval. Klõpsa real, et see kopeerida, või kopeeri kõik korraga.",
+  "k5": "Vali tõlkija",
+  "h5": "Kohe tasuta. <em>Tehisaruga nutikam.</em>",
+  "s5": "Kiire ei vaja võtit: see loeb pilti sinu arvutis ja Google Tõlge tõlgib teksti. Gemini, Claude või kohalik mudel loevad meeme, käekirja ja mis tahes keelt.",
+  "promises": [
+    [
+      "Tasuta, reklaamideta",
+      "Kontot pole vaja"
+    ],
+    [
+      "Pilt jääb sinu juurde",
+      "Kiire saadab ainult teksti"
+    ],
+    [
+      "Avatud lähtekood",
+      "Iga rida GitHubis"
+    ],
+    [
+      "42 keelt",
+      "Eesti, inglise, jaapani…"
+    ]
+  ],
+  "page_poster": {
+    "site": "Saigon Eats",
+    "nav": [
+      "Kohad",
+      "Juhendid",
+      "Kaart"
+    ],
+    "title": "Kus süüa sushit 1. linnaosas",
+    "meta": "Toidujuht · 5 min lugemist"
+  },
+  "page_menu": {
+    "site": "Saigon Eats",
+    "nav": [
+      "Kohad",
+      "Juhendid",
+      "Kaart"
+    ],
+    "title": "Hommikusöök vanalinnas",
+    "meta": "Reisipäevik · Hanoi"
+  }
+}

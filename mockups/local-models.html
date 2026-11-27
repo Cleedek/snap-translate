@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snap Translate: lokální modely jako v Subtitle Overlay (návrh)</title>
+<!-- The real popup styles, plus Subtitle Overlay's guided local setup (so-local-setup.css, copied from its popup.css). -->
+<link rel="stylesheet" href="../popup.css">
+<link rel="stylesheet" href="so-local-setup.css">
+<style>
+  :root {
+    --accent-tint: oklch(0.33 0.09 293); --accent-line: oklch(0.45 0.13 293); --accent-text: oklch(0.88 0.06 293);
+    --shadow: oklch(0.1 0.01 290 / .5); --star: oklch(0.84 0.16 84);
+  }
+  body { width: auto; padding: 36px 32px 56px; background: oklch(0.13 0.006 290); }
+  .doc { max-width: 1260px; margin: 0 auto; }
+  .doc > h1 { font-size: 22px; margin: 0 0 6px; }
+  .lead { color: var(--muted); margin: 0 0 22px; max-width: 110ch; font-size: 13px; }
+  .row { display: flex; gap: 26px; align-items: flex-start; }
+  .col { width: 384px; display: flex; flex-direction: column; gap: 10px; }
+  .tag { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+  .tag.new { color: var(--link); }
+  .why { color: var(--muted); font-size: 12px; margin: 0; line-height: 1.5; }
+  .popup { background: var(--bg); border-radius: 12px; padding: 14px; box-shadow: 0 0 0 1px var(--line); }
+  .popup .segmented { grid-template-columns: repeat(5, 1fr); margin: 8px 0 12px; }
+  .popup .segmented button { padding: 6px 4px; font-size: 12px; }
+  .ai-fields { display: flex; flex-direction: column; gap: 6px; }
+  .ls-step.done .ls-t { color: var(--success); }
+  .q { letter-spacing: 1px; color: var(--accent-text); }
+  .q i { font-style: normal; color: var(--line-strong); }
+  .status { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); margin: 0 0 10px; }
+  .status .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--success); }
+  .pick { display: grid; gap: 8px; padding: 12px; border-radius: 12px; border: 1px solid var(--accent-line); background: color-mix(in oklch, var(--accent-tint) 55%, var(--bg)); }
+  .pick h4 { margin: 0; font-size: 13px; display: flex; gap: 7px; align-items: center; }
+  .pick h4 svg { color: var(--star); flex: none; }
+  .pick p { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.45; }
+  .pick .acts { display: flex; gap: 6px; }
+  .pick .acts button { padding: 6px 12px; }
+  .compare { display: grid; gap: 5px; font-size: 11.5px; color: var(--faint); }
+  .web { margin-top: 40px; display: flex; gap: 26px; align-items: flex-start; }
+  .web-card { width: 640px; padding: 22px 24px; border-radius: 14px; background: #f7f5fb; color: #1d1a24; font-size: 13px; }
+  .web-card h3 { margin: 0 0 4px; font-size: 19px; }
+  .web-card .sub { margin: 0 0 14px; color: #5d5868; }
+  .web-card table { width: 100%; border-collapse: collapse; }
+  .web-card th { text-align: left; font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: #7a7486; padding: 6px 8px; border-bottom: 1px solid #e3dfea; }
+  .web-card td { padding: 8px; border-bottom: 1px solid #eeeaf3; }
+  .web-card .ok { color: #2f8a4c; font-weight: 600; }
+  .web-card .no { color: #9a94a5; }
+  .web-card .foot { margin: 12px 0 0; font-size: 12px; color: #5d5868; }
+  .notes { width: 560px; font-size: 13px; color: var(--muted); line-height: 1.55; }
+  .notes h3 { color: var(--text); font-size: 15px; margin: 0 0 8px; }
+  .notes ul { margin: 0 0 14px; padding-left: 18px; }
+  .notes b { color: var(--text); }
+  .placeholder { margin: 26px 0 0; padding: 10px 14px; border: 1px dashed var(--line-strong); border-radius: 10px; color: var(--muted); font-size: 12.5px; max-width: 110ch; }
+</style>
+</head>
+<body>
+<div class="doc">
+  <h1>Lokální modely ve Snap Translate, po vzoru Subtitle Overlay</h1>
+  <p class="lead">Dnes je "Local" jen prázdné políčko s adresou a seznam modelů, který je pro nového člověka prázdný. Návrh přenáší, co funguje v Subtitle Overlay: průvodce ve 3 krocích, jeden doporučený model pro tvůj jazyk ve velikostech, slib "každý měsíc testujeme nové modely" a kartu s novým doporučením, když radar najde lepší model. Texty v popupu jsou anglicky jako v rozšíření, poznámky česky.</p>
+
+  <div class="row">
+    <!-- ---------- Today ---------- -->
+    <div class="col">
+      <span class="tag">Dnes</span>
+      <p class="why">Člověk musí vědět, co je Ollama, sám najít model, který "vidí obrázky", a stáhnout ho v Terminálu. Pak teprve uvidí něco jiného než chybu.</p>
+      <div class="popup">
+        <span class="setting-label">Translator</span>
+        <div class="segmented" role="radiogroup">
+          <button>Quick</button><button>Gemini</button><button>Claude</button><button aria-selected="true">Local</button><button>Other</button>
+        </div>
+        <div class="ai-fields">
+          <label class="label">Server address</label>
+          <input type="text" placeholder="http://localhost:11434">
+          <p class="hint">Free and offline. Ollama uses port 11434, LM Studio port 1234. Pick a model that can see pictures (a vision model).</p>
+          <div class="setting-head" style="margin-top:6px"><span class="setting-label">Model</span><select class="compact"><option></option></select></div>
+          <p class="hint error">No models found. Download a vision model first, for example in Ollama.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------- Proposal 1: first setup ---------- -->
+    <div class="col">
+      <span class="tag new">Návrh 1 · první nastavení</span>
+      <p class="why">Místo chyby průvodce. Krok 1 se odškrtne sám, jakmile Ollama běží. V kroku 2 je model vybraný pro jazyk, do kterého překládáš, ve velikostech, které ho opravdu zvládají.</p>
+      <div class="popup">
+        <span class="setting-label">Translator</span>
+        <div class="segmented" role="radiogroup">
+          <button>Quick</button><button>Gemini</button><button>Claude</button><button aria-selected="true">Local</button><button>Other</button>
+        </div>
+        <div class="ls">
+          <div class="ls-head">
+            <h3>Read any picture, free and offline</h3>
+            <p class="ls-lead">A model on your computer reads the picture and translates it. Memes, handwriting and small print too, with no key and no daily limit.</p>
+          </div>
+          <div class="ls-facts"><span class="ls-fact free">Free, no account</span><span class="ls-fact">Stays on your computer</span><span class="ls-fact">About 3.3 GB download</span><span class="ls-fact">Needs 8 GB of RAM</span></div>
+          <ol class="ls-steps">
+            <li class="ls-step done"><span class="ls-n">✓</span><div><div class="ls-t">Ollama is running</div></div></li>
+            <li class="ls-step now">
+              <span class="ls-n">2</span>
+              <div>
+                <div class="ls-t-row" style="display:flex;justify-content:space-between;align-items:center"><div class="ls-t">Download the reading model</div><span class="lang-pill">🇨🇿 Czech</span></div>
+                <div class="size-seg" role="radiogroup">
+                  <button role="radio" aria-checked="false">Most accurate<small>8.1 GB</small></button>
+                  <button role="radio" aria-checked="false" disabled>Balanced<small>not yet</small></button>
+                  <button role="radio" aria-checked="true">Smallest<small>3.3 GB</small></button>
+                </div>
+                <div class="size-panel">
+                  <div class="top"><b>Gemma 3 4B</b><span>Picked for Czech</span></div>
+                  <dl class="size-stats">
+                    <div><dt>Reads Czech</dt><dd class="q">●●●<i>●●</i><small>a few slips</small></dd></div>
+                    <div><dt>Per picture</dt><dd>~6 s<small>on a laptop</small></dd></div>
+                    <div><dt>Memory</dt><dd>8 GB<small>or more</small></dd></div>
+                  </dl>
+                </div>
+                <div class="ls-act"><button type="button" class="primary wide" style="width:100%">Download</button></div>
+                <div class="size-promise">
+                  <svg width="14" height="14" viewBox="0 0 16 16"><path d="M8 1.5 9.8 5.6l4.4.4-3.3 2.9 1 4.3L8 11 4.1 13.2l1-4.3L1.8 6l4.4-.4Z" fill="currentColor"/></svg>
+                  <span>We test new free models every month and keep the best one for each size.</span>
+                  <button type="button" class="ls-link">Why this model?</button>
+                </div>
+                <p class="ls-cmd"><span>Or in Terminal:</span> <code>ollama pull gemma3:4b</code> <button type="button">Copy</button></p>
+              </div>
+            </li>
+            <li class="ls-step"><span class="ls-n">3</span><div><div class="ls-t">Right-click a picture, choose Translate picture</div></div></li>
+          </ol>
+          <p class="ls-more"><span>Use LM Studio or another address?</span> <button type="button" class="ls-link">Set it up yourself</button></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------- Proposal 2: monthly new pick ---------- -->
+    <div class="col">
+      <span class="tag new">Návrh 2 · nové doporučení z radaru</span>
+      <p class="why">Když měsíční kontrola najde model, který tvůj jazyk čte líp, ukáže se jednou tahle karta. Nic se nestáhne samo a starý model funguje dál. Stejné pravidlo jako v Subtitle Overlay: doporučí jen model, který umí všech 42 jazyků.</p>
+      <div class="popup">
+        <span class="setting-label">Translator</span>
+        <div class="segmented" role="radiogroup">
+          <button>Quick</button><button>Gemini</button><button>Claude</button><button aria-selected="true">Local</button><button>Other</button>
+        </div>
+        <p class="status"><span class="dot"></span>Connected to Ollama · Gemma 3 4B</p>
+        <div class="pick">
+          <h4><svg width="14" height="14" viewBox="0 0 16 16"><path d="M8 1.5 9.8 5.6l4.4.4-3.3 2.9 1 4.3L8 11 4.1 13.2l1-4.3L1.8 6l4.4-.4Z" fill="currentColor"/></svg>New pick for Czech, Smallest size</h4>
+          <p>In this month's test it read Czech menus and memes with fewer mistakes than your model, at about the same size.</p>
+          <div class="compare">
+            <div class="ls-bar"><span>Yours</span><i style="--w: 60%"></i><b>6/10</b></div>
+            <div class="ls-bar after"><span>New</span><i style="--w: 80%"></i><b>8/10</b></div>
+          </div>
+          <div class="acts"><button type="button" class="primary">Download (3.9 GB)</button><button type="button" class="ghost">Not now</button></div>
+          <p>Your current model keeps working. You can delete it after the switch.</p>
+        </div>
+        <div class="setting-head" style="margin-top:12px"><span class="setting-label">Model size</span><select class="compact"><option>Smallest</option></select></div>
+        <p class="hint">Gemma 3 4B · 3.3 GB in Ollama · <a href="#">Delete</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="web">
+    <div class="web-card">
+      <h3>Free local models we recommend</h3>
+      <p class="sub">For reading and translating pictures on your own computer. Tested every month on real menus, posters and memes.</p>
+      <table>
+        <tr><th>Language</th><th>Most accurate</th><th>Smallest</th><th>Last test</th></tr>
+        <tr><td>🇨🇿 Czech</td><td>Gemma 3 12B</td><td>Gemma 3 4B</td><td>Dec 2026</td></tr>
+        <tr><td>🇯🇵 Japanese</td><td>Gemma 3 12B</td><td class="no">not yet</td><td>Dec 2026</td></tr>
+        <tr><td>🇸🇦 Arabic</td><td>Gemma 3 12B</td><td class="no">not yet</td><td>Dec 2026</td></tr>
+        <tr><td colspan="4" style="color:#7a7486">… all 42 languages</td></tr>
+      </table>
+      <p class="foot">The extension shows the right one for your language when you pick Local. <span class="ok">Same list for Subtitle Overlay</span> where the model fits both.</p>
+    </div>
+    <div class="notes">
+      <h3>Návrh 3 · na webu (cleedek.com, Snap Translate i Subtitle Overlay)</h3>
+      <ul>
+        <li>Jedna sekce "Doporučené lokální modely" na stránce projektu, generovaná z výsledků měsíční kontroly. Je to i dobrý obsah pro vyhledávače ("best free local model for Czech").</li>
+        <li>Jeden radar pro obě rozšíření: v ~/model-watch přidat druh <b>"vision"</b> (modely, které čtou obrázky) vedle "text" a "speech". Měsíční úkol pak hodnotí i pro Snap Translate.</li>
+      </ul>
+      <h3>Co je jinak než v Subtitle Overlay</h3>
+      <ul>
+        <li>Snap Translate potřebuje model, který <b>vidí obrázky</b>. Gemma 3 4B a 12B to podle Ollamy umí, ale na čtení textu v obrázcích ve 42 jazycích jsme je <b>netestovali</b>.</li>
+        <li>Lokální model jen odhaduje, kde text v obrázku je, takže "On picture" sedí hůř než u Quick nebo Gemini. Průvodce to musí říct na rovinu.</li>
+        <li>Potřeba nový test: ~/model-watch/bench pro obrázky (plakát, jídelní lístek, mem, rukopis × 42 jazyků), stejně jako se testovaly titulky.</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="placeholder"><b>Zástupné údaje:</b> názvy modelů, velikosti, rychlost, hodnocení 6/10 a 8/10 i tabulka na webu jsou jen pro ukázku rozvržení. Nic z toho zatím není změřené pro Snap Translate.</p>
+</div>
+</body>
+</html>

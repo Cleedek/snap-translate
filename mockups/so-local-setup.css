@@ -1,0 +1,75 @@
+/* Local, never set up: a guide instead of an error. */
+.ls { display: flex; flex-direction: column; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.ls[hidden], .ls-ready[hidden] { display: none; }
+.ls h3 { margin: 0; font-size: 14px; font-weight: 650; color: var(--text); }
+.ls-lead { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
+.ls-score { display: grid; gap: 5px; font-size: 11.5px; color: var(--faint); }
+.ls-bar { display: grid; grid-template-columns: 56px 1fr 32px; gap: 8px; align-items: center; }
+.ls-bar i { display: block; height: 6px; border-radius: 3px; background: var(--line); }
+.ls-bar i::before { content: ""; display: block; width: var(--w); height: 100%; border-radius: inherit; background: var(--line-strong); }
+.ls-bar.after i::before { background: var(--accent); }
+.ls-bar b { font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; text-align: end; }
+.ls-bar.after span, .ls-bar.after b { color: var(--text); font-weight: 600; }
+.ls-facts { display: flex; flex-wrap: wrap; gap: 6px; }
+.ls-fact { padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); font-size: 11.5px; color: var(--muted); }
+.ls-fact.free { color: var(--success); border-color: color-mix(in oklch, var(--success) 40%, var(--line)); }
+.ls-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.ls-step { display: grid; grid-template-columns: 22px 1fr; gap: 10px; }
+.ls-n { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--line-strong); font-size: 11.5px; font-weight: 650; color: var(--muted); }
+.ls-step.now .ls-n { background: var(--accent); border-color: var(--accent); color: oklch(0.99 0.003 290); }
+.ls-step.done .ls-n { background: color-mix(in oklch, var(--success) 22%, transparent); border-color: transparent; color: var(--success); }
+.ls-t { font-size: 13px; line-height: 22px; font-weight: 500; color: var(--muted); }
+.ls-step.now .ls-t { font-weight: 600; color: var(--text); }
+.ls-body[hidden], #lsPullStart[hidden], #lsPullRun[hidden] { display: none; }
+.ls-d { margin: 2px 0 0; font-size: 11.5px; color: var(--faint); }
+.ls-act { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.ls-act button, .ls-btn { padding: 6px 12px; }
+.ls-btn { display: inline-flex; align-items: center; border-radius: 8px; border: 1px solid var(--accent); background: var(--accent); color: oklch(0.99 0.003 290); font-weight: 600; text-decoration: none; }
+.ls-btn:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+.ls-wait { display: flex; align-items: center; gap: 6px; margin: 8px 0 0; font-size: 11.5px; color: var(--faint); }
+.ls-pulse { flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--faint); animation: ls-pulse 1.4s ease-in-out infinite; }
+.ls-cmd { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0 0; font-size: 11.5px; color: var(--faint); }
+.ls-cmd code { padding: 2px 6px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font-size: 11.5px; user-select: all; }
+.ls-cmd button { padding: 1px 8px; font-size: 11.5px; }
+.ls-track { height: 6px; margin-top: 8px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.ls-track i { display: block; width: 0; height: 100%; border-radius: inherit; background: var(--accent); transition: width .4s var(--ease); }
+.ls-row { font-variant-numeric: tabular-nums; }
+.ls-more { margin: 0; font-size: 11.5px; color: var(--faint); }
+.ls-link { padding: 0; border: 0; background: none; color: var(--link); font-size: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.ls-link:hover { background: none; color: var(--text); }
+.ls-ready { margin: 0; padding: 10px 12px; border-radius: 10px; background: color-mix(in oklch, var(--success) 12%, transparent); font-size: 12.5px; color: var(--text); }
+/* Local model sizes: the guide's switch and panel, the size row in the AI
+   settings, and the card when there's a newer pick (popup.js "model sizes"). */
+.ls-t-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.lang-pill { flex: none; display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 999px; background: var(--accent-tint); color: var(--accent-text); font-size: 11.5px; font-weight: 600; line-height: 18px; }
+.lang-pill[hidden], #lsNotYet[hidden], #lsWhyText[hidden], #sizeField[hidden], #sizeChange[hidden], #localPick[hidden] { display: none; }
+.size-seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-top: 8px; padding: 3px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); }
+.size-seg button { display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 6px 4px; border: 0; border-radius: 7px; background: none; color: var(--muted); font-size: 12px; }
+.size-seg button small { font-size: 10.5px; color: var(--faint); font-variant-numeric: tabular-nums; }
+.size-seg button[aria-checked="true"] { background: var(--bg); color: var(--text); font-weight: 600; box-shadow: 0 1px 3px var(--shadow), 0 0 0 1px var(--line-strong); }
+.size-seg button[aria-checked="true"] small { color: var(--muted); }
+.size-seg button:disabled { opacity: .45; }
+.size-seg.locked { opacity: .55; pointer-events: none; }
+.size-panel, .size-prog { margin: 8px 0 10px; padding: 11px 12px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); }
+.size-panel .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.size-panel .top b { font-size: 13.5px; }
+.size-panel .top span { font-size: 11px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--success); }
+.size-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 0; }
+.size-stats div { padding: 7px 8px; border-radius: 8px; background: var(--bg); }
+.size-stats dt { font-size: 10.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--faint); }
+.size-stats dd { margin: 2px 0 0; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.size-stats dd small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); }
+.size-diff { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
+.size-prog b { font-size: 13px; }
+.size-prog .ls-d { font-variant-numeric: tabular-nums; }
+#lsPullStart .ls-act { margin-top: 0; }
+.size-promise { display: grid; grid-template-columns: 14px 1fr auto; gap: 8px; align-items: start; margin-top: 10px; font-size: 12px; color: var(--muted); }
+.size-promise svg { margin-top: 2px; color: var(--star); }
+.size-promise .ls-link { font-size: 12px; line-height: inherit; white-space: nowrap; }
+.size-why { margin: 8px 0 0 22px; padding: 9px 11px; border-radius: 8px; background: var(--panel-hover); font-size: 12px; line-height: 1.45; color: var(--muted); }
+.size-why p { margin: 0; }
+.size-why ol { margin: 6px 0 0; padding-inline-start: 18px; }
+#sizeChange .size-panel { margin-top: 0; }
+#sizeChange .ls-d { margin-top: 6px; }
+#localPick > .size-prog { margin: 0; }
+.size-done { display: grid; gap: 8px; }

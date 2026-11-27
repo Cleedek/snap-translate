@@ -6,7 +6,7 @@ Nincs több képernyőkép, mentés, feltöltés egy MI-be, olvasás és visszat
 ★ Kattints jobb gombbal egy képre és válaszd a "Kép fordítása" lehetőséget, vagy húzd az egeret az oldal bármely része fölé
 ★ A fordítás egyenesen a képre kerül, oda, ahol az eredeti szöveg volt
 ★ Inkább lista? Lásd minden sort a kép mellett, és egy kattintással másold ki
-★ 31 nyelvre fordít
+★ 42 nyelvre fordít
 ★ Ingyenes az első kattintástól: nincs kulcs, nincs fiók, a kép a gépeden marad
 ★ Okosabb MI-vel, ha szeretnéd: Gemini, Claude, helyi modell vagy bármilyen OpenAI-kompatibilis API
 ★ Videóképkockák, hátterek és vásznak is: bármi, amit az oldalon látsz
@@ -31,10 +31,10 @@ VÁLASSZ FORDÍTÓT
 • Claude: használat szerint fizetős, a saját API-kulcsoddal
 • Helyi: ingyenes és offline, Ollamával vagy LM Studióval és egy képeket értő modellel
 • Egyéb: bármilyen OpenAI-kompatibilis API, például az OpenRouter
-• Fordít: vietnámira, csehre, angolra, szlovákra, németre, franciára, spanyolra, olaszra, portugálra, lengyelre, magyarra, ukránra, hollandra, svédre, dánra, norvégra, finnre, görögre, törökre, románra, horvátra, kínaira (egyszerűsített és hagyományos), japánra, koreaira, thaira, indonézre, malájra, filippínóra, hindire és arabra
+• Fordít: vietnámira, csehre, angolra, szlovákra, németre, franciára, spanyolra, olaszra, portugálra, lengyelre, magyarra, ukránra, hollandra, svédre, dánra, norvégra, finnre, görögre, törökre, románra, horvátra, kínaira (egyszerűsített és hagyományos), japánra, koreaira, thaira, indonézre, malájra, filippínóra, hindire, arabra, oroszra, bolgárra, szerbre, szlovénre, litvánra, lettre, észtre, katalánra, bengálira, perzsára és héberre
 
-FELÜLET 31 NYELVEN
-A felugró ablak és minden, amit a Snap Translate az oldalon mutat, mind a 31 nyelven elérhető, amelyre fordít, az arabot is beleértve (jobbról balra). A böngésződet követi, vagy válassz a "Nyelv és megjelenés" alatt. Sötét vagy világos megjelenés, vagy a böngésző szerint.
+FELÜLET 42 NYELVEN
+A felugró ablak és minden, amit a Snap Translate az oldalon mutat, mind a 42 nyelven elérhető, amelyre fordít, az arabot is beleértve (jobbról balra). A böngésződet követi, vagy válassz a "Nyelv és megjelenés" alatt. Sötét vagy világos megjelenés, vagy a böngésző szerint.
 
 ADATVÉDELEM
 Semmi sem hagyja el a böngésződet, amíg nem kérsz fordítást. A Gyorssal a kép a gépeden marad, és csak a benne talált szöveg megy a Google Fordítóhoz. MI-fordítóval csak a kiválasztott terület képernyőképe megy az adott szolgáltatóhoz, a te API-kulcsoddal. A kulcsok csak ezen az eszközön tárolódnak. Nincs analitika, nincsenek fiókok. A bővítmény csak abban a lapon fut, ahol fordítást indítasz, sosem minden oldalon. Ha a "Hiba vagy ötlet?" gombbal írsz nekem, az üzenet e-mailben ér el, és semmi sem megy el, amíg meg nem nyomod a Küldés gombot.

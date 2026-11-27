@@ -6,7 +6,7 @@ Gata cu captura de ecran, salvarea, încărcarea într-un AI, cititul și întoa
 ★ Dă clic dreapta pe o imagine și alege "Tradu imaginea", sau trage peste orice parte a paginii
 ★ Traducerea ajunge direct pe imagine, acolo unde era textul original
 ★ Preferi o listă? Vezi fiecare rând lângă imagine și dă clic ca să-l copiezi
-★ Traduce în 31 de limbi
+★ Traduce în 42 de limbi
 ★ Gratuit de la primul clic: fără cheie, fără cont, imaginea rămâne pe calculatorul tău
 ★ Mai isteț cu AI, dacă vrei: Gemini, Claude, un model local sau orice API compatibil cu OpenAI
 ★ Și cadre video, fundaluri și canvas: tot ce vezi pe pagină
@@ -31,10 +31,10 @@ ALEGE TRADUCĂTORUL
 • Claude: plătit după utilizare, cu propria ta cheie API
 • Local: gratuit și offline cu Ollama sau LM Studio și un model care vede imagini
 • Altul: orice API compatibil cu OpenAI, de exemplu OpenRouter
-• Traduce în: vietnameză, cehă, engleză, slovacă, germană, franceză, spaniolă, italiană, portugheză, poloneză, maghiară, ucraineană, neerlandeză, suedeză, daneză, norvegiană, finlandeză, greacă, turcă, română, croată, chineză (simplificată și tradițională), japoneză, coreeană, thailandeză, indoneziană, malaieză, filipineză, hindi, arabă
+• Traduce în: vietnameză, cehă, engleză, slovacă, germană, franceză, spaniolă, italiană, portugheză, poloneză, maghiară, ucraineană, neerlandeză, suedeză, daneză, norvegiană, finlandeză, greacă, turcă, română, croată, chineză (simplificată și tradițională), japoneză, coreeană, thailandeză, indoneziană, malaieză, filipineză, hindi, arabă, rusă, bulgară, sârbă, slovenă, lituaniană, letonă, estonă, catalană, bengaleză, persană, ebraică
 
-INTERFAȚĂ ÎN 31 DE LIMBI
-Popupul și tot ce arată Snap Translate pe pagină sunt în toate cele 31 de limbi în care traduce, inclusiv araba (de la dreapta la stânga). Urmează browserul tău, sau alege din "Limbă și aspect". Aspect întunecat sau luminos, ori ca în browser.
+INTERFAȚĂ ÎN 42 DE LIMBI
+Popupul și tot ce arată Snap Translate pe pagină sunt în toate cele 42 de limbi în care traduce, inclusiv araba (de la dreapta la stânga). Urmează browserul tău, sau alege din "Limbă și aspect". Aspect întunecat sau luminos, ori ca în browser.
 
 CONFIDENȚIALITATE
 Nimic nu iese din browserul tău până nu ceri o traducere. Cu Rapid, imaginea rămâne pe calculatorul tău și doar textul găsit în ea ajunge la Google Traducere. Cu un traducător AI, o captură doar a zonei alese ajunge la acel furnizor, cu cheia ta API. Cheile sunt salvate doar pe acest dispozitiv. Fără analize, fără conturi. Extensia rulează doar în fila în care pornești o traducere, niciodată pe toate site-urile. Dacă îmi scrii prin "Problemă sau idee?", mesajul ajunge la mine pe e-mail și nimic nu se trimite până nu apeși Trimite.

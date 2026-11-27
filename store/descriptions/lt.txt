@@ -1,0 +1,53 @@
+Išverčia tekstą paveikslėliuose tiesiai ten, kur jis yra puslapyje.
+
+Užteks "ekrano kopija, išsaugoti, įkelti į DI, perskaityti, grįžti". Spustelėk paveikslėlį dešiniuoju pelės mygtuku arba pažymėk pele bet kurią puslapio dalį, ir Snap Translate ištrins originalų tekstą iš paveikslėlio bei įrašys vertimą jo vietoje, ta pačia spalva, dydžiu ir storiu. Skaitosi taip, lyg paveikslėlis būtų sukurtas tavo kalba.
+
+★ SVARBIAUSIA
+★ Dešiniuoju pelės mygtuku spustelėk paveikslėlį ir pasirink "Išversti paveikslėlį" arba pažymėk pele bet kurią puslapio dalį
+★ Vertimas atsiduria tiesiai paveikslėlyje, ten, kur buvo originalus tekstas
+★ Patogiau sąrašu? Kiekviena eilutė šalia paveikslėlio, spustelėk ją ir nukopijuosi
+★ Verčia į 42 kalbas
+★ Nemokamai nuo pirmo spustelėjimo: be rakto, be paskyros, paveikslėlis lieka tavo kompiuteryje
+★ Protingiau su DI, jei nori: Gemini, Claude, vietinis modelis ar bet kuri su OpenAI suderinama API
+★ Taip pat vaizdo kadrai, fonai ir drobės: viskas, ką matai puslapyje
+★ Nemokama ir atvirojo kodo: be reklamų, be paskyros, be sekimo
+
+━━━━━━━━━━━━━━━━━━━━
+
+DU BŪDAI PRADĖTI
+• Dešiniuoju pelės mygtuku spustelėk paveikslėlį ir pasirink "Išversti paveikslėlį"
+• Arba paspausk Alt + Shift + T (⌥ ⇧ T Mac kompiuteryje), dešiniuoju pelės mygtuku spustelėk puslapį ir pasirink "Išversti sritį…" arba naudok mygtuką iškylančiajame lange, tada pažymėk pele tekstą, kurį nori išversti. Veikia ir vaizdo kadruose, fonuose bei drobėse
+• Esc atšaukia; kitą spartųjį klavišą galima nustatyti Chrome sparčiųjų klavišų nustatymuose
+
+PAVEIKSLĖLYJE ARBA SĄRAŠE
+• Paveikslėlyje (numatytasis): originalus tekstas ištrinamas iš paveikslėlio, o jo vietoje įrašomas vertimas, su spalva, dydžiu, storiu ir lygiuote, išmatuotais iš paveikslėlio. Visa tai vyksta tavo kompiuteryje ir nieko nekainuoja
+• Per ilgas savo vietai vertimas gauna mažą burbulą šalia, su linija iki originalo
+• Sąrašas: kiekvienas tekstas su vertimu kortelėje šalia paveikslėlio. Spustelėk eilutę, kad ją nukopijuotum, arba kopijuok visas iš karto
+• Vardai, kainos ir tekstas, kuris jau yra tavo kalba, lieka nepakitę
+
+PASIRINK VERTĖJĄ
+• Greitas (numatytasis): nemokamai, raktas nereikalingas. Vietnamietišką ir anglišką tekstą perskaito tavo kompiuteryje, tada išverčia Google vertėjas. Geriausiai tinka aiškiam tekstui, pvz., meniu, įrašams ir ekrano kopijoms
+• Gemini: nemokamas raktas iš Google AI Studio, su dienos limitais. Daug geriau perskaito memus, rašyseną ir dekoratyvius šriftus bet kuria kalba
+• Claude: mokama pagal naudojimą su tavo paties API raktu
+• Vietinis: nemokamai ir neprisijungus su Ollama ar LM Studio ir vision modeliu
+• Kita: bet kuri su OpenAI suderinama API, pavyzdžiui, OpenRouter
+• Verčia į: vietnamiečių, čekų, anglų, slovakų, vokiečių, prancūzų, ispanų, italų, portugalų, lenkų, vengrų, ukrainiečių, rusų, bulgarų, serbų, slovėnų, lietuvių, latvių, estų, katalonų, olandų, švedų, danų, norvegų, suomių, graikų, turkų, rumunų, kroatų, supaprastintoji kinų, tradicinė kinų, japonų, korėjiečių, tajų, indoneziečių, malajiečių, filipiniečių, hindi, bengalų, arabų, persų, hebrajų
+
+SĄSAJA 42 KALBOMIS
+Iškylantysis langas ir viskas, ką Snap Translate rodo puslapyje, yra visomis 42 kalbomis, į kurias jis verčia, įskaitant arabų, hebrajų ir persų (iš dešinės į kairę). Kalba imama iš naršyklės arba pasirink ją skiltyje "Kalba ir išvaizda". Tamsi ar šviesi išvaizda arba kaip naršyklėje.
+
+PRIVATUMAS
+Niekas neišeina iš tavo naršyklės, kol nepaprašai vertimo. Su Greitas paveikslėlis lieka tavo kompiuteryje, o į Google vertėją siunčiamas tik jame rastas tekstas. Su DI vertėju tam teikėjui siunčiama tik tavo pasirinktos srities ekrano kopija, su tavo API raktu. Raktai saugomi tik šiame įrenginyje. Jokios analitikos, jokių paskyrų. Plėtinys veikia tik tame skirtuke, kuriame pradedi vertimą, niekada visose svetainėse. Jei parašai man per "Problema ar idėja?", žinutė pasiekia mane el. paštu, ir niekas neišsiunčiama, kol nepaspaudi "Siųsti".
+
+PROBLEMA AR IDĖJA?
+Spustelėk "Problema ar idėja?" iškylančiojo lango apačioje ir parašyk man. Perskaitau kiekvieną žinutę.
+
+ATVIRASIS KODAS
+Visas plėtinys yra atvirojo kodo (GPL-3.0), todėl kiekvienas gali patikrinti, ką tiksliai jis daro: github.com/Cleedek/snap-translate. Jei jis tau patinka, žvaigždutė GitHub padeda kitiems jį rasti.
+
+PAREMK KŪRĖJĄ
+Snap Translate yra nemokamas ir be reklamų. Jei jis tau sutaupo kelias ekrano kopijas per dieną, iškylančiajame lange yra puslapis "Paremti kūrėją" su Ko-fi ir dar keliais mokėjimo būdais. Visiškai neprivaloma, ir ačiū!
+
+Su 💜 sukūrė Cleedek Vietname.
+
+Iš Subtitle Overlay ir Edge Trim kūrėjo.

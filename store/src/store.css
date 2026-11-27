@@ -22,6 +22,8 @@ body { font-family: var(--font); color: var(--text); -webkit-font-smoothing: ant
 :root { --font: Inter, var(--script-font, system-ui), sans-serif; }
 .script .headline { letter-spacing: 0; line-height: 1.18; }
 .script .kicker, .script .tag { letter-spacing: .04em; }
+/* Spacing pulls apart the joined letters of Indic scripts. */
+:is(.script-hi, .script-bn) :is(.kicker, .tag) { letter-spacing: 0; }
 .script-ja, .script-zh_CN, .script-zh_TW { line-break: strict; }
 /* Japanese has no spaces: lines break between phrases, not inside a word. A phrase like トリミング完了。
    is 8 characters, so headlines are a little smaller to fit it on one line of the 430 px column. */

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Five ideas for the promo images: ?c=1…5 picks one, ?size=tile (440 × 280) or marquee (1400 × 560).
+       store/render-promo.mjs saves them as PNG in store/images/en/concepts/. English only until one is chosen. -->
+  <title>Snap Translate promo concepts</title>
+  <link rel="stylesheet" href="store.css">
+  <style>
+    .violet {
+      background:
+        radial-gradient(rgb(255 255 255 / .13) 1px, transparent 1.6px) 0 0 / 14px 14px,
+        linear-gradient(135deg, #8b5cf6, #6d28d9 55%, #5b21b6);
+    }
+    .light { background: radial-gradient(700px 400px at 90% 0%, rgb(124 58 237 / .16), transparent 70%), #f7f5ff; color: #17141f; }
+    .abs { position: absolute; margin: 0; }
+    .title { font-weight: 800; letter-spacing: -.03em; line-height: 1; white-space: nowrap; }
+    .tagline { font-weight: 600; letter-spacing: -.01em; white-space: nowrap; }
+    .icon { display: block; border-radius: 22%; box-shadow: 0 6px 18px rgb(30 10 70 / .35); }
+    .tagx { font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .sticker {
+      display: grid; place-items: center; border-radius: 50%; background: #ff5a5f; color: #fff; text-align: center;
+      font-weight: 800; line-height: .95; letter-spacing: -.01em; transform: rotate(-14deg);
+      box-shadow: 0 6px 18px rgb(80 10 30 / .4);
+    }
+    .bracket { position: absolute; border: 0 solid #fff; }
+    .handle {
+      position: absolute; display: grid; place-items: center; border-radius: 50%; background: #fff; color: #6d28d9;
+      box-shadow: 0 4px 14px rgb(0 0 0 / .35);
+    }
+    .mini-menu {
+      position: absolute; padding: 5px; border-radius: 9px; background: rgb(246 245 250 / .97); color: #1b1a21;
+      box-shadow: 0 14px 40px rgb(0 0 0 / .45); font-size: 12px; white-space: nowrap;
+    }
+    .mini-menu div { padding: 4px 9px; border-radius: 5px; }
+    .mini-menu .ours { display: flex; align-items: center; gap: 7px; background: #0b63ce; color: #fff; }
+    .mini-menu hr { margin: 4px 6px; border: 0; border-top: 1px solid #d9d6e2; }
+    .chip {
+      position: absolute; padding: 6px 11px; border-radius: 999px; white-space: nowrap; font-weight: 600;
+      background: rgb(255 255 255 / .07); border: 1px solid rgb(199 184 255 / .28); color: var(--text);
+      font-family: Inter, "Noto Sans JP", "Noto Sans KR", "Noto Sans Arabic", "Noto Sans Hebrew", "Noto Sans Devanagari", "Noto Sans Thai", "Noto Sans Bengali", sans-serif;
+    }
+    .swap-line { font-family: "Be Vietnam Pro", Inter, sans-serif; font-weight: 800; letter-spacing: -.02em; white-space: nowrap; }
+    .strike { color: #a49fb3; text-decoration: line-through; text-decoration-thickness: .08em; text-decoration-color: #8b5cf6; }
+    .glow-line { position: absolute; height: 3px; border-radius: 2px; background: #a78bfa; box-shadow: 0 0 14px 3px rgb(167 139 250 / .8); }
+    .m-text { position: absolute; left: 80px; width: 520px; }
+    .m-kicker { display: flex; align-items: center; gap: 14px; margin: 0 0 22px; font-size: 16px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--lavender); }
+    .m-head { margin: 0; font-size: 62px; line-height: 1.04; font-weight: 800; letter-spacing: -.03em; }
+    .m-head em { font-style: normal; color: var(--lavender); }
+    .light .m-head em { color: #6d28d9; }
+    .light .m-kicker { color: #6d28d9; }
+    .m-sub { margin: 22px 0 0; font-size: 19px; line-height: 1.5; color: var(--body); }
+    .light .m-sub { color: #57536a; }
+  </style>
+</head>
+<body>
+  <div id="canvas" class="canvas"></div>
+
+  <script src="pictures.js"></script>
+  <script src="common.js"></script>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const concept = Number(params.get('c') || 1);
+    const tile = params.get('size') !== 'marquee';
+    const canvas = document.getElementById('canvas');
+    canvas.classList.add(tile ? 'tile' : 'marquee');
+
+    const T = {
+      tag: 'Translated where it is.',
+      free: ['100%', 'FREE'],
+      before: 'Original', after: 'Translated',
+      h1: 'Text in pictures, <em>translated where it is.</em>',
+      s1: 'Right-click a picture or drag over any part of the page. The original text is wiped and the translation set in its place.',
+      h2: 'Snap a picture. <em>Read it in your language.</em>',
+      s2: 'Same colour, size and weight as the original, right on the page. Free, no key, the picture stays on your computer.',
+      t3: 'Right-click. Translated.',
+      h3: 'Right-click. <em>Translated.</em>',
+      s3: 'Pick "Translate picture" on any picture, or drag over menus, posters, memes and video frames.',
+      t4: 'Reads as if it were made in your language.',
+      h4: 'Reads as if it were made <em>in your language.</em>',
+      s4: 'The original text is wiped from the picture and the translation set in its place. No screenshots, no uploads.',
+      t5: 'Translated into 42 languages.',
+      h5: 'Text in pictures. <em>Translated into 42 languages.</em>',
+      s5: 'Free from the first click. Smarter with Gemini, Claude or a local model if you want it.',
+      menu: ['Open Image in New Tab', 'Save Image As…', 'Copy Image', 'Search Image with Google'],
+      ours: 'Translate picture',
+    };
+    // "Fresh sushi every day" as Google Translate answers it (copy/gt), for concept 5.
+    const CHIPS = [['ja', '🇯🇵'], ['ar', '🇸🇦'], ['cs', '🇨🇿'], ['ko', '🇰🇷'], ['he', '🇮🇱'], ['de', '🇩🇪'], ['hi', '🇮🇳'], ['uk', '🇺🇦'], ['fr', '🇫🇷'], ['th', '🇹🇭'], ['es', '🇪🇸'], ['zh_CN', '🇨🇳']];
+
+    const ICON = (s) => `<img class="icon" src="../../icons/icon128.png" width="${s}" height="${s}" alt="">`;
+    const at = (html, style, cls = 'abs') => put(el('div', cls, html, style));
+    function sticker(x, y, d) {
+      at(`<span>${T.free[0]}<br>${T.free[1]}</span>`, `left:${x}px;top:${y}px;width:${d}px;height:${d}px;font-size:${d * .2}px`, 'abs sticker');
+    }
+    // The icon's four corner marks around a box.
+    function brackets(x, y, w, h, arm, stroke, color = '#fff') {
+      const s = `width:${arm}px;height:${arm}px;border-color:${color};`;
+      at('', `${s}left:${x}px;top:${y}px;border-top-width:${stroke}px;border-left-width:${stroke}px`, 'bracket');
+      at('', `${s}left:${x + w - arm}px;top:${y}px;border-top-width:${stroke}px;border-right-width:${stroke}px`, 'bracket');
+      at('', `${s}left:${x + w - arm}px;top:${y + h - arm}px;border-bottom-width:${stroke}px;border-right-width:${stroke}px`, 'bracket');
+      at('', `${s}left:${x}px;top:${y + h - arm}px;border-bottom-width:${stroke}px;border-left-width:${stroke}px`, 'bracket');
+    }
+    // A picture (canvas), with an optional crop window (cx, cy, cw, ch in the picture's own 300-px units).
+    function pic(source, { x, y, size, clip = '', radius = 8, shadow = true }) {
+      const c = picture(source, size, size, `left:${x}px;top:${y}px;border-radius:${radius}px;${shadow ? 'box-shadow:0 18px 50px rgb(0 0 0 / .45);' : ''}${clip}`);
+      put(c);
+      return c;
+    }
+    function marqueeText(n, top = 150) {
+      const box = put(el('div', 'm-text', null, `top:${top}px`));
+      box.append(el('p', 'm-kicker', `${ICON(40)}<span>Snap Translate</span>`), el('h1', 'm-head', T[`h${n}`]), el('p', 'm-sub', T[`s${n}`]));
+      return box;
+    }
+
+    async function draw() {
+      await StorePictures.load();
+      const vi = (await StorePictures.draw('poster', 'vi')).canvas;
+      const en = (await StorePictures.draw('poster', 'en')).canvas;
+
+      // ---------- 1: before / after slider, the name in a bar under it (Edge Trim's chosen layout) ----------
+      if (concept === 1) {
+        // Two halves: the original poster on the left, the translated one on the right, each showing its text.
+        const S = tile ? { w: 440, h: 280, bar: 78, size: 350, px: -10, py: -50 } : { w: 1400, h: 560, bar: 120, size: 620, px: 40, py: -82 };
+        const top = S.h - S.bar, half = S.w / 2;
+        pic(vi, { x: S.px, y: S.py, size: S.size, clip: `clip-path:inset(${-S.py}px ${S.size + S.px - half}px ${S.size + S.py - top}px 0);`, radius: 0, shadow: false });
+        pic(en, { x: half + S.px, y: S.py, size: S.size, clip: `clip-path:inset(${-S.py}px 0 ${S.size + S.py - top}px 0);`, radius: 0, shadow: false });
+        at('', `left:${half - 1.5}px;top:0;width:3px;height:${top}px;background:#fff;box-shadow:0 0 12px rgb(0 0 0 / .3)`);
+        const hd = tile ? 30 : 52;
+        at(`<svg width="${hd * .5}" height="${hd * .5}" viewBox="0 0 16 16"><path d="M6 3 2 8l4 5M10 3l4 5-4 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+          `left:${half - hd / 2}px;top:${top / 2 - hd / 2}px;width:${hd}px;height:${hd}px`, 'handle');
+        // Labels as small dark pills low in each half, over the plate, clear of the headline.
+        const pill = (text, x, color) => at(text, `left:${x}px;top:${top - (tile ? 30 : 50)}px;padding:${tile ? '4px 8px' : '7px 14px'};border-radius:999px;background:rgb(21 18 31 / .86);color:${color};${tile ? 'font-size:10px' : 'font-size:15px'}`, 'abs tagx');
+        pill(T.before, half - (tile ? 84 : 150), '#d8d2c6');
+        pill(T.after, S.w - (tile ? 100 : 175), 'var(--lavender)');
+        at('', `left:0;top:${top}px;width:${S.w}px;height:${S.bar}px;background:#15121f`);
+        const ic = tile ? 42 : 64;
+        at(ICON(ic), `left:${tile ? 20 : 40}px;top:${top + (S.bar - ic) / 2}px`);
+        at(`<div class="title" style="font-size:${tile ? 25 : 38}px">Snap Translate</div><div class="tagline" style="margin-top:${tile ? 4 : 6}px;font-size:${tile ? 13 : 19}px;color:var(--lavender)">${T.tag}</div>`,
+          `left:${tile ? 74 : 124}px;top:${top + (tile ? 18 : 28)}px`);
+        tile ? sticker(352, 196, 74) : sticker(1262, 412, 110);
+      }
+
+      // ---------- 2: the icon's corner marks around the translated poster, on violet ----------
+      if (concept === 2) {
+        canvas.classList.add('violet');
+        if (tile) {
+          brackets(150, 16, 140, 140, 34, 6);
+          pic(en, { x: 166, y: 32, size: 108 });
+          at(`<div class="title" style="font-size:38px;text-align:center">Snap Translate</div><div class="tagline" style="margin-top:8px;font-size:15px;text-align:center;color:#e9e2ff">${T.tag}</div>`,
+            'left:0;top:178px;width:440px');
+          at(ICON(40), 'left:18px;top:18px');
+          sticker(356, 14, 70);
+        } else {
+          marqueeText(2, 128);
+          brackets(830, 60, 440, 440, 90, 14);
+          pic(en, { x: 870, y: 100, size: 360 });
+          sticker(1228, 34, 110);
+        }
+      }
+
+      // ---------- 3: the right-click moment ----------
+      if (concept === 3) {
+        const menu = (x, y, scale) => {
+          const m = at(`<div>${T.menu[0]}</div><div>${T.menu[1]}</div><div>${T.menu[2]}</div><hr><div>${T.menu[3]}</div><hr><div class="ours"><img src="../../icons/icon32.png" width="14" height="14" alt="">${T.ours}</div>`,
+            `left:${x}px;top:${y}px;transform:scale(${scale});transform-origin:0 0`, 'mini-menu');
+          return m;
+        };
+        if (tile) {
+          pic(vi, { x: 214, y: 22, size: 236 });
+          menu(262, 104, .82);
+          at(CURSOR, 'left:378px;top:226px;transform:scale(.8)');
+          at(ICON(40), 'left:24px;top:30px');
+          at(`<div class="title" style="font-size:31px;line-height:1.05">Right-click.<br><span style="color:var(--lavender)">Translated.</span></div>`, 'left:24px;top:96px');
+          at('<div class="tagline" style="font-size:14px;color:var(--body)">Snap Translate</div>', 'left:24px;top:190px');
+          sticker(130, 196, 62);
+        } else {
+          marqueeText(3, 150);
+          pic(vi, { x: 780, y: 40, size: 480 });
+          menu(905, 230, 1.35);
+          at(CURSOR, 'left:1190px;top:442px;transform:scale(1.2)');
+          pic(en, { x: 1150, y: 300, size: 200, radius: 10 });
+          at(`<span class="tagx" style="color:var(--lavender)">${T.after}</span>`, 'left:1150px;top:512px');
+        }
+      }
+
+      // ---------- 4: the swap, typographic, light ----------
+      if (concept === 4) {
+        canvas.classList.add('light');
+        if (tile) {
+          at('<div class="swap-line strike" style="font-size:26px">Sushi tươi mỗi ngày</div>', 'left:0;top:40px;width:440px;text-align:center');
+          at('<div class="swap-line" style="font-size:33px;color:#17141f">Fresh sushi every day</div>', 'left:0;top:86px;width:440px;text-align:center');
+          brackets(22, 26, 396, 120, 26, 5, '#7c3aed');
+          at(ICON(40), 'left:30px;top:190px');
+          at(`<div class="title" style="font-size:24px">Snap Translate</div><div class="tagline" style="margin-top:4px;font-size:12.5px;color:#6d28d9">${T.t4}</div>`, 'left:82px;top:192px');
+        } else {
+          marqueeText(4, 140);
+          at('<div class="swap-line strike" style="font-size:50px">Sushi tươi mỗi ngày</div>', 'left:720px;top:150px;width:620px;text-align:center');
+          at('<div class="swap-line" style="font-size:72px;color:#17141f">Fresh sushi<br>every day</div>', 'left:720px;top:236px;width:620px;text-align:center;line-height:1.05');
+          brackets(730, 120, 600, 320, 60, 10, '#7c3aed');
+        }
+      }
+
+      // ---------- 5: one line, many languages ----------
+      if (concept === 5) {
+        const gt = {};
+        await Promise.all(CHIPS.map(async ([c]) => { gt[c] = (await (await fetch(`copy/gt/${c}.json`)).json()).poster[1]; }));
+        await Promise.all(['Noto Sans JP', 'Noto Sans KR', 'Noto Sans Arabic', 'Noto Sans Hebrew', 'Noto Sans Devanagari', 'Noto Sans Thai', 'Noto Sans SC'].map((f) => new Promise((r) => {
+          const l = el('link'); l.rel = 'stylesheet'; l.href = `https://fonts.googleapis.com/css2?family=${f.replace(/ /g, '+')}:wght@600&display=block`; l.onload = l.onerror = r; document.head.append(l);
+        })));
+        await document.fonts.ready;
+        const chip = (c, flag, x, y, fs, op = 1) => at(`${flag} ${gt[c]}`, `left:${x}px;top:${y}px;font-size:${fs}px;opacity:${op}`, 'chip');
+        if (tile) {
+          // Two centred rows of short lines, so none runs off the edge.
+          const row = (codes, y) => {
+            const r = at('', `left:0;top:${y}px;width:440px;display:flex;justify-content:center;gap:8px`);
+            for (const c of codes) { const [, f] = CHIPS.find((x) => x[0] === c); const ch = el('span', 'chip', `${f} ${gt[c]}`, 'position:static;font-size:11px'); r.append(ch); }
+          };
+          row(['ja', 'he', 'ko'], 16);
+          row(['zh_CN', 'hi', 'cs'], 236);
+          at(`${ICON(46)}`, 'left:197px;top:72px');
+          at(`<div class="title" style="font-size:30px;text-align:center">Snap Translate</div><div class="tagline" style="margin-top:6px;font-size:15px;text-align:center;color:var(--lavender)">${T.t5}</div>`, 'left:0;top:128px;width:440px');
+        } else {
+          marqueeText(5, 120);
+          pic(vi, { x: 900, y: 150, size: 260 });
+          const spots = [[720, 70], [960, 52], [1150, 108], [690, 190], [1190, 200], [660, 300], [1190, 310], [680, 410], [930, 480], [1190, 410], [650, 500], [1210, 500]];
+          CHIPS.forEach(([c, f], i) => chip(c, f, spots[i][0], spots[i][1], 17, .97));
+        }
+      }
+
+      await document.fonts.ready;
+      window.shotReady = true;
+    }
+    draw().catch((e) => { document.title = 'error: ' + e.message; console.error(e); });
+  </script>
+</body>
+</html>

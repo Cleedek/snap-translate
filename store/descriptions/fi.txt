@@ -6,7 +6,7 @@ Ei enää kuvakaappausta, tallennusta, lataamista tekoälylle, lukemista ja taka
 ★ Napsauta kuvaa hiiren oikealla ja valitse "Käännä kuva", tai vedä sivun minkä tahansa kohdan yli
 ★ Käännös menee suoraan kuvaan, siihen missä alkuperäinen teksti oli
 ★ Mieluummin luettelo? Näet jokaisen rivin kuvan vieressä ja kopioit sen napsautuksella
-★ Kääntää 31 kielelle
+★ Kääntää 42 kielelle
 ★ Ilmainen ensimmäisestä napsautuksesta: ei avainta, ei tiliä, kuva pysyy tietokoneellasi
 ★ Fiksumpi tekoälyllä, jos haluat: Gemini, Claude, paikallinen malli tai mikä tahansa OpenAI-yhteensopiva API
 ★ Myös videokuvat, taustat ja canvas-alueet: kaikki, mitä sivulla näet
@@ -31,10 +31,10 @@ VALITSE KÄÄNTÄJÄ
 • Claude: maksullinen käytön mukaan, omalla API-avaimellasi
 • Paikallinen: ilmainen ja offline Ollaman tai LM Studion ja kuvia näkevän mallin kanssa
 • Muu: mikä tahansa OpenAI-yhteensopiva API, esimerkiksi OpenRouter
-• Kääntää kielille: vietnam, tšekki, englanti, slovakki, saksa, ranska, espanja, italia, portugali, puola, unkari, ukraina, hollanti, ruotsi, tanska, norja, suomi, kreikka, turkki, romania, kroatia, kiina (yksinkertaistettu ja perinteinen), japani, korea, thai, indonesia, malaiji, filipino, hindi, arabia
+• Kääntää kielille: vietnam, tšekki, englanti, slovakki, saksa, ranska, espanja, italia, portugali, puola, unkari, ukraina, hollanti, ruotsi, tanska, norja, suomi, kreikka, turkki, romania, kroatia, kiina (yksinkertaistettu ja perinteinen), japani, korea, thai, indonesia, malaiji, filipino, hindi, arabia, venäjä, bulgaria, serbia, sloveeni, liettua, latvia, viro, katalaani, bengali, persia, heprea
 
-KÄYTTÖLIITTYMÄ 31 KIELELLÄ
-Ponnahdusikkuna ja kaikki, mitä Snap Translate näyttää sivulla, on saatavilla kaikilla 31 kielellä, joille se kääntää, arabia mukaan lukien (oikealta vasemmalle). Kieli seuraa selaintasi, tai valitse se kohdasta "Kieli ja ulkoasu". Tumma tai vaalea ulkoasu, tai sama kuin selaimessa.
+KÄYTTÖLIITTYMÄ 42 KIELELLÄ
+Ponnahdusikkuna ja kaikki, mitä Snap Translate näyttää sivulla, on saatavilla kaikilla 42 kielellä, joille se kääntää, arabia mukaan lukien (oikealta vasemmalle). Kieli seuraa selaintasi, tai valitse se kohdasta "Kieli ja ulkoasu". Tumma tai vaalea ulkoasu, tai sama kuin selaimessa.
 
 YKSITYISYYS
 Mikään ei lähde selaimestasi ennen kuin pyydät käännöstä. Nopealla kuva pysyy tietokoneellasi ja vain siitä löytynyt teksti menee Google Kääntäjälle. Tekoälykääntäjällä vain valitsemasi alueen kuvakaappaus menee kyseiselle palveluntarjoajalle, API-avaimesi kanssa. Avaimet tallennetaan vain tälle laitteelle. Ei analytiikkaa, ei tilejä. Laajennus toimii vain välilehdellä, jolla aloitat käännöksen, ei koskaan kaikilla sivustoilla. Jos kirjoitat minulle kohdasta "Ongelma tai idea?", viestisi tulee minulle sähköpostina, eikä mitään lähetetä ennen kuin painat Lähetä.

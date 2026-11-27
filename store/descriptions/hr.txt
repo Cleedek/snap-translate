@@ -6,7 +6,7 @@ Gotovo je sa snimkama zaslona, spremanjem, učitavanjem u AI, čitanjem i vraća
 ★ Desnom tipkom kliknite sliku i odaberite "Prevedi sliku" ili povucite preko bilo kojeg dijela stranice
 ★ Prijevod ide izravno na sliku, ondje gdje je bio izvorni tekst
 ★ Više volite popis? Vidite svaki redak pokraj slike i kopirate ga klikom
-★ Prevodi na 31 jezik
+★ Prevodi na 42 jezika
 ★ Besplatno od prvog klika: bez ključa, bez računa, slika ostaje na vašem računalu
 ★ Pametnije s AI-jem ako želite: Gemini, Claude, lokalni model ili bilo koji API kompatibilan s OpenAI-jem
 ★ I kadrovi videa, pozadine i canvas elementi: sve što vidite na stranici
@@ -31,10 +31,10 @@ ODABERITE PREVODITELJ
 • Claude: plaća se prema upotrebi, s vašim vlastitim API ključem
 • Lokalni: besplatno i izvanmrežno s Ollamom ili LM Studiom i modelom koji vidi slike
 • Drugo: bilo koji API kompatibilan s OpenAI-jem, na primjer OpenRouter
-• Prevodi na: vijetnamski, češki, engleski, slovački, njemački, francuski, španjolski, talijanski, portugalski, poljski, mađarski, ukrajinski, nizozemski, švedski, danski, norveški, finski, grčki, turski, rumunjski, hrvatski, kineski (pojednostavljeni i tradicionalni), japanski, korejski, tajlandski, indonezijski, malajski, filipinski, hindski, arapski
+• Prevodi na: vijetnamski, češki, engleski, slovački, njemački, francuski, španjolski, talijanski, portugalski, poljski, mađarski, ukrajinski, nizozemski, švedski, danski, norveški, finski, grčki, turski, rumunjski, hrvatski, kineski (pojednostavljeni i tradicionalni), japanski, korejski, tajlandski, indonezijski, malajski, filipinski, hindski, arapski, ruski, bugarski, srpski, slovenski, litavski, latvijski, estonski, katalonski, bengalski, perzijski, hebrejski
 
-SUČELJE NA 31 JEZIKU
-Skočni prozor i sve što Snap Translate prikazuje na stranici postoji na svih 31 jezika na koje prevodi, uključujući arapski (zdesna nalijevo). Prati vaš preglednik, ili odaberite jezik u "Jezik i izgled". Tamni ili svijetli izgled, ili kao u pregledniku.
+SUČELJE NA 42 JEZIKA
+Skočni prozor i sve što Snap Translate prikazuje na stranici postoji na svih 42 jezika na koje prevodi, uključujući arapski (zdesna nalijevo). Prati vaš preglednik, ili odaberite jezik u "Jezik i izgled". Tamni ili svijetli izgled, ili kao u pregledniku.
 
 PRIVATNOST
 Ništa ne napušta vaš preglednik dok ne zatražite prijevod. S Brzim slika ostaje na vašem računalu, a Google Prevoditelju ide samo tekst pronađen u njoj. S AI prevoditeljem tom pružatelju ide snimka samo područja koje ste odabrali, s vašim API ključem. Ključevi se spremaju samo na ovom uređaju. Bez analitike, bez računa. Proširenje radi samo u kartici u kojoj pokrenete prijevod, nikad na svim web-mjestima. Ako mi pišete putem "Problem ili ideja?", poruka mi stiže e-poštom i ništa se ne šalje dok ne pritisnete Pošalji.

@@ -6,7 +6,7 @@ Wala nang screenshot, save, upload sa AI, basa, at balik. I-right-click ang isan
 ★ I-right-click ang isang larawan at piliin ang "Isalin ang larawan", o i-drag sa anumang bahagi ng page
 ★ Diretso sa larawan ang salin, kung saan naroon ang orihinal na teksto
 ★ Mas gusto ng listahan? Makita ang bawat linya sa tabi ng larawan at i-click para kopyahin
-★ Nagsasalin sa 31 wika
+★ Nagsasalin sa 42 wika
 ★ Libre mula sa unang click: walang key, walang account, nasa computer mo lang ang larawan
 ★ Mas matalino gamit ang AI kung gusto mo: Gemini, Claude, isang lokal na model, o anumang API na compatible sa OpenAI
 ★ Pati mga frame ng video, background, at canvas: anumang nakikita mo sa page
@@ -31,10 +31,10 @@ PUMILI NG TAGASALIN
 • Claude: may bayad ayon sa paggamit, gamit ang sarili mong API key
 • Lokal: libre at offline gamit ang Ollama o LM Studio at isang model na nakakakita ng larawan
 • Iba pa: anumang API na compatible sa OpenAI, halimbawa ang OpenRouter
-• Nagsasalin sa: Vietnamese, Czech, English, Slovak, German, French, Spanish, Italian, Portuguese, Polish, Hungarian, Ukrainian, Dutch, Swedish, Danish, Norwegian, Finnish, Greek, Turkish, Romanian, Croatian, Chinese (Simplified at Traditional), Japanese, Korean, Thai, Indonesian, Malay, Filipino, Hindi, Arabic
+• Nagsasalin sa: Vietnamese, Czech, English, Slovak, German, French, Spanish, Italian, Portuguese, Polish, Hungarian, Ukrainian, Dutch, Swedish, Danish, Norwegian, Finnish, Greek, Turkish, Romanian, Croatian, Chinese (Simplified at Traditional), Japanese, Korean, Thai, Indonesian, Malay, Filipino, Hindi, Arabic, Russian, Bulgarian, Serbian, Slovenian, Lithuanian, Latvian, Estonian, Catalan, Bengali, Persian, Hebrew
 
-INTERFACE SA 31 WIKA
-Ang popup at lahat ng ipinapakita ng Snap Translate sa page ay nasa lahat ng 31 wikang maisasalin nito, kasama ang Arabic (mula kanan pakaliwa). Sumusunod ito sa browser mo, o pumili sa "Wika at hitsura". Madilim o maliwanag na hitsura, o katulad ng browser.
+INTERFACE SA 42 WIKA
+Ang popup at lahat ng ipinapakita ng Snap Translate sa page ay nasa lahat ng 42 wikang maisasalin nito, kasama ang Arabic (mula kanan pakaliwa). Sumusunod ito sa browser mo, o pumili sa "Wika at hitsura". Madilim o maliwanag na hitsura, o katulad ng browser.
 
 PRIVACY
 Walang lumalabas sa browser mo hangga't hindi ka humihingi ng salin. Sa Mabilis, nasa computer mo lang ang larawan at ang tekstong nakita rito lang ang napupunta sa Google Translate. Sa isang AI na tagasalin, screenshot lang ng lugar na pinili mo ang napupunta sa provider na iyon, kasama ang API key mo. Sa device na ito lang naka-save ang mga key. Walang analytics, walang account. Tumatakbo lang ang extension sa tab kung saan mo sinimulan ang salin, hindi kailanman sa lahat ng site. Kung susulat ka sa akin sa "Problema o ideya?", aabot sa akin ang mensahe mo sa email, at walang maipapadala hangga't hindi mo pinipindot ang Ipadala.

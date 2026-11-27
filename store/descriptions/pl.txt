@@ -6,7 +6,7 @@ Koniec ze zrzutem ekranu, zapisywaniem, wrzucaniem do AI, czytaniem i powrotem. 
 ★ Kliknij obraz prawym przyciskiem i wybierz "Przetłumacz obraz" albo przeciągnij po dowolnej części strony
 ★ Tłumaczenie trafia prosto na obraz, tam, gdzie był oryginalny tekst
 ★ Wolisz listę? Zobacz każdą linijkę obok obrazu i kliknij, by ją skopiować
-★ Tłumaczy na 31 języków
+★ Tłumaczy na 42 języki
 ★ Za darmo od pierwszego kliknięcia: bez klucza, bez konta, obraz zostaje na twoim komputerze
 ★ Mądrzej z AI, jeśli chcesz: Gemini, Claude, lokalny model albo dowolne API zgodne z OpenAI
 ★ Także klatki wideo, tła i elementy canvas: wszystko, co widzisz na stronie
@@ -31,10 +31,10 @@ WYBIERZ TŁUMACZA
 • Claude: płatny za użycie, z twoim własnym kluczem API
 • Lokalny: za darmo i offline z Ollamą lub LM Studio i modelem, który widzi obrazy
 • Inny: dowolne API zgodne z OpenAI, na przykład OpenRouter
-• Tłumaczy na: wietnamski, czeski, angielski, słowacki, niemiecki, francuski, hiszpański, włoski, portugalski, polski, węgierski, ukraiński, niderlandzki, szwedzki, duński, norweski, fiński, grecki, turecki, rumuński, chorwacki, chiński (uproszczony i tradycyjny), japoński, koreański, tajski, indonezyjski, malajski, filipiński, hindi, arabski
+• Tłumaczy na: wietnamski, czeski, angielski, słowacki, niemiecki, francuski, hiszpański, włoski, portugalski, polski, węgierski, ukraiński, niderlandzki, szwedzki, duński, norweski, fiński, grecki, turecki, rumuński, chorwacki, chiński (uproszczony i tradycyjny), japoński, koreański, tajski, indonezyjski, malajski, filipiński, hindi, arabski, rosyjski, bułgarski, serbski, słoweński, litewski, łotewski, estoński, kataloński, bengalski, perski, hebrajski
 
-INTERFEJS W 31 JĘZYKACH
-Popup i wszystko, co Snap Translate pokazuje na stronie, jest we wszystkich 31 językach, na które tłumaczy, także po arabsku (od prawej do lewej). Dopasowuje się do przeglądarki albo wybierz język w "Język i wygląd". Ciemny lub jasny wygląd albo jak w przeglądarce.
+INTERFEJS W 42 JĘZYKACH
+Popup i wszystko, co Snap Translate pokazuje na stronie, jest we wszystkich 42 językach, na które tłumaczy, także po arabsku (od prawej do lewej). Dopasowuje się do przeglądarki albo wybierz język w "Język i wygląd". Ciemny lub jasny wygląd albo jak w przeglądarce.
 
 PRYWATNOŚĆ
 Nic nie opuszcza twojej przeglądarki, dopóki nie poprosisz o tłumaczenie. Z Szybkim obraz zostaje na twoim komputerze, a do Tłumacza Google trafia tylko znaleziony w nim tekst. Z tłumaczem AI do tego dostawcy trafia zrzut tylko wybranego obszaru, z twoim kluczem API. Klucze są zapisane tylko na tym urządzeniu. Bez analityki, bez kont. Rozszerzenie działa tylko w karcie, w której zaczynasz tłumaczenie, nigdy na wszystkich stronach. Jeśli napiszesz do mnie przez "Problem czy pomysł?", wiadomość trafi do mnie e-mailem, a nic nie zostanie wysłane, dopóki nie naciśniesz Wyślij.

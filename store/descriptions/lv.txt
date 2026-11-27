@@ -1,0 +1,53 @@
+Pārtulko tekstu attēlos tieši tur, kur tas ir lapā.
+
+Pietiek ar "ekrānuzņēmums, saglabāt, augšupielādēt MI, izlasīt, atgriezties". Noklikšķini ar labo pogu uz attēla vai pavelc pāri jebkurai lapas daļai, un Snap Translate izdzēš oriģinālo tekstu no attēla un tā vietā ievieto tulkojumu, tajā pašā krāsā, izmērā un biezumā. Lasās tā, it kā attēls būtu veidots tavā valodā.
+
+★ GALVENAIS
+★ Ar labo pogu noklikšķini uz attēla un izvēlies "Tulkot attēlu" vai pavelc pāri jebkurai lapas daļai
+★ Tulkojums nonāk tieši attēlā, tur, kur bija oriģinālais teksts
+★ Ērtāk sarakstā? Katra rinda blakus attēlam, noklikšķini uz tās, lai nokopētu
+★ Tulko 42 valodās
+★ Bez maksas no pirmā klikšķa: bez atslēgas, bez konta, attēls paliek tavā datorā
+★ Gudrāk ar MI, ja vēlies: Gemini, Claude, lokāls modelis vai jebkurš ar OpenAI saderīgs API
+★ Arī video kadri, foni un audekli: viss, ko redzi lapā
+★ Bez maksas un atvērtā koda: bez reklāmām, bez konta, bez izsekošanas
+
+━━━━━━━━━━━━━━━━━━━━
+
+DIVI VEIDI, KĀ SĀKT
+• Ar labo pogu noklikšķini uz attēla un izvēlies "Tulkot attēlu"
+• Vai nospied Alt + Shift + T (⌥ ⇧ T Mac datorā), ar labo pogu noklikšķini uz lapas un izvēlies "Tulkot apgabalu…" vai izmanto pogu uznirstošajā logā, tad pavelc pāri tekstam, kuru gribi pārtulkot. Darbojas arī video kadros, fonos un audeklos
+• Esc atceļ; citu īsinājumtaustiņu var iestatīt Chrome īsinājumtaustiņu iestatījumos
+
+ATTĒLĀ VAI SARAKSTĀ
+• Attēlā (noklusējums): oriģinālais teksts tiek izdzēsts no attēla un tā vietā ievietots tulkojums, ar krāsu, izmēru, biezumu un līdzinājumu, kas izmērīti no attēla. Tas viss notiek tavā datorā un neko nemaksā
+• Tulkojums, kas ir par garu savai vietai, saņem nelielu burbuli blakus ar līniju līdz oriģinālam
+• Saraksts: katrs teksts ar tulkojumu kartītē blakus attēlam. Noklikšķini uz rindas, lai to nokopētu, vai kopē visas uzreiz
+• Vārdi, cenas un teksts, kas jau ir tavā valodā, paliek nemainīgi
+
+IZVĒLIES TULKOTĀJU
+• Ātrais (noklusējums): bez maksas, atslēga nav vajadzīga. Vjetnamiešu un angļu tekstu nolasa tavā datorā, tad to pārtulko Google tulkotājs. Vislabāk derīgs skaidram tekstam, piemēram, ēdienkartēm, ierakstiem un ekrānuzņēmumiem
+• Gemini: bezmaksas atslēga no Google AI Studio, ar dienas limitiem. Daudz labāk nolasa mēmus, rokrakstu un dekoratīvus fontus jebkurā valodā
+• Claude: maksā par lietošanu ar tavu paša API atslēgu
+• Lokāls: bez maksas un bezsaistē ar Ollama vai LM Studio un vision modeli
+• Cits: jebkurš ar OpenAI saderīgs API, piemēram, OpenRouter
+• Tulko valodās: vjetnamiešu, čehu, angļu, slovāku, vācu, franču, spāņu, itāļu, portugāļu, poļu, ungāru, ukraiņu, krievu, bulgāru, serbu, slovēņu, lietuviešu, latviešu, igauņu, katalāņu, holandiešu, zviedru, dāņu, norvēģu, somu, grieķu, turku, rumāņu, horvātu, ķīniešu vienkāršotā, ķīniešu tradicionālā, japāņu, korejiešu, taju, indonēziešu, malajiešu, filipīniešu, hindi, bengāļu, arābu, persiešu, ivrits
+
+SASKARNE 42 VALODĀS
+Uznirstošais logs un viss, ko Snap Translate rāda lapā, ir pieejams visās 42 valodās, uz kurām tas tulko, ieskaitot arābu, ivritu un persiešu (no labās uz kreiso). Tas seko tavam pārlūkam, vai izvēlies valodu sadaļā "Valoda un izskats". Tumšs vai gaišs izskats, vai tāds pats kā pārlūkā.
+
+PRIVĀTUMS
+Nekas neiziet no tava pārlūka, kamēr tu nepalūdz tulkojumu. Ar Ātrais attēls paliek tavā datorā, un uz Google tulkotāju tiek nosūtīts tikai tajā atrastais teksts. Ar MI tulkotāju šim pakalpojumu sniedzējam tiek nosūtīts tikai tevis izvēlētā apgabala ekrānuzņēmums, ar tavu API atslēgu. Atslēgas tiek glabātas tikai šajā ierīcē. Nekādas analītikas, nekādu kontu. Paplašinājums darbojas tikai cilnē, kurā sāc tulkošanu, nekad visās vietnēs. Ja raksti man caur "Problēma vai ideja?", ziņa nonāk pie manis e-pastā, un nekas netiek nosūtīts, kamēr nenospied "Sūtīt".
+
+PROBLĒMA VAI IDEJA?
+Noklikšķini "Problēma vai ideja?" uznirstošā loga apakšā un uzraksti man. Es izlasu katru ziņu.
+
+ATVĒRTAIS KODS
+Viss paplašinājums ir atvērtā koda (GPL-3.0), tāpēc ikviens var pārbaudīt, ko tieši tas dara: github.com/Cleedek/snap-translate. Ja tev tas patīk, zvaigzne GitHub palīdz citiem to atrast.
+
+ATBALSTI AUTORU
+Snap Translate ir bez maksas un bez reklāmām. Ja tas tev ietaupa dažus ekrānuzņēmumus dienā, uznirstošajā logā ir lapa "Atbalstīt autoru" ar Ko-fi un vēl dažiem maksāšanas veidiem. Pilnīgi brīvprātīgi, un paldies!
+
+Ar 💜 radījis Cleedek Vjetnamā.
+
+No Subtitle Overlay un Edge Trim autora.

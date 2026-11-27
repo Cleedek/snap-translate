@@ -1,0 +1,53 @@
+Tõlgib piltidel oleva teksti otse seal, kus see lehel on.
+
+Aitab "ekraanipilt, salvesta, laadi tehisarule üles, loe, tule tagasi" ringist. Paremklõpsa pildil või lohista üle mis tahes lehe osa ning Snap Translate kustutab pildilt algse teksti ja paneb selle asemele tõlke, sama värvi, suuruse ja paksusega. See loeb nii, nagu oleks pilt tehtud sinu keeles.
+
+★ PEAMINE
+★ Paremklõpsa pildil ja vali "Tõlgi pilt" või lohista üle mis tahes lehe osa
+★ Tõlge läheb otse pildile, sinna, kus oli algne tekst
+★ Eelistad loendit? Iga rida pildi kõrval, klõpsa real, et see kopeerida
+★ Tõlgib 42 keelde
+★ Tasuta esimesest klõpsust: võtmeta, kontota, pilt jääb sinu arvutisse
+★ Soovi korral tehisaruga nutikam: Gemini, Claude, kohalik mudel või mis tahes OpenAI-ga ühilduv API
+★ Ka videokaadrid, taustad ja lõuendid: kõik, mida lehel näed
+★ Tasuta ja avatud lähtekoodiga: reklaamideta, kontota, jälgimiseta
+
+━━━━━━━━━━━━━━━━━━━━
+
+KAKS VIISI ALUSTAMISEKS
+• Paremklõpsa pildil ja vali "Tõlgi pilt"
+• Või vajuta Alt + Shift + T (Macis ⌥ ⇧ T), paremklõpsa lehel ja vali "Tõlgi ala…" või kasuta hüpikakna nuppu, seejärel lohista üle teksti, mida soovid tõlkida. Töötab ka videokaadritel, taustadel ja lõuenditel
+• Esc tühistab; teise kiirklahvi saab määrata Chrome'i kiirklahvide seadetes
+
+PILDIL VÕI LOENDINA
+• Pildil (vaikimisi): algne tekst kustutatakse pildilt ja selle asemele pannakse tõlge, pildilt mõõdetud värvi, suuruse, paksuse ja joondusega. Kõik see toimub sinu arvutis ega maksa midagi
+• Tõlge, mis on oma kohale liiga pikk, saab selle kõrvale väikese mulli joonega originaalini
+• Loend: iga tekst koos tõlkega kaardil pildi kõrval. Klõpsa real, et see kopeerida, või kopeeri kõik korraga
+• Nimed, hinnad ja juba sinu keeles olev tekst jäävad samaks
+
+VALI TÕLKIJA
+• Kiire (vaikimisi): tasuta, võtit pole vaja. Loeb vietnami- ja ingliskeelset teksti sinu arvutis, seejärel tõlgib Google Tõlge selle. Sobib kõige paremini puhtale tekstile, nagu menüüd, postitused ja ekraanipildid
+• Gemini: tasuta võti Google AI Studiost, päevaste limiitidega. Loeb meeme, käekirja ja kaunistatud fonte mis tahes keeles palju paremini
+• Claude: tasu kasutuse järgi sinu enda API-võtmega
+• Kohalik: tasuta ja võrguühenduseta Ollama või LM Studio ja vision-mudeliga
+• Muu: mis tahes OpenAI-ga ühilduv API, näiteks OpenRouter
+• Tõlgib keeltesse: vietnami, tšehhi, inglise, slovaki, saksa, prantsuse, hispaania, itaalia, portugali, poola, ungari, ukraina, vene, bulgaaria, serbia, sloveeni, leedu, läti, eesti, katalaani, hollandi, rootsi, taani, norra, soome, kreeka, türgi, rumeenia, horvaadi, lihtsustatud hiina, traditsiooniline hiina, jaapani, korea, tai, indoneesia, malai, filipiini, hindi, bengali, araabia, pärsia, heebrea
+
+LIIDES 42 KEELES
+Hüpikaken ja kõik, mida Snap Translate lehel näitab, on olemas kõigis 42 keeles, millesse see tõlgib, sealhulgas araabia, heebrea ja pärsia keeles (paremalt vasakule). See järgib sinu brauserit või vali keel jaotises "Keel ja välimus". Tume või hele välimus või sama mis brauseris.
+
+PRIVAATSUS
+Midagi ei lahku su brauserist enne, kui palud tõlget. Kiire puhul jääb pilt sinu arvutisse ja Google Tõlkesse läheb ainult sealt leitud tekst. Tehisaru-tõlkijaga läheb sellele teenusepakkujale ainult sinu valitud ala ekraanipilt koos sinu API-võtmega. Võtmeid hoitakse ainult selles seadmes. Analüütikat ega kontosid pole. Laiendus töötab ainult vahelehel, kus alustad tõlget, mitte kunagi kõigil saitidel. Kui kirjutad mulle "Probleem või idee?" kaudu, jõuab sõnum minuni e-postiga ja midagi ei saadeta enne, kui vajutad "Saada".
+
+PROBLEEM VÕI IDEE?
+Klõpsa hüpikakna allosas "Probleem või idee?" ja kirjuta mulle. Loen iga sõnumit.
+
+AVATUD LÄHTEKOOD
+Kogu laiendus on avatud lähtekoodiga (GPL-3.0), nii et igaüks saab kontrollida, mida see täpselt teeb: github.com/Cleedek/snap-translate. Kui see sulle meeldib, aitab täht GitHubis teistel seda leida.
+
+TOETA LOOJAT
+Snap Translate on tasuta ja reklaamideta. Kui see säästab sulle päevas mõne ekraanipildi, on hüpikaknas leht "Toeta loojat" Ko-fi ja veel mõne makseviisiga. Täiesti vabatahtlik, ja aitäh!
+
+Loonud 💜-ga Cleedek Vietnamis.
+
+Subtitle Overlay ja Edge Trimi loojalt.

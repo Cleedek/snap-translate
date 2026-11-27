@@ -6,7 +6,7 @@ Slut med skærmbillede, gem, upload til en AI, læs og gå tilbage. Højreklik p
 ★ Højreklik på et billede og vælg "Oversæt billede", eller træk hen over en hvilken som helst del af siden
 ★ Oversættelsen havner direkte på billedet, hvor den oprindelige tekst stod
 ★ Hellere en liste? Se hver linje ved siden af billedet, og klik for at kopiere den
-★ Oversætter til 31 sprog
+★ Oversætter til 42 sprog
 ★ Gratis fra første klik: ingen nøgle, ingen konto, billedet bliver på din computer
 ★ Klogere med AI, hvis du vil: Gemini, Claude, en lokal model eller enhver OpenAI-kompatibel API
 ★ Også videobilleder, baggrunde og canvas: alt, du ser på siden
@@ -31,10 +31,10 @@ VÆLG DIN OVERSÆTTER
 • Claude: betales efter forbrug, med din egen API-nøgle
 • Lokal: gratis og offline med Ollama eller LM Studio og en model, der kan se billeder
 • Anden: enhver OpenAI-kompatibel API, for eksempel OpenRouter
-• Oversætter til: vietnamesisk, tjekkisk, engelsk, slovakisk, tysk, fransk, spansk, italiensk, portugisisk, polsk, ungarsk, ukrainsk, nederlandsk, svensk, dansk, norsk, finsk, græsk, tyrkisk, rumænsk, kroatisk, kinesisk (forenklet og traditionelt), japansk, koreansk, thai, indonesisk, malajisk, filippinsk, hindi, arabisk
+• Oversætter til: vietnamesisk, tjekkisk, engelsk, slovakisk, tysk, fransk, spansk, italiensk, portugisisk, polsk, ungarsk, ukrainsk, nederlandsk, svensk, dansk, norsk, finsk, græsk, tyrkisk, rumænsk, kroatisk, kinesisk (forenklet og traditionelt), japansk, koreansk, thai, indonesisk, malajisk, filippinsk, hindi, arabisk, russisk, bulgarsk, serbisk, slovensk, litauisk, lettisk, estisk, catalansk, bengali, persisk, hebraisk
 
-BRUGERFLADE PÅ 31 SPROG
-Popuppen og alt, hvad Snap Translate viser på siden, findes på alle 31 sprog, det oversætter til, også arabisk (fra højre mod venstre). Det følger din browser, eller vælg under "Sprog og udseende". Mørkt eller lyst udseende, eller det samme som browseren.
+BRUGERFLADE PÅ 42 SPROG
+Popuppen og alt, hvad Snap Translate viser på siden, findes på alle 42 sprog, det oversætter til, også arabisk (fra højre mod venstre). Det følger din browser, eller vælg under "Sprog og udseende". Mørkt eller lyst udseende, eller det samme som browseren.
 
 PRIVATLIV
 Intet forlader din browser, før du beder om en oversættelse. Med Hurtig bliver billedet på din computer, og kun den tekst, der findes i det, sendes til Google Oversæt. Med en AI-oversætter sendes et skærmbillede af kun det valgte område til den udbyder, med din API-nøgle. Nøgler gemmes kun på denne enhed. Ingen analyse, ingen konti. Udvidelsen kører kun i den fane, hvor du starter en oversættelse, aldrig på alle websteder. Hvis du skriver til mig via "Problem eller idé?", når beskeden mig på e-mail, og intet sendes, før du trykker på Send.

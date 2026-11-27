@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Snap Translate"
+  },
+  "extDescription": {
+    "message": "Tradueix el text de les imatges just on és: clic dret sobre una imatge o arrossega per sobre de qualsevol part de la pàgina."
+  },
+  "cmdSelect": {
+    "message": "Selecciona una àrea per traduir"
+  }
+}

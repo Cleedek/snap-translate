@@ -27,7 +27,7 @@ function picture(source, w, h, style = '') {
 
 // Store languages (as in _locales and store/images) -> the extension's interface language (lib/locales).
 const uiCode = (store) => ({ pt_BR: 'pt', pt_PT: 'pt', fil: 'tl', zh_CN: 'zh-CN', zh_TW: 'zh-TW' }[store] || store);
-const RTL_LANGS = new Set(['ar']);
+const RTL_LANGS = new Set(['ar', 'fa', 'he']);
 // The language Snap Translate translates into on each store page: the page's own.
 const targetCode = uiCode;
 
@@ -35,6 +35,7 @@ const targetCode = uiCode;
 const SCRIPT_FONTS = {
   ja: ['Noto Sans JP', '日本語'], ko: ['Noto Sans KR', '한국어'], zh_CN: ['Noto Sans SC', '中文'], zh_TW: ['Noto Sans TC', '中文'],
   th: ['Noto Sans Thai', 'ไทย'], hi: ['Noto Sans Devanagari', 'हिन्दी'], ar: ['Noto Sans Arabic', 'عربي'],
+  fa: ['Noto Sans Arabic', 'فارسی'], he: ['Noto Sans Hebrew', 'עברית'], bn: ['Noto Sans Bengali', 'বাংলা'],
 };
 let scriptFontReady = Promise.resolve();
 function useScriptFont(lang) {

@@ -1,0 +1,53 @@
+Tradueix el text de les imatges just on és a la pàgina.
+
+Prou de "captura, desa, puja-ho a una IA, llegeix, torna". Fes clic amb el botó dret sobre una imatge o arrossega per sobre de qualsevol part de la pàgina, i Snap Translate esborra el text original de la imatge i hi col·loca la traducció, amb el mateix color, mida i gruix. Es llegeix com si la imatge s'hagués fet en el teu idioma.
+
+★ EL MÉS IMPORTANT
+★ Fes clic amb el botó dret sobre una imatge i tria "Tradueix la imatge", o arrossega per sobre de qualsevol part de la pàgina
+★ La traducció va directament a la imatge, on hi havia el text original
+★ Prefereixes una llista? Cada línia al costat de la imatge, fes-hi clic per copiar-la
+★ Tradueix a 42 idiomes
+★ Gratuït des del primer clic: sense clau, sense compte, la imatge es queda al teu ordinador
+★ Més llest amb IA si vols: Gemini, Claude, un model local o qualsevol API compatible amb OpenAI
+★ També fotogrames de vídeo, fons i llenços: tot el que veus a la pàgina
+★ Gratuït i de codi obert: sense anuncis, sense compte, sense seguiment
+
+━━━━━━━━━━━━━━━━━━━━
+
+DUES MANERES DE COMENÇAR
+• Fes clic amb el botó dret sobre una imatge i tria "Tradueix la imatge"
+• O prem Alt + Shift + T (⌥ ⇧ T al Mac), fes clic amb el botó dret a la pàgina i tria "Tradueix una àrea…", o fes servir el botó de la finestra emergent, i després arrossega per sobre del text que vols traduir. També funciona en fotogrames de vídeo, fons i llenços
+• Esc cancel·la; pots definir una altra drecera a la configuració de dreceres de Chrome
+
+A LA IMATGE O EN UNA LLISTA
+• A la imatge (per defecte): el text original s'esborra de la imatge i la traducció es col·loca al seu lloc, amb el color, la mida, el gruix i l'alineació mesurats de la imatge. Tot passa al teu ordinador i no costa res
+• Una traducció massa llarga per al seu espai rep una petita bombolla al costat, amb una línia fins a l'original
+• Llista: cada text amb la seva traducció en una targeta al costat de la imatge. Fes clic en una línia per copiar-la, o copia-les totes alhora
+• Els noms, els preus i el text que ja és en el teu idioma es queden igual
+
+TRIA EL TRADUCTOR
+• Ràpid (per defecte): gratuït, sense clau. Llegeix text en vietnamita i anglès al teu ordinador i després el tradueix Google Translate. Funciona millor amb text net com menús, publicacions i captures de pantalla
+• Gemini: una clau gratuïta de Google AI Studio, amb límits diaris. Llegeix molt millor mems, lletra manuscrita i tipografies decoratives en qualsevol idioma
+• Claude: es paga per ús amb la teva pròpia clau d'API
+• Local: gratuït i sense connexió amb Ollama o LM Studio i un model de visió
+• Altres: qualsevol API compatible amb OpenAI, per exemple OpenRouter
+• Tradueix a: vietnamita, txec, anglès, eslovac, alemany, francès, espanyol, italià, portuguès, polonès, hongarès, ucraïnès, rus, búlgar, serbi, eslovè, lituà, letó, estonià, català, neerlandès, suec, danès, noruec, finès, grec, turc, romanès, croat, xinès simplificat, xinès tradicional, japonès, coreà, tai, indonesi, malai, filipí, hindi, bengalí, àrab, persa, hebreu
+
+INTERFÍCIE EN 42 IDIOMES
+La finestra emergent i tot el que Snap Translate mostra a la pàgina estan en els 42 idiomes als quals tradueix, inclosos l'àrab, l'hebreu i el persa (de dreta a esquerra). Segueix el teu navegador, o tria'n un a "Idioma i aparença". Aspecte fosc o clar, o com el navegador.
+
+PRIVADESA
+No surt res del teu navegador fins que demanes una traducció. Amb Ràpid la imatge es queda al teu ordinador i només el text que s'hi troba va a Google Translate. Amb un traductor d'IA, només una captura de l'àrea que has triat va a aquest proveïdor, amb la teva clau d'API. Les claus només es desen en aquest dispositiu. Sense analítiques, sense comptes. L'extensió només funciona a la pestanya on comences una traducció, mai a tots els llocs. Si m'escrius amb "Problema o idea?", el missatge m'arriba per correu, i no s'envia res fins que prems "Envia".
+
+PROBLEMA O IDEA?
+Fes clic a "Problema o idea?" a la part inferior de la finestra emergent i escriu-me. Llegeixo tots els missatges.
+
+CODI OBERT
+Tota l'extensió és de codi obert (GPL-3.0), així que qualsevol pot comprovar exactament què fa: github.com/Cleedek/snap-translate. Si t'agrada, una estrella a GitHub ajuda altres persones a trobar-la.
+
+DONA SUPORT AL CREADOR
+Snap Translate és gratuït i sense anuncis. Si t'estalvia unes quantes captures al dia, la finestra emergent té una pàgina "Dona suport al creador" amb Ko-fi i algunes altres maneres de pagar. Totalment opcional, i gràcies!
+
+Creat amb 💜 per Cleedek al Vietnam.
+
+Del creador de Subtitle Overlay i Edge Trim.

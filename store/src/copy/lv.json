@@ -1,0 +1,57 @@
+{
+  "k1": "Snap Translate",
+  "h1": "Teksts attēlos, <em>pārtulkots turpat, kur tas ir.</em>",
+  "s1": "Noklikšķini ar labo pogu uz attēla vai pavelc pāri jebkurai lapas daļai. Oriģinālais teksts pazūd, un tā vietā ir tulkojums.",
+  "before": "Oriģināls",
+  "after": "Ar Snap Translate",
+  "k2": "Tieši lapā",
+  "h2": "Labais klikšķis. <em>Pārtulkots.</em>",
+  "s2": "Uz jebkura attēla izvēlies <q>Tulkot attēlu</q>. Tulkojums pārņem oriģināla krāsu, izmēru un biezumu, bet <q>Saraksts</q> to parāda kā tekstu.",
+  "k3": "Jebkura lapas daļa",
+  "h3": "Vai pavelc pāri <em>visam, ko redzi.</em>",
+  "s3": "Nospied <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>T</kbd> vai pogu uznirstošajā logā un pavelc pāri tekstam. Darbojas arī video kadros, fonos un audeklos.",
+  "k4": "Vai kā saraksts",
+  "h4": "Katra rinda <em>gatava kopēšanai.</em>",
+  "s4": "Katrs teksts ar tulkojumu kartītē blakus attēlam. Noklikšķini uz rindas, lai to nokopētu, vai kopē visas uzreiz.",
+  "k5": "Izvēlies tulkotāju",
+  "h5": "Bez maksas uzreiz. <em>Gudrāk ar MI.</em>",
+  "s5": "Ātrajam nav vajadzīga atslēga: attēlu tas nolasa tavā datorā, bet tekstu pārtulko Google tulkotājs. Gemini, Claude vai lokāls modelis nolasa mēmus, rokrakstu un jebkuru valodu.",
+  "promises": [
+    [
+      "Bez maksas, bez reklāmām",
+      "Konts nav vajadzīgs"
+    ],
+    [
+      "Attēls paliek pie tevis",
+      "Ātrais sūta tikai tekstu"
+    ],
+    [
+      "Atvērtais kods",
+      "Katra rinda GitHub"
+    ],
+    [
+      "42 valodas",
+      "Latviešu, angļu, japāņu…"
+    ]
+  ],
+  "page_poster": {
+    "site": "Saigon Eats",
+    "nav": [
+      "Vietas",
+      "Ceļveži",
+      "Karte"
+    ],
+    "title": "Kur ēst suši 1. rajonā",
+    "meta": "Ēdienu ceļvedis · 5 min lasīšana"
+  },
+  "page_menu": {
+    "site": "Saigon Eats",
+    "nav": [
+      "Vietas",
+      "Ceļveži",
+      "Karte"
+    ],
+    "title": "Brokastis Vecpilsētā",
+    "meta": "Ceļojumu dienasgrāmata · Hanoja"
+  }
+}

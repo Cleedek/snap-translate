@@ -6,7 +6,7 @@ Chega de tirar print, salvar, enviar para uma IA, ler e voltar. Clique com o bot
 ★ Clique com o botão direito em uma imagem e escolha "Traduzir imagem", ou arraste sobre qualquer parte da página
 ★ A tradução vai direto para a imagem, onde estava o texto original
 ★ Prefere uma lista? Veja cada linha ao lado da imagem e clique para copiar
-★ Traduz para 31 idiomas
+★ Traduz para 42 idiomas
 ★ Grátis desde o primeiro clique: sem chave, sem conta, a imagem fica no seu computador
 ★ Mais esperto com IA, se você quiser: Gemini, Claude, um modelo local ou qualquer API compatível com OpenAI
 ★ Também quadros de vídeo, fundos e canvas: tudo o que você vê na página
@@ -31,10 +31,10 @@ ESCOLHA SEU TRADUTOR
 • Claude: pago por uso, com sua própria chave de API
 • Local: grátis e offline com Ollama ou LM Studio e um modelo que enxerga imagens
 • Outro: qualquer API compatível com OpenAI, por exemplo o OpenRouter
-• Traduz para: vietnamita, tcheco, inglês, eslovaco, alemão, francês, espanhol, italiano, português, polonês, húngaro, ucraniano, holandês, sueco, dinamarquês, norueguês, finlandês, grego, turco, romeno, croata, chinês (simplificado e tradicional), japonês, coreano, tailandês, indonésio, malaio, filipino, hindi, árabe
+• Traduz para: vietnamita, tcheco, inglês, eslovaco, alemão, francês, espanhol, italiano, português, polonês, húngaro, ucraniano, holandês, sueco, dinamarquês, norueguês, finlandês, grego, turco, romeno, croata, chinês (simplificado e tradicional), japonês, coreano, tailandês, indonésio, malaio, filipino, hindi, árabe, russo, búlgaro, sérvio, esloveno, lituano, letão, estoniano, catalão, bengali, persa, hebraico
 
-INTERFACE EM 31 IDIOMAS
-O popup e tudo o que o Snap Translate mostra na página estão nos 31 idiomas para os quais ele traduz, incluindo árabe (da direita para a esquerda). Ele segue o seu navegador, ou escolha em "Idioma e aparência". Aparência escura ou clara, ou igual ao navegador.
+INTERFACE EM 42 IDIOMAS
+O popup e tudo o que o Snap Translate mostra na página estão nos 42 idiomas para os quais ele traduz, incluindo árabe (da direita para a esquerda). Ele segue o seu navegador, ou escolha em "Idioma e aparência". Aparência escura ou clara, ou igual ao navegador.
 
 PRIVACIDADE
 Nada sai do seu navegador até você pedir uma tradução. Com o Rápido, a imagem fica no seu computador e só o texto encontrado nela vai para o Google Tradutor. Com um tradutor de IA, um print só da área que você escolheu vai para esse provedor, com sua chave de API. As chaves ficam salvas só neste dispositivo. Sem análises, sem contas. A extensão só roda na aba em que você inicia uma tradução, nunca em todos os sites. Se você me escrever em "Problema ou ideia?", sua mensagem chega a mim por e-mail, e nada é enviado até você clicar em Enviar.

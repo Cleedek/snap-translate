@@ -6,7 +6,7 @@ Không còn chụp màn hình, lưu, tải lên AI, đọc rồi quay lại. Nh�
 ★ Nhấp chuột phải vào ảnh và chọn "Dịch ảnh", hoặc kéo chọn bất kỳ phần nào của trang
 ★ Bản dịch nằm ngay trên ảnh, ở chỗ chữ gốc
 ★ Thích dạng danh sách hơn? Xem từng dòng bên cạnh ảnh và nhấp để sao chép
-★ Dịch sang 31 ngôn ngữ
+★ Dịch sang 42 ngôn ngữ
 ★ Miễn phí ngay từ lần nhấp đầu tiên: không cần khóa, không cần tài khoản, ảnh vẫn ở trên máy bạn
 ★ Thông minh hơn với AI nếu bạn muốn: Gemini, Claude, mô hình cục bộ hoặc bất kỳ API nào tương thích OpenAI
 ★ Cả khung hình video, ảnh nền và canvas: bất cứ thứ gì bạn thấy trên trang
@@ -31,10 +31,10 @@ CHỌN TRÌNH DỊCH
 • Claude: trả theo mức dùng, với khóa API của riêng bạn
 • Cục bộ: miễn phí và ngoại tuyến với Ollama hoặc LM Studio và một mô hình có thể nhìn ảnh
 • Khác: bất kỳ API nào tương thích OpenAI, ví dụ OpenRouter
-• Dịch sang: tiếng Việt, Séc, Anh, Slovakia, Đức, Pháp, Tây Ban Nha, Ý, Bồ Đào Nha, Ba Lan, Hungary, Ukraina, Hà Lan, Thụy Điển, Đan Mạch, Na Uy, Phần Lan, Hy Lạp, Thổ Nhĩ Kỳ, Romania, Croatia, Trung (Giản thể và Phồn thể), Nhật, Hàn, Thái, Indonesia, Mã Lai, Philippines, Hindi, Ả Rập
+• Dịch sang: tiếng Việt, Séc, Anh, Slovakia, Đức, Pháp, Tây Ban Nha, Ý, Bồ Đào Nha, Ba Lan, Hungary, Ukraina, Hà Lan, Thụy Điển, Đan Mạch, Na Uy, Phần Lan, Hy Lạp, Thổ Nhĩ Kỳ, Romania, Croatia, Trung (Giản thể và Phồn thể), Nhật, Hàn, Thái, Indonesia, Mã Lai, Philippines, Hindi, Ả Rập, Nga, Bulgaria, Serbia, Slovenia, Litva, Latvia, Estonia, Catalan, Bengal, Ba Tư, Do Thái
 
-GIAO DIỆN 31 NGÔN NGỮ
-Cửa sổ bật lên và mọi thứ Snap Translate hiển thị trên trang đều có đủ 31 ngôn ngữ mà nó dịch được, kể cả tiếng Ả Rập (từ phải sang trái). Theo ngôn ngữ trình duyệt của bạn, hoặc chọn trong "Ngôn ngữ và giao diện". Giao diện tối, sáng hoặc theo trình duyệt.
+GIAO DIỆN 42 NGÔN NGỮ
+Cửa sổ bật lên và mọi thứ Snap Translate hiển thị trên trang đều có đủ 42 ngôn ngữ mà nó dịch được, kể cả tiếng Ả Rập (từ phải sang trái). Theo ngôn ngữ trình duyệt của bạn, hoặc chọn trong "Ngôn ngữ và giao diện". Giao diện tối, sáng hoặc theo trình duyệt.
 
 QUYỀN RIÊNG TƯ
 Không có gì rời khỏi trình duyệt của bạn cho tới khi bạn yêu cầu dịch. Với Nhanh, ảnh vẫn ở trên máy bạn và chỉ phần chữ tìm thấy trong ảnh được gửi tới Google Dịch. Với trình dịch AI, chỉ ảnh chụp của vùng bạn chọn được gửi tới nhà cung cấp đó, kèm khóa API của bạn. Khóa chỉ được lưu trên thiết bị này. Không phân tích, không tài khoản. Tiện ích chỉ chạy trong thẻ bạn bắt đầu dịch, không bao giờ chạy trên mọi trang. Nếu bạn viết cho tôi qua "Sự cố hay ý tưởng?", tin nhắn sẽ đến tôi qua email, và không có gì được gửi cho tới khi bạn nhấn "Gửi".

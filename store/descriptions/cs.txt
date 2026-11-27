@@ -6,7 +6,7 @@ Už žádné screenshoty, ukládání, nahrávání do AI, čtení a návrat zp�
 ★ Klikni pravým na obrázek a zvol "Přeložit obrázek", nebo táhni přes jakoukoli část stránky
 ★ Překlad jde přímo do obrázku, tam, kde byl původní text
 ★ Raději seznam? Uvidíš každý řádek vedle obrázku a kliknutím ho zkopíruješ
-★ Překládá do 31 jazyků
+★ Překládá do 42 jazyků
 ★ Zdarma od prvního kliknutí: bez klíče, bez účtu, obrázek zůstane na tvém počítači
 ★ Chytřejší s AI, když chceš: Gemini, Claude, lokální model nebo jakékoli API kompatibilní s OpenAI
 ★ I snímky z videa, pozadí a plátna: cokoli, co na stránce vidíš
@@ -31,10 +31,10 @@ VYBER SI PŘEKLADAČ
 • Claude: placený podle použití, s tvým vlastním API klíčem
 • Lokální: zdarma a offline s Ollamou nebo LM Studiem a modelem, který vidí obrázky
 • Jiné: jakékoli API kompatibilní s OpenAI, třeba OpenRouter
-• Překládá do: vietnamštiny, češtiny, angličtiny, slovenštiny, němčiny, francouzštiny, španělštiny, italštiny, portugalštiny, polštiny, maďarštiny, ukrajinštiny, nizozemštiny, švédštiny, dánštiny, norštiny, finštiny, řečtiny, turečtiny, rumunštiny, chorvatštiny, čínštiny (zjednodušené i tradiční), japonštiny, korejštiny, thajštiny, indonéštiny, malajštiny, filipínštiny, hindštiny a arabštiny
+• Překládá do: vietnamštiny, češtiny, angličtiny, slovenštiny, němčiny, francouzštiny, španělštiny, italštiny, portugalštiny, polštiny, maďarštiny, ukrajinštiny, nizozemštiny, švédštiny, dánštiny, norštiny, finštiny, řečtiny, turečtiny, rumunštiny, chorvatštiny, čínštiny (zjednodušené i tradiční), japonštiny, korejštiny, thajštiny, indonéštiny, malajštiny, filipínštiny, hindštiny, arabštiny, ruštiny, bulharštiny, srbštiny, slovinštiny, litevštiny, lotyštiny, estonštiny, katalánštiny, bengálštiny, perštiny a hebrejštiny
 
-ROZHRANÍ V 31 JAZYCÍCH
-Popup i všechno, co Snap Translate ukáže na stránce, je ve všech 31 jazycích, do kterých jde překládat, včetně arabštiny (zprava doleva). Řídí se prohlížečem, nebo si jazyk vyber v "Jazyk a vzhled". Tmavý nebo světlý vzhled, případně podle prohlížeče.
+ROZHRANÍ V 42 JAZYCÍCH
+Popup i všechno, co Snap Translate ukáže na stránce, je ve všech 42 jazycích, do kterých jde překládat, včetně arabštiny (zprava doleva). Řídí se prohlížečem, nebo si jazyk vyber v "Jazyk a vzhled". Tmavý nebo světlý vzhled, případně podle prohlížeče.
 
 SOUKROMÍ
 Dokud nepožádáš o překlad, nic neopustí tvůj prohlížeč. S Rychlým zůstane obrázek na tvém počítači a do Google Translate jde jen text, který se v něm najde. S AI překladačem jde tomu poskytovateli screenshot jen té oblasti, kterou jsi vybral, s tvým API klíčem. Klíče se ukládají jen v tomhle zařízení. Žádná analytika, žádné účty. Rozšíření běží jen v kartě, kde překlad spustíš, nikdy na všech webech. Když mi napíšeš přes "Problém nebo nápad?", zpráva mi přijde e-mailem a nic se neodešle, dokud nestiskneš Odeslat.

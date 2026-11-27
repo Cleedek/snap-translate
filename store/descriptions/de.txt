@@ -6,7 +6,7 @@ Kein Screenshot, Speichern, Hochladen in eine KI, Lesen und Zurückkehren mehr. 
 ★ Rechtsklick auf ein Bild und "Bild übersetzen" wählen, oder über einen beliebigen Teil der Seite ziehen
 ★ Die Übersetzung landet direkt im Bild, wo der Originaltext stand
 ★ Lieber eine Liste? Sieh jede Zeile neben dem Bild und kopier sie mit einem Klick
-★ Übersetzt in 31 Sprachen
+★ Übersetzt in 42 Sprachen
 ★ Kostenlos ab dem ersten Klick: kein Schlüssel, kein Konto, das Bild bleibt auf deinem Computer
 ★ Klüger mit KI, wenn du willst: Gemini, Claude, ein lokales Modell oder jede OpenAI-kompatible API
 ★ Auch Videobilder, Hintergründe und Canvas-Grafiken: alles, was du auf der Seite siehst
@@ -31,10 +31,10 @@ WÄHL DEINEN ÜBERSETZER
 • Claude: bezahlt nach Nutzung, mit deinem eigenen API-Schlüssel
 • Lokal: kostenlos und offline mit Ollama oder LM Studio und einem Modell, das Bilder versteht
 • Andere: jede OpenAI-kompatible API, zum Beispiel OpenRouter
-• Übersetzt in: Vietnamesisch, Tschechisch, Englisch, Slowakisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Polnisch, Ungarisch, Ukrainisch, Niederländisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Griechisch, Türkisch, Rumänisch, Kroatisch, Chinesisch (vereinfacht und traditionell), Japanisch, Koreanisch, Thai, Indonesisch, Malaiisch, Filipino, Hindi, Arabisch
+• Übersetzt in: Vietnamesisch, Tschechisch, Englisch, Slowakisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Polnisch, Ungarisch, Ukrainisch, Niederländisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Griechisch, Türkisch, Rumänisch, Kroatisch, Chinesisch (vereinfacht und traditionell), Japanisch, Koreanisch, Thai, Indonesisch, Malaiisch, Filipino, Hindi, Arabisch, Russisch, Bulgarisch, Serbisch, Slowenisch, Litauisch, Lettisch, Estnisch, Katalanisch, Bengalisch, Persisch, Hebräisch
 
-OBERFLÄCHE IN 31 SPRACHEN
-Das Popup und alles, was Snap Translate auf der Seite zeigt, gibt es in allen 31 Sprachen, in die übersetzt werden kann, Arabisch eingeschlossen (von rechts nach links). Es folgt deinem Browser, oder du wählst unter "Sprache und Aussehen". Dunkles oder helles Aussehen, oder wie im Browser.
+OBERFLÄCHE IN 42 SPRACHEN
+Das Popup und alles, was Snap Translate auf der Seite zeigt, gibt es in allen 42 Sprachen, in die übersetzt werden kann, Arabisch eingeschlossen (von rechts nach links). Es folgt deinem Browser, oder du wählst unter "Sprache und Aussehen". Dunkles oder helles Aussehen, oder wie im Browser.
 
 DATENSCHUTZ
 Nichts verlässt deinen Browser, bevor du um eine Übersetzung bittest. Mit Schnell bleibt das Bild auf deinem Computer und nur der darin gefundene Text geht an Google Translate. Mit einem KI-Übersetzer geht ein Screenshot nur des gewählten Bereichs an diesen Anbieter, mit deinem API-Schlüssel. Schlüssel werden nur auf diesem Gerät gespeichert. Keine Analyse, keine Konten. Die Erweiterung läuft nur in dem Tab, in dem du eine Übersetzung startest, nie auf jeder Website. Wenn du mir über "Problem oder Idee?" schreibst, erreicht mich deine Nachricht per E-Mail, und nichts wird gesendet, bevor du auf Senden drückst.

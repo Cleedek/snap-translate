@@ -4,10 +4,12 @@ Everything below in English is ready to copy into the Chrome Web Store form. The
 
 ## Stav (19. 11. 2026, Claude)
 
-Připraveno pro první odeslání Snap Translate 1.1.0, až obchod povolí další rozšíření.
+Aktualizace 27. 11. 2026: verze 1.1.1, 42 jazyků rozhraní (43 složek v `_locales`, portugalština je dvakrát), balíček `~/snap-translate-store/snap-translate-1.1.1.zip`.
 
-- **Popisy:** `store/descriptions/<jazyk>.txt`, 32 souborů, přesně podle složek v `_locales` (ar, cs, da, de, el, en, es, fi, fil, fr, hi, hr, hu, id, it, ja, ko, ms, nl, no, pl, pt_BR, pt_PT, ro, sk, sv, th, tr, uk, vi, zh_CN, zh_TW). Popisky tlačítek v uvozovkách sedí na `lib/ui`, poslední řádek ("Created with 💜 by Cleedek in Vietnam") je doslova text z rozšíření. Nejdelší má 4 843 znaků (limit obchodu je 16 000).
-- **Screenshoty:** `store/images/<jazyk>/screenshot-1.png` až `-5.png`, 1280×800, 160 obrázků. Jsou ze skutečného kódu rozšíření (overlay.js, popup.html), jen vložené do čisté stránky. Cílový jazyk překladu je vždy jazyk čtenáře.
+Původně: připraveno pro první odeslání Snap Translate 1.1.0, až obchod povolí další rozšíření.
+
+- **Popisy:** `store/descriptions/<jazyk>.txt`, 43 souborů, přesně podle složek v `_locales` (ar, bg, bn, ca, cs, da, de, el, en, es, et, fa, fi, fil, fr, he, hi, hr, hu, id, it, ja, ko, lt, lv, ms, nl, no, pl, pt_BR, pt_PT, ro, ru, sk, sl, sr, sv, th, tr, uk, vi, zh_CN, zh_TW). Popisky tlačítek v uvozovkách sedí na `lib/ui`, poslední řádek ("Created with 💜 by Cleedek in Vietnam") je doslova text z rozšíření. Nejdelší má 4 843 znaků (limit obchodu je 16 000).
+- **Screenshoty:** `store/images/<jazyk>/screenshot-1.png` až `-5.png`, 1280×800, 215 obrázků. Jsou ze skutečného kódu rozšíření (overlay.js, popup.html), jen vložené do čisté stránky. Cílový jazyk překladu je vždy jazyk čtenáře.
   1. Před a po: plakát ve vietnamštině vlevo, přeložený v prohlížeči vpravo.
   2. Pravé tlačítko na obrázku, "Translate picture".
   3. Tažení přes jídelní lístek.
@@ -18,7 +20,7 @@ Připraveno pro první odeslání Snap Translate 1.1.0, až obchod povolí dalš
 ## Co musíš udělat ty (v tomto pořadí)
 
 1. **Stránka se zásadami ochrany soukromí.** Zatím neexistuje a obchod ji vyžaduje. Edge Trim a Subtitle Overlay ji mají na cleedek.com/<rozšíření>/privacy; navrhuju https://cleedek.com/snap-translate/privacy (EN + CS). Texty níže v "Privacy practices" jsou podklad. Musí být online dřív, než odešleš.
-2. **Balíček:** zip celé složky bez `store/` a bez `.git` (v1.1.0).
+2. **Balíček:** `~/snap-translate-store/snap-translate-1.1.1.zip` (zip bez `store/`, `mockups/` a `.git`; `manifest.json` je hned nahoře, jinak ho obchod odmítne).
 3. V Dashboardu: **New item**, nahrát zip.
 4. **Store listing:** nejdřív anglický popis a pole níže, pak pro každý jazyk zvlášť popis z `descriptions/<jazyk>.txt` a 5 screenshotů z `images/<jazyk>/`. Popis se vkládá celý jako čistý text (obchod neumí tučné písmo ani odkazy, proto hvězdičky ★ a nadpisy velkými písmeny).
 5. **Privacy practices:** texty níže, zaškrtnout Data usage a tři prohlášení.

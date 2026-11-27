@@ -6,7 +6,7 @@ Slut med skärmdump, spara, ladda upp till en AI, läsa och gå tillbaka. Höger
 ★ Högerklicka på en bild och välj "Översätt bild", eller dra över valfri del av sidan
 ★ Översättningen hamnar direkt i bilden, där originaltexten stod
 ★ Hellre en lista? Se varje rad bredvid bilden och klicka för att kopiera den
-★ Översätter till 31 språk
+★ Översätter till 42 språk
 ★ Gratis från första klicket: ingen nyckel, inget konto, bilden stannar på din dator
 ★ Smartare med AI om du vill: Gemini, Claude, en lokal modell eller valfritt OpenAI-kompatibelt API
 ★ Även videobilder, bakgrunder och canvas: allt du ser på sidan
@@ -31,10 +31,10 @@ VÄLJ ÖVERSÄTTARE
 • Claude: betalas per användning, med din egen API-nyckel
 • Lokal: gratis och offline med Ollama eller LM Studio och en modell som kan se bilder
 • Annan: valfritt OpenAI-kompatibelt API, till exempel OpenRouter
-• Översätter till: vietnamesiska, tjeckiska, engelska, slovakiska, tyska, franska, spanska, italienska, portugisiska, polska, ungerska, ukrainska, nederländska, svenska, danska, norska, finska, grekiska, turkiska, rumänska, kroatiska, kinesiska (förenklad och traditionell), japanska, koreanska, thailändska, indonesiska, malajiska, filippinska, hindi, arabiska
+• Översätter till: vietnamesiska, tjeckiska, engelska, slovakiska, tyska, franska, spanska, italienska, portugisiska, polska, ungerska, ukrainska, nederländska, svenska, danska, norska, finska, grekiska, turkiska, rumänska, kroatiska, kinesiska (förenklad och traditionell), japanska, koreanska, thailändska, indonesiska, malajiska, filippinska, hindi, arabiska, ryska, bulgariska, serbiska, slovenska, litauiska, lettiska, estniska, katalanska, bengali, persiska, hebreiska
 
-GRÄNSSNITT PÅ 31 SPRÅK
-Popupen och allt Snap Translate visar på sidan finns på alla 31 språk som det översätter till, arabiska inräknat (höger till vänster). Det följer din webbläsare, eller välj under "Språk och utseende". Mörkt eller ljust utseende, eller samma som webbläsaren.
+GRÄNSSNITT PÅ 42 SPRÅK
+Popupen och allt Snap Translate visar på sidan finns på alla 42 språk som det översätter till, arabiska inräknat (höger till vänster). Det följer din webbläsare, eller välj under "Språk och utseende". Mörkt eller ljust utseende, eller samma som webbläsaren.
 
 INTEGRITET
 Inget lämnar din webbläsare förrän du ber om en översättning. Med Snabb stannar bilden på din dator och bara texten som hittas i den går till Google Översätt. Med en AI-översättare går en skärmdump av bara det valda området till den leverantören, med din API-nyckel. Nycklar sparas bara på den här enheten. Ingen analys, inga konton. Tillägget körs bara på fliken där du startar en översättning, aldrig på alla webbplatser. Om du skriver till mig via "Problem eller idé?" når meddelandet mig via e-post, och inget skickas förrän du trycker på Skicka.

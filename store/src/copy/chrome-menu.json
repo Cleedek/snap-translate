@@ -7,6 +7,30 @@
   "البحث عن الصورة باستخدام \"Google\"",
   "فحص"
  ],
+ "bg": [
+  "Отваряне на изображението в нов раздел",
+  "Запазване на изображението като…",
+  "Копиране на изображението",
+  "Копиране на адреса на изображението",
+  "Търсене на изображението с Google",
+  "Инспектиране"
+ ],
+ "bn": [
+  "ছবি নতুন ট্যাবে খুলুন",
+  "এই ভাবে ছবি সেভ করুন…",
+  "ছবি কপি করুন",
+  "ছবি আইডি কপি করুন",
+  "Google-এর সাহায্যে সার্চ করুন",
+  "পরিদর্শন করুন"
+ ],
+ "ca": [
+  "Obre la imatge en una pestanya nova",
+  "Desa la imatge com a…",
+  "Copia la imatge",
+  "Copia l'adreça de la imatge",
+  "Cerca la imatge amb Google",
+  "Inspecciona"
+ ],
  "cs": [
   "Otevřít obrázek v nové kartě",
   "Uložit obrázek jako…",
@@ -55,6 +79,22 @@
   "Buscar imagen con Google",
   "Inspeccionar"
  ],
+ "et": [
+  "Ava pilt uuel vahelehel",
+  "Salvesta pilt nimega…",
+  "Kopeeri pilt",
+  "Kopeeri kujutise aadress",
+  "Otsi pilti teenusega Google",
+  "Uuri"
+ ],
+ "fa": [
+  "باز کردن تصویر در برگهٔ جدید",
+  "ذخیره فایل تصویری به‌عنوان…",
+  "کپی تصویر",
+  "کپی آدرس تصویر",
+  "جستجوی تصویر با Google",
+  "بازرسی"
+ ],
  "fi": [
   "Avaa kuva uudessa välilehdessä",
   "Tallenna kuva nimellä…",
@@ -78,6 +118,14 @@
   "Copier l'adresse de l'image",
   "Rechercher l'image avec Google",
   "Inspecter"
+ ],
+ "he": [
+  "פתיחת תמונה בכרטיסייה חדשה",
+  "שמירת תמונה בשם…",
+  "העתקת תמונה",
+  "העתקת כתובת תמונה",
+  "חיפוש התמונה באמצעות Google",
+  "בדוק"
  ],
  "hi": [
   "नए टैब में छवि खोलें",
@@ -135,6 +183,22 @@
   "Google로 이미지 검색",
   "검사"
  ],
+ "lt": [
+  "Atidaryti vaizdą naujame skirtuke",
+  "Išsaugoti vaizdą kaip…",
+  "Kopijuoti vaizdą",
+  "Kopijuoti vaizdo adresą",
+  "Ieškoti vaizdo naudojant \"Google\"",
+  "Tikrinti"
+ ],
+ "lv": [
+  "Atvērt attēlu jaunā cilnē",
+  "Saglabāt attēlu kā…",
+  "Kopēt attēlu",
+  "Kopēt attēla adresi",
+  "Meklēt attēlu, izmantojot Google",
+  "Pārbaudīt"
+ ],
  "ms": [
   "Buka Imej dalam Tab Baharu",
   "Simpan Imej Sebagai…",
@@ -143,14 +207,6 @@
   "Cari Imej dengan Google",
   "Semak"
  ],
- "no": [
-  "Åpne bilde i ny fane",
-  "Lagre bildet som",
-  "Kopier bilde",
-  "Kopiér bildeadressen",
-  "Søk etter bildet med Google",
-  "Inspiser"
- ],
  "nl": [
   "Afbeelding openen op nieuw tabblad",
   "Afbeelding opslaan als…",
@@ -158,6 +214,14 @@
   "Adres van afbeelding kopiëren",
   "Afbeelding zoeken met Google",
   "Inspecteren"
+ ],
+ "no": [
+  "Åpne bilde i ny fane",
+  "Lagre bildet som",
+  "Kopier bilde",
+  "Kopiér bildeadressen",
+  "Søk etter bildet med Google",
+  "Inspiser"
  ],
  "pl": [
   "Otwórz grafikę w nowej karcie",
@@ -191,6 +255,14 @@
   "Caută imaginea cu Google",
   "Inspectează"
  ],
+ "ru": [
+  "Открыть изображение в новой вкладке",
+  "Сохранить изображение как…",
+  "Скопировать изображение",
+  "Копировать URL картинки",
+  "Найти через Google",
+  "Просмотр ресурсов"
+ ],
  "sk": [
   "Otvoriť obrázok na novej karte",
   "Uložiť obrázok ako…",
@@ -198,6 +270,22 @@
   "Kopírovať adresu obrázka",
   "Hľadať obrázok pomocou funkcie Google",
   "Preskúmať"
+ ],
+ "sl": [
+  "Odpri sliko v novem zavihku",
+  "Shrani sliko kot …",
+  "Kopiraj sliko",
+  "Kopiraj naslov slike",
+  "Iskanje slike s tem: Google",
+  "Preveri"
+ ],
+ "sr": [
+  "Отвори слику на новој картици",
+  "Сачувај слику као…",
+  "Копирај слику",
+  "Копирај адресу слике",
+  "Тражи слику уз Google",
+  "Провери"
  ],
  "sv": [
   "Öppna bild i ny flik",

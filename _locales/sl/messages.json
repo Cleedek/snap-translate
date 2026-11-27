@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Snap Translate"
+  },
+  "extDescription": {
+    "message": "Prevede besedilo na slikah kar tam, kjer je: z desnim klikom na sliko ali s potegom čez kateri koli del strani."
+  },
+  "cmdSelect": {
+    "message": "Izberi območje za prevod"
+  }
+}
