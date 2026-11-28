@@ -31,7 +31,7 @@ VYBER SI PŘEKLADAČ
 • Claude: placený podle použití, s tvým vlastním API klíčem
 • Lokální: zdarma a offline s Ollamou nebo LM Studiem a modelem, který vidí obrázky
 • Jiné: jakékoli API kompatibilní s OpenAI, třeba OpenRouter
-• Překládá do: vietnamštiny, češtiny, angličtiny, slovenštiny, němčiny, francouzštiny, španělštiny, italštiny, portugalštiny, polštiny, maďarštiny, ukrajinštiny, nizozemštiny, švédštiny, dánštiny, norštiny, finštiny, řečtiny, turečtiny, rumunštiny, chorvatštiny, čínštiny (zjednodušené i tradiční), japonštiny, korejštiny, thajštiny, indonéštiny, malajštiny, filipínštiny, hindštiny, arabštiny, ruštiny, bulharštiny, srbštiny, slovinštiny, litevštiny, lotyštiny, estonštiny, katalánštiny, bengálštiny, perštiny a hebrejštiny
+• Překládá do: angličtiny, arabštiny, bengálštiny, bulharštiny, češtiny, čínštiny (zjednodušené i tradiční), dánštiny, estonštiny, filipínštiny, finštiny, francouzštiny, hebrejštiny, hindštiny, chorvatštiny, indonéštiny, italštiny, japonštiny, katalánštiny, korejštiny, litevštiny, lotyštiny, maďarštiny, malajštiny, němčiny, nizozemštiny, norštiny, perštiny, polštiny, portugalštiny, rumunštiny, ruštiny, řečtiny, slovenštiny, slovinštiny, srbštiny, španělštiny, švédštiny, thajštiny, turečtiny, ukrajinštiny a vietnamštiny
 
 ROZHRANÍ V 42 JAZYCÍCH
 Popup i všechno, co Snap Translate ukáže na stránce, je ve všech 42 jazycích, do kterých jde překládat, včetně arabštiny (zprava doleva). Řídí se prohlížečem, nebo si jazyk vyber v "Jazyk a vzhled". Tmavý nebo světlý vzhled, případně podle prohlížeče.

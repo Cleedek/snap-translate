@@ -31,7 +31,7 @@ PILIH PENERJEMAHMU
 • Claude: berbayar sesuai pemakaian, dengan kunci API milikmu sendiri
 • Lokal: gratis dan offline dengan Ollama atau LM Studio dan model yang bisa melihat gambar
 • Lainnya: API apa pun yang kompatibel dengan OpenAI, misalnya OpenRouter
-• Menerjemahkan ke: Vietnam, Ceko, Inggris, Slowakia, Jerman, Prancis, Spanyol, Italia, Portugis, Polandia, Hungaria, Ukraina, Belanda, Swedia, Denmark, Norwegia, Finlandia, Yunani, Turki, Rumania, Kroasia, Mandarin (Sederhana dan Tradisional), Jepang, Korea, Thai, Indonesia, Melayu, Filipino, Hindi, Arab, Rusia, Bulgaria, Serbia, Slovenia, Lituania, Latvia, Estonia, Katala, Bengali, Persia, Ibrani
+• Menerjemahkan ke: Arab, Belanda, Bengali, Bulgaria, Ceko, Denmark, Estonia, Filipino, Finlandia, Hindi, Hungaria, Ibrani, Indonesia, Inggris, Italia, Jepang, Jerman, Katala, Korea, Kroasia, Latvia, Lituania, Mandarin (Sederhana dan Tradisional), Melayu, Norwegia, Persia, Polandia, Portugis, Prancis, Rumania, Rusia, Serbia, Slovenia, Slowakia, Spanyol, Swedia, Thai, Turki, Ukraina, Vietnam, Yunani
 
 ANTARMUKA DALAM 42 BAHASA
 Popup dan semua yang ditampilkan Snap Translate di halaman tersedia dalam ke-42 bahasa tujuan terjemahannya, termasuk Arab (dari kanan ke kiri). Mengikuti browsermu, atau pilih di "Bahasa dan tampilan". Tampilan gelap atau terang, atau sama seperti browser.

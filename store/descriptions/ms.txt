@@ -31,7 +31,7 @@ PILIH PENTERJEMAH ANDA
 • Claude: berbayar mengikut penggunaan, dengan kunci API anda sendiri
 • Tempatan: percuma dan luar talian dengan Ollama atau LM Studio dan model yang boleh melihat gambar
 • Lain: mana-mana API yang serasi dengan OpenAI, contohnya OpenRouter
-• Menterjemah ke: Vietnam, Czech, Inggeris, Slovak, Jerman, Perancis, Sepanyol, Itali, Portugis, Poland, Hungary, Ukraine, Belanda, Sweden, Denmark, Norway, Finland, Greek, Turki, Romania, Croatia, Cina (Ringkas dan Tradisional), Jepun, Korea, Thai, Indonesia, Melayu, Filipina, Hindi, Arab, Rusia, Bulgaria, Serbia, Slovenia, Lithuania, Latvia, Estonia, Catalonia, Benggali, Parsi, Ibrani
+• Menterjemah ke: Arab, Belanda, Benggali, Bulgaria, Catalonia, Cina (Ringkas dan Tradisional), Croatia, Czech, Denmark, Estonia, Filipina, Finland, Greek, Hindi, Hungary, Ibrani, Indonesia, Inggeris, Itali, Jepun, Jerman, Korea, Latvia, Lithuania, Melayu, Norway, Parsi, Perancis, Poland, Portugis, Romania, Rusia, Sepanyol, Serbia, Slovak, Slovenia, Sweden, Thai, Turki, Ukraine, Vietnam
 
 ANTARA MUKA DALAM 42 BAHASA
 Popup dan semua yang dipaparkan Snap Translate pada halaman tersedia dalam kesemua 42 bahasa yang boleh diterjemah, termasuk bahasa Arab (dari kanan ke kiri). Ia mengikut pelayar anda, atau pilih dalam "Bahasa dan rupa". Rupa gelap atau cerah, atau sama seperti pelayar.

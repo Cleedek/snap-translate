@@ -31,7 +31,7 @@ RESİMDE YA DA LİSTEDE
 • Claude: kullanıma göre ücretli, kendi API anahtarınızla
 • Yerel: Ollama veya LM Studio ve resimleri görebilen bir modelle ücretsiz ve çevrimdışı
 • Diğer: OpenAI uyumlu herhangi bir API, örneğin OpenRouter
-• Şu dillere çevirir: Vietnamca, Çekçe, İngilizce, Slovakça, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Lehçe, Macarca, Ukraynaca, Felemenkçe, İsveççe, Danca, Norveççe, Fince, Yunanca, Türkçe, Romence, Hırvatça, Çince (Basitleştirilmiş ve Geleneksel), Japonca, Korece, Tayca, Endonezce, Malayca, Filipince, Hintçe, Arapça, Rusça, Bulgarca, Sırpça, Slovence, Litvanca, Letonca, Estonca, Katalanca, Bengalce, Farsça, İbranice
+• Şu dillere çevirir: Almanca, Arapça, Bengalce, Bulgarca, Çekçe, Çince (Basitleştirilmiş ve Geleneksel), Danca, Endonezce, Estonca, Farsça, Felemenkçe, Filipince, Fince, Fransızca, Hırvatça, Hintçe, İbranice, İngilizce, İspanyolca, İsveççe, İtalyanca, Japonca, Katalanca, Korece, Lehçe, Letonca, Litvanca, Macarca, Malayca, Norveççe, Portekizce, Romence, Rusça, Sırpça, Slovakça, Slovence, Tayca, Türkçe, Ukraynaca, Vietnamca, Yunanca
 
 42 DİLDE ARAYÜZ
 Açılır pencere ve Snap Translate'in sayfada gösterdiği her şey, çevirebildiği 42 dilin hepsinde var, sağdan sola yazılan Arapça dahil. Tarayıcınızı takip eder ya da "Dil ve görünüm" bölümünden seçebilirsiniz. Koyu veya açık görünüm, ya da tarayıcıyla aynı.

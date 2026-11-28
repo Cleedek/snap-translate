@@ -31,7 +31,7 @@ PASIRINK VERTĖJĄ
 • Claude: mokama pagal naudojimą su tavo paties API raktu
 • Vietinis: nemokamai ir neprisijungus su Ollama ar LM Studio ir vision modeliu
 • Kita: bet kuri su OpenAI suderinama API, pavyzdžiui, OpenRouter
-• Verčia į: vietnamiečių, čekų, anglų, slovakų, vokiečių, prancūzų, ispanų, italų, portugalų, lenkų, vengrų, ukrainiečių, rusų, bulgarų, serbų, slovėnų, lietuvių, latvių, estų, katalonų, olandų, švedų, danų, norvegų, suomių, graikų, turkų, rumunų, kroatų, supaprastintoji kinų, tradicinė kinų, japonų, korėjiečių, tajų, indoneziečių, malajiečių, filipiniečių, hindi, bengalų, arabų, persų, hebrajų
+• Verčia į: anglų, arabų, bengalų, bulgarų, čekų, danų, estų, filipiniečių, graikų, hebrajų, hindi, indoneziečių, ispanų, italų, japonų, katalonų, supaprastintoji kinų, tradicinė kinų, korėjiečių, kroatų, latvių, lenkų, lietuvių, malajiečių, norvegų, olandų, persų, portugalų, prancūzų, rumunų, rusų, serbų, slovakų, slovėnų, suomių, švedų, tajų, turkų, ukrainiečių, vengrų, vietnamiečių, vokiečių
 
 SĄSAJA 42 KALBOMIS
 Iškylantysis langas ir viskas, ką Snap Translate rodo puslapyje, yra visomis 42 kalbomis, į kurias jis verčia, įskaitant arabų, hebrajų ir persų (iš dešinės į kairę). Kalba imama iš naršyklės arba pasirink ją skiltyje "Kalba ir išvaizda". Tamsi ar šviesi išvaizda arba kaip naršyklėje.

@@ -31,7 +31,7 @@ WÄHL DEINEN ÜBERSETZER
 • Claude: bezahlt nach Nutzung, mit deinem eigenen API-Schlüssel
 • Lokal: kostenlos und offline mit Ollama oder LM Studio und einem Modell, das Bilder versteht
 • Andere: jede OpenAI-kompatible API, zum Beispiel OpenRouter
-• Übersetzt in: Vietnamesisch, Tschechisch, Englisch, Slowakisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Polnisch, Ungarisch, Ukrainisch, Niederländisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Griechisch, Türkisch, Rumänisch, Kroatisch, Chinesisch (vereinfacht und traditionell), Japanisch, Koreanisch, Thai, Indonesisch, Malaiisch, Filipino, Hindi, Arabisch, Russisch, Bulgarisch, Serbisch, Slowenisch, Litauisch, Lettisch, Estnisch, Katalanisch, Bengalisch, Persisch, Hebräisch
+• Übersetzt in: Arabisch, Bengalisch, Bulgarisch, Chinesisch (vereinfacht und traditionell), Dänisch, Deutsch, Englisch, Estnisch, Filipino, Finnisch, Französisch, Griechisch, Hebräisch, Hindi, Indonesisch, Italienisch, Japanisch, Katalanisch, Koreanisch, Kroatisch, Lettisch, Litauisch, Malaiisch, Niederländisch, Norwegisch, Persisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Schwedisch, Serbisch, Slowakisch, Slowenisch, Spanisch, Thai, Tschechisch, Türkisch, Ukrainisch, Ungarisch, Vietnamesisch
 
 OBERFLÄCHE IN 42 SPRACHEN
 Das Popup und alles, was Snap Translate auf der Seite zeigt, gibt es in allen 42 Sprachen, in die übersetzt werden kann, Arabisch eingeschlossen (von rechts nach links). Es folgt deinem Browser, oder du wählst unter "Sprache und Aussehen". Dunkles oder helles Aussehen, oder wie im Browser.

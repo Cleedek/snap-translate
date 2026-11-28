@@ -31,7 +31,7 @@ ODABERITE PREVODITELJ
 • Claude: plaća se prema upotrebi, s vašim vlastitim API ključem
 • Lokalni: besplatno i izvanmrežno s Ollamom ili LM Studiom i modelom koji vidi slike
 • Drugo: bilo koji API kompatibilan s OpenAI-jem, na primjer OpenRouter
-• Prevodi na: vijetnamski, češki, engleski, slovački, njemački, francuski, španjolski, talijanski, portugalski, poljski, mađarski, ukrajinski, nizozemski, švedski, danski, norveški, finski, grčki, turski, rumunjski, hrvatski, kineski (pojednostavljeni i tradicionalni), japanski, korejski, tajlandski, indonezijski, malajski, filipinski, hindski, arapski, ruski, bugarski, srpski, slovenski, litavski, latvijski, estonski, katalonski, bengalski, perzijski, hebrejski
+• Prevodi na: arapski, bengalski, bugarski, češki, danski, engleski, estonski, filipinski, finski, francuski, grčki, hebrejski, hindski, hrvatski, indonezijski, japanski, katalonski, kineski (pojednostavljeni i tradicionalni), korejski, latvijski, litavski, mađarski, malajski, nizozemski, norveški, njemački, perzijski, poljski, portugalski, rumunjski, ruski, slovački, slovenski, srpski, španjolski, švedski, tajlandski, talijanski, turski, ukrajinski, vijetnamski
 
 SUČELJE NA 42 JEZIKA
 Skočni prozor i sve što Snap Translate prikazuje na stranici postoji na svih 42 jezika na koje prevodi, uključujući arapski (zdesna nalijevo). Prati vaš preglednik, ili odaberite jezik u "Jezik i izgled". Tamni ili svijetli izgled, ili kao u pregledniku.

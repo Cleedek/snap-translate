@@ -31,7 +31,7 @@ VALITSE KÄÄNTÄJÄ
 • Claude: maksullinen käytön mukaan, omalla API-avaimellasi
 • Paikallinen: ilmainen ja offline Ollaman tai LM Studion ja kuvia näkevän mallin kanssa
 • Muu: mikä tahansa OpenAI-yhteensopiva API, esimerkiksi OpenRouter
-• Kääntää kielille: vietnam, tšekki, englanti, slovakki, saksa, ranska, espanja, italia, portugali, puola, unkari, ukraina, hollanti, ruotsi, tanska, norja, suomi, kreikka, turkki, romania, kroatia, kiina (yksinkertaistettu ja perinteinen), japani, korea, thai, indonesia, malaiji, filipino, hindi, arabia, venäjä, bulgaria, serbia, sloveeni, liettua, latvia, viro, katalaani, bengali, persia, heprea
+• Kääntää kielille: arabia, bengali, bulgaria, englanti, espanja, filipino, heprea, hindi, hollanti, indonesia, italia, japani, katalaani, kiina (yksinkertaistettu ja perinteinen), korea, kreikka, kroatia, latvia, liettua, malaiji, norja, persia, portugali, puola, ranska, romania, ruotsi, saksa, serbia, slovakki, sloveeni, suomi, tanska, thai, tšekki, turkki, ukraina, unkari, venäjä, vietnam, viro
 
 KÄYTTÖLIITTYMÄ 42 KIELELLÄ
 Ponnahdusikkuna ja kaikki, mitä Snap Translate näyttää sivulla, on saatavilla kaikilla 42 kielellä, joille se kääntää, arabia mukaan lukien (oikealta vasemmalle). Kieli seuraa selaintasi, tai valitse se kohdasta "Kieli ja ulkoasu". Tumma tai vaalea ulkoasu, tai sama kuin selaimessa.

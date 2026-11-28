@@ -31,7 +31,7 @@ SCEGLI IL TRADUTTORE
 • Claude: a pagamento in base all’uso, con la tua chiave API
 • Locale: gratis e offline con Ollama o LM Studio e un modello che vede le immagini
 • Altro: qualsiasi API compatibile con OpenAI, per esempio OpenRouter
-• Traduce in: vietnamita, ceco, inglese, slovacco, tedesco, francese, spagnolo, italiano, portoghese, polacco, ungherese, ucraino, olandese, svedese, danese, norvegese, finlandese, greco, turco, rumeno, croato, cinese (semplificato e tradizionale), giapponese, coreano, thailandese, indonesiano, malese, filippino, hindi, arabo, russo, bulgaro, serbo, sloveno, lituano, lettone, estone, catalano, bengalese, persiano, ebraico
+• Traduce in: arabo, bengalese, bulgaro, catalano, ceco, cinese (semplificato e tradizionale), coreano, croato, danese, ebraico, estone, filippino, finlandese, francese, giapponese, greco, hindi, indonesiano, inglese, italiano, lettone, lituano, malese, norvegese, olandese, persiano, polacco, portoghese, rumeno, russo, serbo, slovacco, sloveno, spagnolo, svedese, tedesco, thailandese, turco, ucraino, ungherese, vietnamita
 
 INTERFACCIA IN 42 LINGUE
 Il popup e tutto ciò che Snap Translate mostra sulla pagina sono in tutte le 42 lingue in cui traduce, arabo compreso (da destra a sinistra). Segue il tuo browser, oppure scegli in "Lingua e aspetto". Aspetto scuro o chiaro, o come il browser.

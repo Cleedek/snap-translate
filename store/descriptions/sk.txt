@@ -31,7 +31,7 @@ VYBER SI PREKLADAČ
 • Claude: platený podľa použitia, s tvojím vlastným API kľúčom
 • Lokálny: zadarmo a offline s Ollamou alebo LM Studiom a modelom, ktorý vidí obrázky
 • Iné: akékoľvek API kompatibilné s OpenAI, napríklad OpenRouter
-• Prekladá do: vietnamčiny, češtiny, angličtiny, slovenčiny, nemčiny, francúzštiny, španielčiny, taliančiny, portugalčiny, poľštiny, maďarčiny, ukrajinčiny, holandčiny, švédčiny, dánčiny, nórčiny, fínčiny, gréčtiny, turečtiny, rumunčiny, chorvátčiny, čínštiny (zjednodušenej aj tradičnej), japončiny, kórejčiny, thajčiny, indonézštiny, malajčiny, filipínčiny, hindčiny, arabčiny, ruštiny, bulharčiny, srbčiny, slovinčiny, litovčiny, lotyštiny, estónčiny, katalánčiny, bengálčiny, perzštiny a hebrejčiny
+• Prekladá do: angličtiny, arabčiny, bengálčiny, bulharčiny, češtiny, čínštiny (zjednodušenej aj tradičnej), dánčiny, estónčiny, filipínčiny, fínčiny, francúzštiny, gréčtiny, hebrejčiny, hindčiny, holandčiny, chorvátčiny, indonézštiny, japončiny, katalánčiny, kórejčiny, litovčiny, lotyštiny, maďarčiny, malajčiny, nemčiny, nórčiny, perzštiny, poľštiny, portugalčiny, rumunčiny, ruštiny, slovenčiny, slovinčiny, srbčiny, španielčiny, švédčiny, taliančiny, thajčiny, turečtiny, ukrajinčiny a vietnamčiny
 
 ROZHRANIE V 42 JAZYKOCH
 Popup aj všetko, čo Snap Translate ukáže na stránke, je vo všetkých 42 jazykoch, do ktorých sa dá prekladať, vrátane arabčiny (sprava doľava). Riadi sa prehliadačom, alebo si jazyk vyber v "Jazyk a vzhľad". Tmavý alebo svetlý vzhľad, prípadne podľa prehliadača.

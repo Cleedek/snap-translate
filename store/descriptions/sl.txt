@@ -31,7 +31,7 @@ IZBERI PREVAJALNIK
 • Claude: plačilo po porabi s tvojim lastnim API ključem
 • Lokalno: brezplačno in brez povezave z Ollamo ali LM Studiom in vision modelom
 • Drugo: kateri koli API, združljiv z OpenAI, na primer OpenRouter
-• Prevaja v: vietnamščina, češčina, angleščina, slovaščina, nemščina, francoščina, španščina, italijanščina, portugalščina, poljščina, madžarščina, ukrajinščina, ruščina, bolgarščina, srbščina, slovenščina, litovščina, latvijščina, estonščina, katalonščina, nizozemščina, švedščina, danščina, norveščina, finščina, grščina, turščina, romunščina, hrvaščina, poenostavljena kitajščina, tradicionalna kitajščina, japonščina, korejščina, tajščina, indonezijščina, malajščina, filipinščina, hindijščina, bengalščina, arabščina, perzijščina, hebrejščina
+• Prevaja v: angleščina, arabščina, bengalščina, bolgarščina, češčina, danščina, estonščina, filipinščina, finščina, francoščina, grščina, hebrejščina, hindijščina, hrvaščina, indonezijščina, italijanščina, japonščina, katalonščina, poenostavljena kitajščina, tradicionalna kitajščina, korejščina, latvijščina, litovščina, madžarščina, malajščina, nemščina, nizozemščina, norveščina, perzijščina, poljščina, portugalščina, romunščina, ruščina, slovaščina, slovenščina, srbščina, španščina, švedščina, tajščina, turščina, ukrajinščina, vietnamščina
 
 VMESNIK V 42 JEZIKIH
 Pojavno okno in vse, kar Snap Translate pokaže na strani, je na voljo v vseh 42 jezikih, v katere prevaja, tudi v arabščini, hebrejščini in perzijščini (od desne proti levi). Sledi tvojemu brskalniku ali pa jezik izberi v "Jezik in videz". Temna ali svetla podoba ali enako kot brskalnik.

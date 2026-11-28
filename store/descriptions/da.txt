@@ -31,7 +31,7 @@ VÆLG DIN OVERSÆTTER
 • Claude: betales efter forbrug, med din egen API-nøgle
 • Lokal: gratis og offline med Ollama eller LM Studio og en model, der kan se billeder
 • Anden: enhver OpenAI-kompatibel API, for eksempel OpenRouter
-• Oversætter til: vietnamesisk, tjekkisk, engelsk, slovakisk, tysk, fransk, spansk, italiensk, portugisisk, polsk, ungarsk, ukrainsk, nederlandsk, svensk, dansk, norsk, finsk, græsk, tyrkisk, rumænsk, kroatisk, kinesisk (forenklet og traditionelt), japansk, koreansk, thai, indonesisk, malajisk, filippinsk, hindi, arabisk, russisk, bulgarsk, serbisk, slovensk, litauisk, lettisk, estisk, catalansk, bengali, persisk, hebraisk
+• Oversætter til: arabisk, bengali, bulgarsk, catalansk, dansk, engelsk, estisk, filippinsk, finsk, fransk, græsk, hebraisk, hindi, indonesisk, italiensk, japansk, kinesisk (forenklet og traditionelt), koreansk, kroatisk, lettisk, litauisk, malajisk, nederlandsk, norsk, persisk, polsk, portugisisk, rumænsk, russisk, serbisk, slovakisk, slovensk, spansk, svensk, thai, tjekkisk, tyrkisk, tysk, ukrainsk, ungarsk, vietnamesisk
 
 BRUGERFLADE PÅ 42 SPROG
 Popuppen og alt, hvad Snap Translate viser på siden, findes på alle 42 sprog, det oversætter til, også arabisk (fra højre mod venstre). Det følger din browser, eller vælg under "Sprog og udseende". Mørkt eller lyst udseende, eller det samme som browseren.

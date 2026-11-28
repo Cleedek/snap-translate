@@ -31,7 +31,7 @@ IZVĒLIES TULKOTĀJU
 • Claude: maksā par lietošanu ar tavu paša API atslēgu
 • Lokāls: bez maksas un bezsaistē ar Ollama vai LM Studio un vision modeli
 • Cits: jebkurš ar OpenAI saderīgs API, piemēram, OpenRouter
-• Tulko valodās: vjetnamiešu, čehu, angļu, slovāku, vācu, franču, spāņu, itāļu, portugāļu, poļu, ungāru, ukraiņu, krievu, bulgāru, serbu, slovēņu, lietuviešu, latviešu, igauņu, katalāņu, holandiešu, zviedru, dāņu, norvēģu, somu, grieķu, turku, rumāņu, horvātu, ķīniešu vienkāršotā, ķīniešu tradicionālā, japāņu, korejiešu, taju, indonēziešu, malajiešu, filipīniešu, hindi, bengāļu, arābu, persiešu, ivrits
+• Tulko valodās: angļu, arābu, bengāļu, bulgāru, čehu, dāņu, filipīniešu, franču, grieķu, hindi, holandiešu, horvātu, igauņu, indonēziešu, itāļu, ivrits, japāņu, katalāņu, korejiešu, krievu, ķīniešu vienkāršotā, ķīniešu tradicionālā, latviešu, lietuviešu, malajiešu, norvēģu, persiešu, poļu, portugāļu, rumāņu, serbu, slovāku, slovēņu, somu, spāņu, taju, turku, ukraiņu, ungāru, vācu, vjetnamiešu, zviedru
 
 SASKARNE 42 VALODĀS
 Uznirstošais logs un viss, ko Snap Translate rāda lapā, ir pieejams visās 42 valodās, uz kurām tas tulko, ieskaitot arābu, ivritu un persiešu (no labās uz kreiso). Tas seko tavam pārlūkam, vai izvēlies valodu sadaļā "Valoda un izskats". Tumšs vai gaišs izskats, vai tāds pats kā pārlūkā.

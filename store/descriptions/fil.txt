@@ -31,7 +31,7 @@ PUMILI NG TAGASALIN
 • Claude: may bayad ayon sa paggamit, gamit ang sarili mong API key
 • Lokal: libre at offline gamit ang Ollama o LM Studio at isang model na nakakakita ng larawan
 • Iba pa: anumang API na compatible sa OpenAI, halimbawa ang OpenRouter
-• Nagsasalin sa: Vietnamese, Czech, English, Slovak, German, French, Spanish, Italian, Portuguese, Polish, Hungarian, Ukrainian, Dutch, Swedish, Danish, Norwegian, Finnish, Greek, Turkish, Romanian, Croatian, Chinese (Simplified at Traditional), Japanese, Korean, Thai, Indonesian, Malay, Filipino, Hindi, Arabic, Russian, Bulgarian, Serbian, Slovenian, Lithuanian, Latvian, Estonian, Catalan, Bengali, Persian, Hebrew
+• Nagsasalin sa: Arabic, Bengali, Bulgarian, Catalan, Chinese (Simplified at Traditional), Croatian, Czech, Danish, Dutch, English, Estonian, Filipino, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Latvian, Lithuanian, Malay, Norwegian, Persian, Polish, Portuguese, Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian, Vietnamese
 
 INTERFACE SA 42 WIKA
 Ang popup at lahat ng ipinapakita ng Snap Translate sa page ay nasa lahat ng 42 wikang maisasalin nito, kasama ang Arabic (mula kanan pakaliwa). Sumusunod ito sa browser mo, o pumili sa "Wika at hitsura". Madilim o maliwanag na hitsura, o katulad ng browser.

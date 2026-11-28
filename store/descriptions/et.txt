@@ -31,7 +31,7 @@ VALI TÕLKIJA
 • Claude: tasu kasutuse järgi sinu enda API-võtmega
 • Kohalik: tasuta ja võrguühenduseta Ollama või LM Studio ja vision-mudeliga
 • Muu: mis tahes OpenAI-ga ühilduv API, näiteks OpenRouter
-• Tõlgib keeltesse: vietnami, tšehhi, inglise, slovaki, saksa, prantsuse, hispaania, itaalia, portugali, poola, ungari, ukraina, vene, bulgaaria, serbia, sloveeni, leedu, läti, eesti, katalaani, hollandi, rootsi, taani, norra, soome, kreeka, türgi, rumeenia, horvaadi, lihtsustatud hiina, traditsiooniline hiina, jaapani, korea, tai, indoneesia, malai, filipiini, hindi, bengali, araabia, pärsia, heebrea
+• Tõlgib keeltesse: araabia, bengali, bulgaaria, eesti, filipiini, heebrea, lihtsustatud hiina, traditsiooniline hiina, hindi, hispaania, hollandi, horvaadi, indoneesia, inglise, itaalia, jaapani, katalaani, korea, kreeka, leedu, läti, malai, norra, poola, portugali, prantsuse, pärsia, rootsi, rumeenia, saksa, serbia, slovaki, sloveeni, soome, taani, tai, tšehhi, türgi, ukraina, ungari, vene, vietnami
 
 LIIDES 42 KEELES
 Hüpikaken ja kõik, mida Snap Translate lehel näitab, on olemas kõigis 42 keeles, millesse see tõlgib, sealhulgas araabia, heebrea ja pärsia keeles (paremalt vasakule). See järgib sinu brauserit või vali keel jaotises "Keel ja välimus". Tume või hele välimus või sama mis brauseris.

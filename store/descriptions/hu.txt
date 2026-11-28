@@ -31,7 +31,7 @@ VÁLASSZ FORDÍTÓT
 • Claude: használat szerint fizetős, a saját API-kulcsoddal
 • Helyi: ingyenes és offline, Ollamával vagy LM Studióval és egy képeket értő modellel
 • Egyéb: bármilyen OpenAI-kompatibilis API, például az OpenRouter
-• Fordít: vietnámira, csehre, angolra, szlovákra, németre, franciára, spanyolra, olaszra, portugálra, lengyelre, magyarra, ukránra, hollandra, svédre, dánra, norvégra, finnre, görögre, törökre, románra, horvátra, kínaira (egyszerűsített és hagyományos), japánra, koreaira, thaira, indonézre, malájra, filippínóra, hindire, arabra, oroszra, bolgárra, szerbre, szlovénre, litvánra, lettre, észtre, katalánra, bengálira, perzsára és héberre
+• Fordít: angolra, arabra, bengálira, bolgárra, csehre, dánra, észtre, filippínóra, finnre, franciára, görögre, héberre, hindire, hollandra, horvátra, indonézre, japánra, katalánra, kínaira (egyszerűsített és hagyományos), koreaira, lengyelre, lettre, litvánra, magyarra, malájra, németre, norvégra, olaszra, oroszra, perzsára, portugálra, románra, spanyolra, svédre, szerbre, szlovákra, szlovénre, thaira, törökre, ukránra és vietnámira
 
 FELÜLET 42 NYELVEN
 A felugró ablak és minden, amit a Snap Translate az oldalon mutat, mind a 42 nyelven elérhető, amelyre fordít, az arabot is beleértve (jobbról balra). A böngésződet követi, vagy válassz a "Nyelv és megjelenés" alatt. Sötét vagy világos megjelenés, vagy a böngésző szerint.
