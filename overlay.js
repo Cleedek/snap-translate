@@ -372,6 +372,8 @@
     // Our own picker and old results must not be in the screenshot.
     host.style.setProperty('visibility', 'hidden', 'important');
     await frames();
+    // Real text in the area is translated as text at the same time, to be put into the page itself.
+    const live = liveText(rect);
     // The screenshot is of the zoomed-in part only, so the area is measured from its corner and
     // the screenshot's width is that part's width (a scrollbar doesn't zoom). Measured from the
     // window instead, a zoomed page gave translations bigger than the text and off to one side.
@@ -384,20 +386,21 @@
     host.style.setProperty('visibility', 'visible', 'important');
     // Page position, so the result stays on the picture when the page scrolls.
     const pos = { x: rect.x + scrollX, y: rect.y + scrollY, w: rect.w, h: rect.h };
-    const view = show(pos);
+    const view = show(pos, live);
     if (!shot.ok) return view.error(shot.error, null);
     view.ask(shot.img);
   }
 
   function clear() {
     if (!current) return;
+    current.restore();
     current.frame.remove();
     current.card.remove();
     window.removeEventListener('keydown', current.onKey, true);
     current = null;
   }
 
-  function show(pos) {
+  function show(pos, live) {
     const frame = el('div', 'frame');
     Object.assign(frame.style, { left: pos.x + 'px', top: pos.y + 'px', width: pos.w + 'px', height: pos.h + 'px' });
     const card = el('div', 'card', `
@@ -422,7 +425,7 @@
 
     const onKey = (e) => { if (e.key === 'Escape' && !stopPick) clear(); };
     window.addEventListener('keydown', onKey, true);
-    current = { frame, card, onKey };
+    current = { frame, card, onKey, restore: () => live && live.restore() };
     $('.close').addEventListener('click', clear);
 
     // Beside the picture if there is room, otherwise below or above it, always on screen.
@@ -511,7 +514,7 @@
         copyAll.classList.add('done');
         setTimeout(() => { copyAll.innerHTML = ICON.copy; copyAll.classList.remove('done'); }, 1200);
       });
-      if (blocks.some((b) => b.box)) setupViews(blocks, img, target, source);
+      if (blocks.some((b) => b.box) || live) setupViews(blocks, img, target, source);
       place();
     };
 
@@ -535,7 +538,12 @@
       // stays as it is on the picture: nothing is gained by redrawing it.
       // Accents don't count: misread lettering often comes back the same with them dropped.
       const plain = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ').trim().toLowerCase();
-      for (const b of blocks) b.skip = plain(b.text) === plain(b.translation);
+      for (const b of blocks) b.same = plain(b.text) === plain(b.translation);
+      // Where the area holds real text, that text is translated in the page itself and nothing
+      // is painted over it (liveText). Painted are only the blocks in pictures.
+      const texts = live ? await live.ready : null;
+      if (!current || current.card !== card) return;
+      const covered = (b) => texts && b.box && live.covers(rectOf(b.box));
       // Real text on the page, rather than in a picture, already says which font it is in.
       const fontAt = (box) => {
         const r = rectOf(box);
@@ -552,6 +560,9 @@
       };
       let wiped = null, wipedFor = ''; // wiping takes a moment, so it is kept for switching back and forth
       const paint = () => {
+        if (texts) texts.apply();
+        // With guessed positions only the page's own text changes: paint would land in the wrong places.
+        for (const b of blocks) b.skip = b.same || covered(b) || Boolean(unsure && texts);
         const { erase, keep, tooLong } = SnapTypeset.set({
           blocks, px, frame, size: { w: pos.w, h: pos.h }, target: target.code, source: source && source.code, fontAt,
           makeLabel: (u) => {
@@ -562,12 +573,20 @@
           },
         });
         const key = JSON.stringify(erase);
-        if (key !== wipedFor) {
+        if (erase.length && key !== wipedFor) {
           wiped = px.erase(erase, keep);
           wiped.className = 'wiped onpic';
           wipedFor = key;
+          // The wiped picture is a still of the area: where the page's own text now reflows, it
+          // must not cover it. Only the wiped spots of the pictures show.
+          if (texts) {
+            const rects = erase.map(rectOf).map((r) => `<rect x="${r.x - 3}" y="${r.y - 3}" width="${r.w + 6}" height="${r.h + 6}"/>`).join('');
+            const mask = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${pos.w}" height="${pos.h}">${rects}</svg>`)}")`;
+            wiped.style.maskImage = wiped.style.webkitMaskImage = mask;
+            wiped.style.maskSize = wiped.style.webkitMaskSize = '100% 100%';
+          }
         }
-        frame.prepend(wiped);
+        if (erase.length) frame.prepend(wiped);
         frame.classList.add('replaced');
         callouts(tooLong);
       };
@@ -633,6 +652,7 @@
         seg.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.view === view)));
         frame.querySelectorAll('.onpic').forEach((n) => n.remove());
         frame.classList.remove('replaced');
+        if (live) live.restore();
         body.hidden = onPicture;
         card.classList.toggle('collapsed', onPicture);
         // The card goes first, so the bubbles can keep clear of it.
@@ -645,7 +665,7 @@
       }));
       // On the picture is what this is for: the list opens by itself only if you chose it, or when positions can't be trusted.
       const { view = 'picture' } = await chrome.storage.local.get('view').catch(() => ({}));
-      if (view === 'picture' && !unsure && current && current.card === card) choose('picture');
+      if (view === 'picture' && (!unsure || texts) && current && current.card === card) choose('picture');
     };
 
     return { ask, error };
@@ -764,6 +784,93 @@
   // for letters the model could have read (under 6 px of the picture per line), blank inside,
   // or mostly on the same place as another piece of text. When most boxes look like that,
   // none can be trusted.
+  // ---------- real text on the page ----------
+
+  // The text in the area that is real text on the page, not pixels of a picture: a button, a
+  // heading, a paragraph. Translated as text (background.js translateTexts) and put into the page
+  // itself, so the page lays it out again: a longer translation wraps onto two lines and the
+  // button below moves down, and it keeps working when the window is resized. Each text node
+  // keeps its listeners and styles; only its words change. restore() puts the original back.
+  // Null when there is none. rect is in window coordinates.
+  const SKIP_TAGS = /^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA|INPUT|SELECT|OPTION|TEMPLATE|svg|CANVAS|IFRAME|CODE|PRE|KBD)$/i;
+  function liveText(rect) {
+    if (!document.body) return null;
+    const hits = (r) => r.width > 0 && r.height > 0 && r.right > rect.x && r.left < rect.x + rect.w && r.bottom > rect.y && r.top < rect.y + rect.h;
+    // Most of the line inside the area, not a sliver at its edge.
+    const mostly = (r) => {
+      const w = Math.min(r.right, rect.x + rect.w) - Math.max(r.left, rect.x), h = Math.min(r.bottom, rect.y + rect.h) - Math.max(r.top, rect.y);
+      return w > 0 && h > 0 && h >= r.height * 0.5 && w >= Math.min(r.width * 0.5, 40);
+    };
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode(n) {
+        if (n.nodeType === 1) return n === host || SKIP_TAGS.test(n.tagName) || n.isContentEditable ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP;
+        return /\p{L}/u.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+      },
+    });
+    const found = [], range = document.createRange();
+    for (let n; (n = walker.nextNode()) && found.length < 400;) {
+      const parent = n.parentElement;
+      if (!parent || !hits(parent.getBoundingClientRect())) continue;
+      range.selectNodeContents(n);
+      const lines = [...range.getClientRects()].filter(hits);
+      if (!lines.some(mostly)) continue;
+      if (!parent.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
+      // Not text hidden under something else (a menu, a dialog over it).
+      const l = lines.find(mostly), top = document.elementFromPoint(l.left + l.width / 2, l.top + l.height / 2);
+      if (!top || !(top === parent || parent.contains(top) || top.contains(parent))) continue;
+      found.push({ node: n, parent, orig: n.nodeValue, rects: lines });
+    }
+    if (!found.length) return null;
+    // Pieces of one paragraph, button or heading are sent together, so the sentence stays whole.
+    const blockOf = (e) => {
+      while (e.parentElement && /^(inline|contents)$/.test(getComputedStyle(e).display)) e = e.parentElement;
+      return e;
+    };
+    const groups = new Map();
+    for (const f of found) {
+      const b = blockOf(f.parent);
+      if (!groups.has(b)) groups.set(b, []);
+      groups.get(b).push(f);
+    }
+    const list = [...groups.values()];
+    const trim = (s) => s.replace(/\s+/g, ' ').trim();
+    // The places the original text took, in the frame's coordinates (as the picture blocks are).
+    const spots = found.flatMap((f) => f.rects.map((r) => ({ x: r.left - rect.x, y: r.top - rect.y, w: r.width, h: r.height })));
+    let applied = false, words = null;
+    const restore = () => {
+      if (!applied) return;
+      applied = false;
+      for (const f of found) if (f.node.nodeValue === f.now) f.node.nodeValue = f.orig;
+    };
+    const ready = send({ type: 'texts', groups: list.map((g) => g.map((f) => trim(f.orig))) }).then((res) => {
+      if (!res.ok) return null;
+      words = res.translations;
+      return {
+        apply() {
+          if (applied) return;
+          applied = true;
+          list.forEach((g, i) => g.forEach((f, j) => {
+            const tr = trim((words[i] && words[i][j]) || '');
+            if (!tr) { f.now = f.orig; return; }
+            // The spaces around it stay: they part it from the words next to it.
+            f.now = (f.orig.match(/^\s*/)[0]) + tr + (f.orig.match(/\s*$/)[0]);
+            f.node.nodeValue = f.now;
+          }));
+        },
+      };
+    }, () => null);
+    // A picture block lies on real text when most of it is covered by the text's lines.
+    const covers = (r) => {
+      let inside = 0;
+      for (const s of spots) {
+        const w = Math.min(r.x + r.w, s.x + s.w) - Math.max(r.x, s.x), h = Math.min(r.y + r.h, s.y + s.h) - Math.max(r.y, s.y);
+        if (w > 0 && h > 0) inside += w * h;
+      }
+      return inside >= r.w * r.h * 0.3;
+    };
+    return { ready, restore, covers };
+  }
+
   function guessed(blocks, colours) {
     if (blocks.some((b) => b.lines)) return false; // Quick measures every line it reads
     const placed = blocks.filter((b) => b.box);

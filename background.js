@@ -75,6 +75,9 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
       if (sender.tab && !sender.tab.incognito) rememberGoodbyeSite(sender.tab.url || sender.url);
       answer(ask(msg.img).then(countPicture));
       return true;
+    case 'texts': // real text on the page, in the chosen area (overlay.js liveText)
+      answer(translateTexts(msg.groups));
+      return true;
     case 'rated': // the review card on the page (overlay.js): rated, supported or shared
       chrome.storage.local.set({ rateAsk: { done: true } });
       if (msg.open === 'store') chrome.tabs.create({ url: STORE_URL + '/reviews' });
@@ -166,6 +169,82 @@ async function ask(img) {
   else if (s.provider === 'claude') text = await askClaude(img, lang, cfg);
   else text = await askOpenAI(img, lang, s.provider, cfg);
   return labelled(parse(text), s.target, cfg.model);
+}
+
+// ---------- real text on the page ----------
+
+// Text that is real text on the page, not part of a picture, is translated as text and put back
+// into the page itself (overlay.js), so the page lays it out again: a longer translation wraps
+// and pushes what is below it down, as with Chrome's own page translation. Each group is the text
+// pieces of one paragraph, button or heading. A word in bold or a link in the middle of a
+// sentence is its own piece: the sentence is sent whole, each piece marked <a i=N>, so the
+// translation reads as one sentence and each piece still knows its words. Answers one list of
+// pieces per group.
+const TEXTS_PROMPT = (lang) => [
+  'You translate short texts from a web page into ' + lang + '.',
+  'You get a JSON array of strings. Each string is HTML: keep entities like &amp; as they are, and keep every <a i=N>…</a> tag pair, around the words of the translation that match the words it marks.',
+  'Answer with JSON only, in this shape: {"code": "<the original language as a Google Translate code, like vi, en, zh-CN>", "translations": ["<one translation per string, in the same order>"]}',
+  'Keep names, numbers and the tone. A string already in ' + lang + ' comes back as it is.',
+].join('\n');
+
+async function translateTexts(groups) {
+  const marked = groups.map((g) => (g.length === 1 ? escapeHtml(g[0]) : g.map((x, i) => `<a i=${i}>${escapeHtml(x)}</a>`).join('')));
+  const s = await snapLoadSettings();
+  let code = '', out;
+  if (s.provider === 'quick') {
+    // All of it as one text, each group a <p i=N>: on its own, a lone "Mua" on a button came back
+    // as "First"; beside the rest of the page it is "Buy". Big areas go in parts of about 4000 characters.
+    const docs = [''];
+    marked.forEach((m, i) => {
+      if (docs[docs.length - 1].length > 4000) docs.push('');
+      docs[docs.length - 1] += `<p i=${i}>${m}</p>`;
+    });
+    const body = new URLSearchParams();
+    for (const d of docs) body.append('q', d);
+    let r;
+    try {
+      r = await fetch(GOOGLE_URL + encodeURIComponent(s.target), { method: 'POST', body, signal: AbortSignal.timeout(30000) });
+    } catch (e) { throw new Error(t('Can’t reach Google Translate. Check your connection.')); }
+    if (r.status === 429) throw new Error(t('Google Translate says "too many requests". Wait a few minutes and try again.'));
+    if (!r.ok) throw new Error(t('Google Translate answered HTTP {status}.', { status: r.status }));
+    const data = await r.json();
+    const pairs = (Array.isArray(data) ? data : []).map((d) => (Array.isArray(d) ? d : [d, '']));
+    code = (pairs.find((p) => p[1]) || [])[1] || '';
+    // A group missing from the answer comes back empty, and its text stays as it was on the page.
+    out = marked.map(() => '');
+    for (const m of pairs.map((p) => String(p[0])).join('').matchAll(/<p\s+i\s*=\s*"?(\d+)"?\s*>([\s\S]*?)<\/p>/gi)) {
+      if (+m[1] < out.length) out[+m[1]] = m[2];
+    }
+  } else {
+    const lang = snapLangName(s.target);
+    const cfg = s[s.provider];
+    const job = { system: TEXTS_PROMPT(lang), text: JSON.stringify(marked) };
+    let text;
+    if (s.provider === 'gemini') text = await askGemini(null, lang, cfg, job);
+    else if (s.provider === 'claude') text = await askClaude(null, lang, cfg, job);
+    else text = await askOpenAI(null, lang, s.provider, cfg, job);
+    const a = text.indexOf('{'), b = text.lastIndexOf('}');
+    let j = null;
+    try { j = JSON.parse(text.slice(a, b + 1)); } catch (e) { /* below */ }
+    if (!j || !Array.isArray(j.translations)) throw new Error(t('The model did not send back a translation. Try again, or pick another model.'));
+    code = String(j.code || '');
+    out = j.translations.map(String);
+  }
+  if (out.length !== groups.length) throw new Error(t('Google Translate sent back something unexpected.'));
+  return { code, translations: out.map((m, i) => pieces(m, groups[i].length)) };
+}
+
+// "<a i=0>Buy</a> <a i=1>iPhone 18</a> now" back into its pieces: ["Buy ", "iPhone 18 now"].
+// Words the translation put outside every tag go with the piece before them.
+function pieces(marked, n) {
+  if (n === 1) return [unescapeHtml(marked.replace(/<\/?a\b[^>]*>/gi, ''))];
+  const out = Array(n).fill('');
+  let last = 0;
+  for (const m of marked.matchAll(/<a\s+i\s*=\s*"?(\d+)"?\s*>([\s\S]*?)<\/a>|([^<]+)|<[^>]*>/gi)) {
+    if (m[1] != null && +m[1] < n) { last = +m[1]; out[last] += m[2]; }
+    else if (m[3]) out[last] += m[3];
+  }
+  return out.map((x) => unescapeHtml(x.replace(/<[^>]*>/g, '')));
 }
 
 // ---------- the review card (overlay.js) ----------
@@ -287,10 +366,10 @@ function thinkingFor(model) {
   return null;
 }
 
-async function askGemini(img, lang, cfg) {
+async function askGemini(img, lang, cfg, job = { system: PROMPT(lang), text: ASK }) {
   const body = {
-    systemInstruction: { parts: [{ text: PROMPT(lang) }] },
-    contents: [{ role: 'user', parts: [{ inline_data: { mime_type: img.mime, data: img.data } }, { text: ASK }] }],
+    systemInstruction: { parts: [{ text: job.system }] },
+    contents: [{ role: 'user', parts: [...(img ? [{ inline_data: { mime_type: img.mime, data: img.data } }] : []), { text: job.text }] }],
     generationConfig: { responseMimeType: 'application/json', temperature: 0.2 },
   };
   const thinking = thinkingFor(cfg.model);
@@ -309,16 +388,16 @@ async function askGemini(img, lang, cfg) {
   return c.content.parts.filter((p) => !p.thought).map((p) => p.text || '').join('');
 }
 
-async function askClaude(img, lang, cfg) {
+async function askClaude(img, lang, cfg, job = { system: PROMPT(lang), text: ASK }) {
   const data = await post('claude', CLAUDE + '/messages', claudeHeaders(cfg), {
     model: cfg.model,
     max_tokens: 4096,
-    system: PROMPT(lang),
+    system: job.system,
     messages: [{
       role: 'user',
       content: [
-        { type: 'image', source: { type: 'base64', media_type: img.mime, data: img.data } },
-        { type: 'text', text: ASK },
+        ...(img ? [{ type: 'image', source: { type: 'base64', media_type: img.mime, data: img.data } }] : []),
+        { type: 'text', text: job.text },
       ],
     }],
   });
@@ -330,17 +409,17 @@ function claudeHeaders(cfg) {
 }
 
 // Ollama, LM Studio, OpenRouter and most others speak the OpenAI chat API.
-async function askOpenAI(img, lang, kind, cfg) {
+async function askOpenAI(img, lang, kind, cfg, job = { system: PROMPT(lang), text: ASK }) {
   const base = openAIBase(kind, cfg);
   if (kind === 'local') await allowLocal(base);
   const data = await post(kind, base + '/chat/completions', bearer(cfg), {
     model: cfg.model,
     temperature: 0.2,
     messages: [
-      { role: 'system', content: PROMPT(lang) },
+      { role: 'system', content: job.system },
       { role: 'user', content: [
-        { type: 'image_url', image_url: { url: `data:${img.mime};base64,${img.data}` } },
-        { type: 'text', text: ASK },
+        ...(img ? [{ type: 'image_url', image_url: { url: `data:${img.mime};base64,${img.data}` } }] : []),
+        { type: 'text', text: job.text },
       ] },
     ],
   });
