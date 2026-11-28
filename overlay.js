@@ -793,6 +793,30 @@
   // keeps its listeners and styles; only its words change. restore() puts the original back.
   // Null when there is none. rect is in window coordinates.
   const SKIP_TAGS = /^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA|INPUT|SELECT|OPTION|TEMPLATE|svg|CANVAS|IFRAME|CODE|PRE|KBD)$/i;
+  // Not text hidden under something else (a menu, a dialog over it). A see-through layer on top
+  // doesn't hide it: Apple, among many, lays an empty link over a whole tile to make it clickable.
+  const SOLID_TAGS = /^(IMG|VIDEO|CANVAS|IFRAME|PICTURE|svg|EMBED|OBJECT)$/i;
+  // Text that lets clicks through (pointer-events: none, again Apple's tiles) is left out of
+  // elementsFromPoint, so for that one look it takes clicks; its own style is put back at once.
+  function onTop(el, x, y) {
+    let stack;
+    if (getComputedStyle(el).pointerEvents === 'none') {
+      const had = el.getAttribute('style'), old = el.style.getPropertyValue('pointer-events'), prio = el.style.getPropertyPriority('pointer-events');
+      el.style.setProperty('pointer-events', 'auto', 'important');
+      stack = document.elementsFromPoint(x, y);
+      el.style.setProperty('pointer-events', old, prio);
+      if (had === null) el.removeAttribute('style');
+    } else stack = document.elementsFromPoint(x, y);
+    for (const n of stack) {
+      if (n === el || el.contains(n) || n.contains(el)) return true;
+      if (n === host) continue;
+      const s = getComputedStyle(n);
+      const clear = !SOLID_TAGS.test(n.tagName) && s.backgroundImage === 'none' && !/[1-9]/.test(s.backdropFilter)
+        && (s.backgroundColor === 'transparent' || /rgba\(.*,\s*0(\.0+)?\)$/.test(s.backgroundColor)) && !n.textContent.trim();
+      if (!clear && s.opacity !== '0' && s.visibility !== 'hidden') return false;
+    }
+    return false;
+  }
   function liveText(rect) {
     if (!document.body) return null;
     const hits = (r) => r.width > 0 && r.height > 0 && r.right > rect.x && r.left < rect.x + rect.w && r.bottom > rect.y && r.top < rect.y + rect.h;
@@ -814,10 +838,11 @@
       range.selectNodeContents(n);
       const lines = [...range.getClientRects()].filter(hits);
       if (!lines.some(mostly)) continue;
-      if (!parent.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
-      // Not text hidden under something else (a menu, a dialog over it).
-      const l = lines.find(mostly), top = document.elementFromPoint(l.left + l.width / 2, l.top + l.height / 2);
-      if (!top || !(top === parent || parent.contains(top) || top.contains(parent))) continue;
+      // Faded out is still translated: it is usually text that fades in with an animation (Apple's
+      // "Hello." that grows into "Hello, hello."), and would come in untranslated.
+      if (!parent.checkVisibility({ visibilityProperty: true })) continue;
+      const l = lines.find(mostly);
+      if (!onTop(parent, l.left + l.width / 2, l.top + l.height / 2)) continue;
       found.push({ node: n, parent, orig: n.nodeValue, rects: lines });
     }
     if (!found.length) return null;
