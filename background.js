@@ -4,7 +4,20 @@
 importScripts('lib/i18n.js', 'lib/settings.js', 'lib/whats-new.js', 'lib/goodbye.js');
 
 // The "why did you leave?" page Chrome opens after the extension is removed (lib/goodbye.js).
-setupGoodbye({ ext: 'snap-translate', i18n: SnapI18n });
+// It also gets the last websites where a picture was translated and use=quick~37~1732700000: the translator,
+// pictures translated and when it was installed (seconds; empty for installs from before this was added, when the
+// counter didn't exist yet). All after "#", so it stays in the browser until the person presses Send.
+setupGoodbye({
+  ext: 'snap-translate', i18n: SnapI18n, usageKeys: ['settings', 'pictures', 'installedAt'],
+  usage: async () => {
+    const { settings = {}, pictures = 0, installedAt } = await chrome.storage.local.get(['settings', 'pictures', 'installedAt']);
+    const provider = /^[a-z]{1,12}$/.test(settings.provider || '') ? settings.provider : 'quick';
+    return `${provider}~${pictures}~${installedAt ? Math.floor(installedAt / 1000) : ''}`;
+  },
+});
+chrome.runtime.onInstalled.addListener(({ reason }) => {
+  if (reason === 'install') chrome.storage.local.set({ installedAt: Date.now() });
+});
 const t = SnapI18n.t;
 
 // ---------- ways in: right-click menu, shortcut, popup button ----------
@@ -58,6 +71,8 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
       answer(capture(sender.tab.windowId, msg.rect, msg.vw));
       return true;
     case 'ask':
+      // The website, for the page after removal (lib/goodbye.js). Never from a private window.
+      if (sender.tab && !sender.tab.incognito) rememberGoodbyeSite(sender.tab.url || sender.url);
       answer(ask(msg.img).then(countPicture));
       return true;
     case 'rated': // the review card on the page (overlay.js): rated, supported or shared
