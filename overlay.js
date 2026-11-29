@@ -156,19 +156,19 @@
     }
     @keyframes rate-in { from { opacity: 0; transform: translateY(-6px) scale(.98); } }
     .rate .x { position: absolute; top: 8px; inset-inline-end: 8px; width: 24px; height: 24px; }
-    .rate .hello { display: flex; align-items: center; gap: 11px; padding-inline-end: 24px; }
-    .rate .count {
-      flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
-      border: 3px solid var(--accent); font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums;
-    }
+    .rate .hello { display: flex; align-items: flex-start; gap: 11px; padding-inline-end: 24px; }
+    .rate .hello img { flex: none; width: 40px; height: 40px; border-radius: 50%; object-fit: cover; display: block; }
     .rate .hello div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
     .rate .hello strong { font-size: 14px; font-weight: 700; }
     .rate .hello span { font-size: 12px; color: var(--muted); line-height: 1.45; }
     .rate .store { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; padding: 9px 10px; }
     .rate .stars { display: flex; gap: 2px; color: oklch(0.86 0.16 85); }
+    /* on the button the stars fill 1 to 5 and empty again: it says "a rating", not "five stars" */
+    .rate .store .stars svg { color: rgb(255 255 255 / .32); transition: color .18s, transform .18s var(--ease); }
+    .rate .store .stars svg.on { color: oklch(0.86 0.16 85); transform: scale(1.12); }
     .rate .row { display: flex; gap: 6px; }
-    .rate .row button { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 6px 8px; font-size: 12px; }
-    .rate .row svg { flex: none; }
+    .rate .row button { flex: 1; display: flex; align-items: flex-start; justify-content: flex-start; gap: 7px; padding: 7px 10px; font-size: 12px; text-align: start; }
+    .rate .row svg { flex: none; margin-top: calc((1lh - 13px) / 2); }
     .rate .heart { color: oklch(0.68 0.2 15); }
     .rate.thanks { flex-direction: row; align-items: flex-start; gap: 10px; padding-inline-end: 36px; }
     .rate.thanks div { display: flex; flex-direction: column; gap: 2px; }
@@ -684,8 +684,8 @@
     const card = el('div', 'rate', `
       <button class="icon x" title="${esc(t('Not now'))}" aria-label="${esc(t('Not now'))}">${ICON.close}</button>
       <div class="hello">
-        <b class="count" aria-hidden="true">${esc(count)}</b>
-        <div><strong>${esc(t('{n} pictures translated', { n: count }))}</strong><span>${esc(t('I make Snap Translate on my own. A short review helps other people find it.'))}</span></div>
+        <img src="${chrome.runtime.getURL('icons/filip.jpg')}" alt="" width="40" height="40">
+        <div><strong>${esc(t('{n} pictures translated', { n: count }))}</strong><span>${esc(t('I make Snap Translate on my own. Any honest rating helps: it shows me what to improve and helps other people find it.'))}</span></div>
       </div>
       <button class="primary store"><span class="stars">${star.repeat(5)}</span><span>${esc(t('Rate it in the Chrome Web Store'))}</span></button>
       <div class="row">
@@ -698,6 +698,18 @@
     ui.append(card);
     const $ = (s) => card.querySelector(s);
     $('.x').addEventListener('click', () => card.remove());
+    // The stars fill one by one and empty again, three times, then stay empty: any number of
+    // stars is welcome. Without motion they stay empty from the start.
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const stars = [...card.querySelectorAll('.store .stars svg')];
+      const seq = [0, 1, 2, 3, 4, 5, 5, 5, 5, 4, 3, 2, 1, 0, 0, 0];
+      let i = 0;
+      const tick = setInterval(() => {
+        if (!card.isConnected || i >= seq.length * 3) return clearInterval(tick);
+        const lit = seq[i++ % seq.length];
+        stars.forEach((x, k) => x.classList.toggle('on', k < lit));
+      }, 170);
+    }
     $('.store').addEventListener('click', () => { send({ type: 'rated', open: 'store' }); card.remove(); });
     $('.support').addEventListener('click', () => { send({ type: 'rated', open: 'support' }); card.remove(); });
     $('.share').addEventListener('click', async () => {
