@@ -34,7 +34,7 @@ RESİMDE YA DA LİSTEDE
 • Şu dillere çevirir: Almanca, Arapça, Bengalce, Bulgarca, Çekçe, Çince (Basitleştirilmiş ve Geleneksel), Danca, Endonezce, Estonca, Farsça, Felemenkçe, Filipince, Fince, Fransızca, Hırvatça, Hintçe, İbranice, İngilizce, İspanyolca, İsveççe, İtalyanca, Japonca, Katalanca, Korece, Lehçe, Letonca, Litvanca, Macarca, Malayca, Norveççe, Portekizce, Romence, Rusça, Sırpça, Slovakça, Slovence, Tayca, Türkçe, Ukraynaca, Vietnamca, Yunanca
 
 42 DİLDE ARAYÜZ
-Açılır pencere ve Snap Translate'in sayfada gösterdiği her şey, çevirebildiği 42 dilin hepsinde var, sağdan sola yazılan Arapça dahil. Tarayıcınızı takip eder ya da "Dil ve görünüm" bölümünden seçebilirsiniz. Koyu veya açık görünüm, ya da tarayıcıyla aynı.
+Açılır pencere ve Snap Translate'in sayfada gösterdiği her şey, çevirebildiği 42 dilin hepsinde var, Çekçe, İngilizce ve Vietnamca dahil. Tarayıcınızı takip eder ya da "Dil ve görünüm" bölümünden seçebilirsiniz. Koyu veya açık görünüm, ya da tarayıcıyla aynı.
 
 GİZLİLİK
 Siz çeviri isteyene kadar hiçbir şey tarayıcınızdan çıkmaz. Hızlı ile resim bilgisayarınızda kalır ve yalnızca içinde bulunan yazı Google Çeviri'ye gider. Yapay zekâ çeviricisiyle, yalnızca seçtiğiniz alanın ekran görüntüsü API anahtarınızla birlikte o sağlayıcıya gider. Anahtarlar yalnızca bu cihazda saklanır. Analiz yok, hesap yok. Uzantı yalnızca çeviriyi başlattığınız sekmede çalışır, asla her sitede değil. "Sorun mu, fikir mi?" ile bana yazarsanız mesajınız bana e-postayla ulaşır ve Gönder'e basana kadar hiçbir şey gönderilmez.

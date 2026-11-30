@@ -34,7 +34,7 @@ TRIA EL TRADUCTOR
 • Tradueix a: alemany, anglès, àrab, bengalí, búlgar, català, coreà, croat, danès, eslovac, eslovè, espanyol, estonià, filipí, finès, francès, grec, hebreu, hindi, hongarès, indonesi, italià, japonès, letó, lituà, malai, neerlandès, noruec, persa, polonès, portuguès, romanès, rus, serbi, suec, tai, turc, txec, ucraïnès, vietnamita, xinès simplificat, xinès tradicional
 
 INTERFÍCIE EN 42 IDIOMES
-La finestra emergent i tot el que Snap Translate mostra a la pàgina estan en els 42 idiomes als quals tradueix, inclosos l'àrab, l'hebreu i el persa (de dreta a esquerra). Segueix el teu navegador, o tria'n un a "Idioma i aparença". Aspecte fosc o clar, o com el navegador.
+La finestra emergent i tot el que Snap Translate mostra a la pàgina estan en els 42 idiomes als quals tradueix, inclosos el txec, l'anglès i el vietnamita. Segueix el teu navegador, o tria'n un a "Idioma i aparença". Aspecte fosc o clar, o com el navegador.
 
 PRIVADESA
 No surt res del teu navegador fins que demanes una traducció. Amb Ràpid la imatge es queda al teu ordinador i només el text que s'hi troba va a Google Translate. Amb un traductor d'IA, només una captura de l'àrea que has triat va a aquest proveïdor, amb la teva clau d'API. Les claus només es desen en aquest dispositiu. Sense analítiques, sense comptes. L'extensió només funciona a la pestanya on comences una traducció, mai a tots els llocs. Si m'escrius amb "Problema o idea?", el missatge m'arriba per correu, i no s'envia res fins que prems "Envia".

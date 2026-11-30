@@ -34,7 +34,7 @@ IZVĒLIES TULKOTĀJU
 • Tulko valodās: angļu, arābu, bengāļu, bulgāru, čehu, dāņu, filipīniešu, franču, grieķu, hindi, holandiešu, horvātu, igauņu, indonēziešu, itāļu, ivrits, japāņu, katalāņu, korejiešu, krievu, ķīniešu vienkāršotā, ķīniešu tradicionālā, latviešu, lietuviešu, malajiešu, norvēģu, persiešu, poļu, portugāļu, rumāņu, serbu, slovāku, slovēņu, somu, spāņu, taju, turku, ukraiņu, ungāru, vācu, vjetnamiešu, zviedru
 
 SASKARNE 42 VALODĀS
-Uznirstošais logs un viss, ko Snap Translate rāda lapā, ir pieejams visās 42 valodās, uz kurām tas tulko, ieskaitot arābu, ivritu un persiešu (no labās uz kreiso). Tas seko tavam pārlūkam, vai izvēlies valodu sadaļā "Valoda un izskats". Tumšs vai gaišs izskats, vai tāds pats kā pārlūkā.
+Uznirstošais logs un viss, ko Snap Translate rāda lapā, ir pieejams visās 42 valodās, uz kurām tas tulko, ieskaitot čehu, angļu un vjetnamiešu. Tas seko tavam pārlūkam, vai izvēlies valodu sadaļā "Valoda un izskats". Tumšs vai gaišs izskats, vai tāds pats kā pārlūkā.
 
 PRIVĀTUMS
 Nekas neiziet no tava pārlūka, kamēr tu nepalūdz tulkojumu. Ar Ātrais attēls paliek tavā datorā, un uz Google tulkotāju tiek nosūtīts tikai tajā atrastais teksts. Ar MI tulkotāju šim pakalpojumu sniedzējam tiek nosūtīts tikai tevis izvēlētā apgabala ekrānuzņēmums, ar tavu API atslēgu. Atslēgas tiek glabātas tikai šajā ierīcē. Nekādas analītikas, nekādu kontu. Paplašinājums darbojas tikai cilnē, kurā sāc tulkošanu, nekad visās vietnēs. Ja raksti man caur "Problēma vai ideja?", ziņa nonāk pie manis e-pastā, un nekas netiek nosūtīts, kamēr nenospied "Sūtīt".

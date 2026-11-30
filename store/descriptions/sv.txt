@@ -34,7 +34,7 @@ VÄLJ ÖVERSÄTTARE
 • Översätter till: arabiska, bengali, bulgariska, danska, engelska, estniska, filippinska, finska, franska, grekiska, hebreiska, hindi, indonesiska, italienska, japanska, katalanska, kinesiska (förenklad och traditionell), koreanska, kroatiska, lettiska, litauiska, malajiska, nederländska, norska, persiska, polska, portugisiska, rumänska, ryska, serbiska, slovakiska, slovenska, spanska, svenska, thailändska, tjeckiska, turkiska, tyska, ukrainska, ungerska, vietnamesiska
 
 GRÄNSSNITT PÅ 42 SPRÅK
-Popupen och allt Snap Translate visar på sidan finns på alla 42 språk som det översätter till, arabiska inräknat (höger till vänster). Det följer din webbläsare, eller välj under "Språk och utseende". Mörkt eller ljust utseende, eller samma som webbläsaren.
+Popupen och allt Snap Translate visar på sidan finns på alla 42 språk som det översätter till, bland annat tjeckiska, engelska och vietnamesiska. Det följer din webbläsare, eller välj under "Språk och utseende". Mörkt eller ljust utseende, eller samma som webbläsaren.
 
 INTEGRITET
 Inget lämnar din webbläsare förrän du ber om en översättning. Med Snabb stannar bilden på din dator och bara texten som hittas i den går till Google Översätt. Med en AI-översättare går en skärmdump av bara det valda området till den leverantören, med din API-nyckel. Nycklar sparas bara på den här enheten. Ingen analys, inga konton. Tillägget körs bara på fliken där du startar en översättning, aldrig på alla webbplatser. Om du skriver till mig via "Problem eller idé?" når meddelandet mig via e-post, och inget skickas förrän du trycker på Skicka.

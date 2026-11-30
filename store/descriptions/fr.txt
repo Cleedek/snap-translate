@@ -34,7 +34,7 @@ CHOISIS TON TRADUCTEUR
 • Traduit en : allemand, anglais, arabe, bengali, bulgare, catalan, chinois (simplifié et traditionnel), coréen, croate, danois, espagnol, estonien, filipino, finnois, français, grec, hébreu, hindi, hongrois, indonésien, italien, japonais, letton, lituanien, malais, néerlandais, norvégien, persan, polonais, portugais, roumain, russe, serbe, slovaque, slovène, suédois, tchèque, thaï, turc, ukrainien, vietnamien
 
 INTERFACE EN 42 LANGUES
-Le popup et tout ce que Snap Translate affiche sur la page existent dans les 42 langues vers lesquelles il traduit, arabe compris (de droite à gauche). Il suit ton navigateur, ou choisis dans "Langue et apparence". Apparence sombre ou claire, ou comme le navigateur.
+Le popup et tout ce que Snap Translate affiche sur la page existent dans les 42 langues vers lesquelles il traduit, dont le tchèque, l'anglais et le vietnamien. Il suit ton navigateur, ou choisis dans "Langue et apparence". Apparence sombre ou claire, ou comme le navigateur.
 
 CONFIDENTIALITÉ
 Rien ne quitte ton navigateur tant que tu ne demandes pas de traduction. Avec Rapide, l’image reste sur ton ordinateur et seul le texte trouvé dedans part vers Google Traduction. Avec un traducteur IA, une capture de la seule zone choisie part vers ce fournisseur, avec ta clé API. Les clés sont enregistrées uniquement sur cet appareil. Pas d’analytics, pas de comptes. L’extension ne tourne que dans l’onglet où tu lances une traduction, jamais sur tous les sites. Si tu m’écris via "Problème ou idée ?", ton message m’arrive par e-mail, et rien n’est envoyé avant que tu appuies sur Envoyer.

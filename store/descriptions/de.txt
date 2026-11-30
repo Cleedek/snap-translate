@@ -34,7 +34,7 @@ WÄHL DEINEN ÜBERSETZER
 • Übersetzt in: Arabisch, Bengalisch, Bulgarisch, Chinesisch (vereinfacht und traditionell), Dänisch, Deutsch, Englisch, Estnisch, Filipino, Finnisch, Französisch, Griechisch, Hebräisch, Hindi, Indonesisch, Italienisch, Japanisch, Katalanisch, Koreanisch, Kroatisch, Lettisch, Litauisch, Malaiisch, Niederländisch, Norwegisch, Persisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Schwedisch, Serbisch, Slowakisch, Slowenisch, Spanisch, Thai, Tschechisch, Türkisch, Ukrainisch, Ungarisch, Vietnamesisch
 
 OBERFLÄCHE IN 42 SPRACHEN
-Das Popup und alles, was Snap Translate auf der Seite zeigt, gibt es in allen 42 Sprachen, in die übersetzt werden kann, Arabisch eingeschlossen (von rechts nach links). Es folgt deinem Browser, oder du wählst unter "Sprache und Aussehen". Dunkles oder helles Aussehen, oder wie im Browser.
+Das Popup und alles, was Snap Translate auf der Seite zeigt, gibt es in allen 42 Sprachen, in die übersetzt werden kann, darunter Tschechisch, Englisch und Vietnamesisch. Es folgt deinem Browser, oder du wählst unter "Sprache und Aussehen". Dunkles oder helles Aussehen, oder wie im Browser.
 
 DATENSCHUTZ
 Nichts verlässt deinen Browser, bevor du um eine Übersetzung bittest. Mit Schnell bleibt das Bild auf deinem Computer und nur der darin gefundene Text geht an Google Translate. Mit einem KI-Übersetzer geht ein Screenshot nur des gewählten Bereichs an diesen Anbieter, mit deinem API-Schlüssel. Schlüssel werden nur auf diesem Gerät gespeichert. Keine Analyse, keine Konten. Die Erweiterung läuft nur in dem Tab, in dem du eine Übersetzung startest, nie auf jeder Website. Wenn du mir über "Problem oder Idee?" schreibst, erreicht mich deine Nachricht per E-Mail, und nichts wird gesendet, bevor du auf Senden drückst.

@@ -34,7 +34,7 @@ PILIH PENERJEMAHMU
 • Menerjemahkan ke: Arab, Belanda, Bengali, Bulgaria, Ceko, Denmark, Estonia, Filipino, Finlandia, Hindi, Hungaria, Ibrani, Indonesia, Inggris, Italia, Jepang, Jerman, Katala, Korea, Kroasia, Latvia, Lituania, Mandarin (Sederhana dan Tradisional), Melayu, Norwegia, Persia, Polandia, Portugis, Prancis, Rumania, Rusia, Serbia, Slovenia, Slowakia, Spanyol, Swedia, Thai, Turki, Ukraina, Vietnam, Yunani
 
 ANTARMUKA DALAM 42 BAHASA
-Popup dan semua yang ditampilkan Snap Translate di halaman tersedia dalam ke-42 bahasa tujuan terjemahannya, termasuk Arab (dari kanan ke kiri). Mengikuti browsermu, atau pilih di "Bahasa dan tampilan". Tampilan gelap atau terang, atau sama seperti browser.
+Popup dan semua yang ditampilkan Snap Translate di halaman tersedia dalam ke-42 bahasa tujuan terjemahannya, termasuk Ceko, Inggris, dan Vietnam. Mengikuti browsermu, atau pilih di "Bahasa dan tampilan". Tampilan gelap atau terang, atau sama seperti browser.
 
 PRIVASI
 Tidak ada yang keluar dari browsermu sampai kamu meminta terjemahan. Dengan Cepat, gambar tetap di komputermu dan hanya teks yang ditemukan di dalamnya yang dikirim ke Google Terjemahan. Dengan penerjemah AI, tangkapan layar dari area yang kamu pilih saja yang dikirim ke penyedia itu, bersama kunci API-mu. Kunci hanya disimpan di perangkat ini. Tanpa analitik, tanpa akun. Ekstensi hanya berjalan di tab tempat kamu memulai terjemahan, tidak pernah di semua situs. Kalau kamu menulis padaku lewat "Masalah atau ide?", pesanmu sampai padaku lewat email, dan tidak ada yang dikirim sampai kamu menekan Kirim.

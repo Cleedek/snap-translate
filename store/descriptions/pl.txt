@@ -34,7 +34,7 @@ WYBIERZ TŁUMACZA
 • Tłumaczy na: angielski, arabski, bengalski, bułgarski, chiński (uproszczony i tradycyjny), chorwacki, czeski, duński, estoński, filipiński, fiński, francuski, grecki, hebrajski, hindi, hiszpański, indonezyjski, japoński, kataloński, koreański, litewski, łotewski, malajski, niderlandzki, niemiecki, norweski, perski, polski, portugalski, rosyjski, rumuński, serbski, słowacki, słoweński, szwedzki, tajski, turecki, ukraiński, węgierski, wietnamski, włoski
 
 INTERFEJS W 42 JĘZYKACH
-Popup i wszystko, co Snap Translate pokazuje na stronie, jest we wszystkich 42 językach, na które tłumaczy, także po arabsku (od prawej do lewej). Dopasowuje się do przeglądarki albo wybierz język w "Język i wygląd". Ciemny lub jasny wygląd albo jak w przeglądarce.
+Popup i wszystko, co Snap Translate pokazuje na stronie, jest we wszystkich 42 językach, na które tłumaczy, także po czesku, angielsku i wietnamsku. Dopasowuje się do przeglądarki albo wybierz język w "Język i wygląd". Ciemny lub jasny wygląd albo jak w przeglądarce.
 
 PRYWATNOŚĆ
 Nic nie opuszcza twojej przeglądarki, dopóki nie poprosisz o tłumaczenie. Z Szybkim obraz zostaje na twoim komputerze, a do Tłumacza Google trafia tylko znaleziony w nim tekst. Z tłumaczem AI do tego dostawcy trafia zrzut tylko wybranego obszaru, z twoim kluczem API. Klucze są zapisane tylko na tym urządzeniu. Bez analityki, bez kont. Rozszerzenie działa tylko w karcie, w której zaczynasz tłumaczenie, nigdy na wszystkich stronach. Jeśli napiszesz do mnie przez "Problem czy pomysł?", wiadomość trafi do mnie e-mailem, a nic nie zostanie wysłane, dopóki nie naciśniesz Wyślij.

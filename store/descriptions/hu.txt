@@ -34,7 +34,7 @@ VÁLASSZ FORDÍTÓT
 • Fordít: angolra, arabra, bengálira, bolgárra, csehre, dánra, észtre, filippínóra, finnre, franciára, görögre, héberre, hindire, hollandra, horvátra, indonézre, japánra, katalánra, kínaira (egyszerűsített és hagyományos), koreaira, lengyelre, lettre, litvánra, magyarra, malájra, németre, norvégra, olaszra, oroszra, perzsára, portugálra, románra, spanyolra, svédre, szerbre, szlovákra, szlovénre, thaira, törökre, ukránra és vietnámira
 
 FELÜLET 42 NYELVEN
-A felugró ablak és minden, amit a Snap Translate az oldalon mutat, mind a 42 nyelven elérhető, amelyre fordít, az arabot is beleértve (jobbról balra). A böngésződet követi, vagy válassz a "Nyelv és megjelenés" alatt. Sötét vagy világos megjelenés, vagy a böngésző szerint.
+A felugró ablak és minden, amit a Snap Translate az oldalon mutat, mind a 42 nyelven elérhető, amelyre fordít, a csehet, az angolt és a vietnamit is beleértve. A böngésződet követi, vagy válassz a "Nyelv és megjelenés" alatt. Sötét vagy világos megjelenés, vagy a böngésző szerint.
 
 ADATVÉDELEM
 Semmi sem hagyja el a böngésződet, amíg nem kérsz fordítást. A Gyorssal a kép a gépeden marad, és csak a benne talált szöveg megy a Google Fordítóhoz. MI-fordítóval csak a kiválasztott terület képernyőképe megy az adott szolgáltatóhoz, a te API-kulcsoddal. A kulcsok csak ezen az eszközön tárolódnak. Nincs analitika, nincsenek fiókok. A bővítmény csak abban a lapon fut, ahol fordítást indítasz, sosem minden oldalon. Ha a "Hiba vagy ötlet?" gombbal írsz nekem, az üzenet e-mailben ér el, és semmi sem megy el, amíg meg nem nyomod a Küldés gombot.

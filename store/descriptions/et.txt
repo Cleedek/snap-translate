@@ -34,7 +34,7 @@ VALI TÕLKIJA
 • Tõlgib keeltesse: araabia, bengali, bulgaaria, eesti, filipiini, heebrea, lihtsustatud hiina, traditsiooniline hiina, hindi, hispaania, hollandi, horvaadi, indoneesia, inglise, itaalia, jaapani, katalaani, korea, kreeka, leedu, läti, malai, norra, poola, portugali, prantsuse, pärsia, rootsi, rumeenia, saksa, serbia, slovaki, sloveeni, soome, taani, tai, tšehhi, türgi, ukraina, ungari, vene, vietnami
 
 LIIDES 42 KEELES
-Hüpikaken ja kõik, mida Snap Translate lehel näitab, on olemas kõigis 42 keeles, millesse see tõlgib, sealhulgas araabia, heebrea ja pärsia keeles (paremalt vasakule). See järgib sinu brauserit või vali keel jaotises "Keel ja välimus". Tume või hele välimus või sama mis brauseris.
+Hüpikaken ja kõik, mida Snap Translate lehel näitab, on olemas kõigis 42 keeles, millesse see tõlgib, sealhulgas tšehhi, inglise ja vietnami keeles. See järgib sinu brauserit või vali keel jaotises "Keel ja välimus". Tume või hele välimus või sama mis brauseris.
 
 PRIVAATSUS
 Midagi ei lahku su brauserist enne, kui palud tõlget. Kiire puhul jääb pilt sinu arvutisse ja Google Tõlkesse läheb ainult sealt leitud tekst. Tehisaru-tõlkijaga läheb sellele teenusepakkujale ainult sinu valitud ala ekraanipilt koos sinu API-võtmega. Võtmeid hoitakse ainult selles seadmes. Analüütikat ega kontosid pole. Laiendus töötab ainult vahelehel, kus alustad tõlget, mitte kunagi kõigil saitidel. Kui kirjutad mulle "Probleem või idee?" kaudu, jõuab sõnum minuni e-postiga ja midagi ei saadeta enne, kui vajutad "Saada".

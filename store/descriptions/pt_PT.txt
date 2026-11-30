@@ -34,7 +34,7 @@ ESCOLHA O SEU TRADUTOR
 • Traduz para: alemão, árabe, bengali, búlgaro, catalão, checo, chinês (simplificado e tradicional), coreano, croata, dinamarquês, eslovaco, esloveno, espanhol, estónio, filipino, finlandês, francês, grego, hebraico, hindi, húngaro, indonésio, inglês, italiano, japonês, letão, lituano, malaio, neerlandês, norueguês, persa, polaco, português, romeno, russo, sérvio, sueco, tailandês, turco, ucraniano, vietnamita
 
 INTERFACE EM 42 LÍNGUAS
-O popup e tudo o que o Snap Translate mostra na página estão nas 42 línguas para as quais traduz, incluindo árabe (da direita para a esquerda). Segue o seu navegador, ou escolha em "Idioma e aparência". Aspeto escuro ou claro, ou igual ao navegador.
+O popup e tudo o que o Snap Translate mostra na página estão nas 42 línguas para as quais traduz, incluindo checo, inglês e vietnamita. Segue o seu navegador, ou escolha em "Idioma e aparência". Aspeto escuro ou claro, ou igual ao navegador.
 
 PRIVACIDADE
 Nada sai do seu navegador até pedir uma tradução. Com o Rápido, a imagem fica no seu computador e só o texto encontrado nela vai para o Google Tradutor. Com um tradutor de IA, uma captura apenas da área que escolheu vai para esse fornecedor, com a sua chave de API. As chaves ficam guardadas apenas neste dispositivo. Sem análises, sem contas. A extensão só funciona no separador onde inicia uma tradução, nunca em todos os sites. Se me escrever através de "Problema ou ideia?", a mensagem chega-me por e-mail, e nada é enviado até premir Enviar.

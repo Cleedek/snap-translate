@@ -34,7 +34,7 @@ VYBER SI PREKLADAČ
 • Prekladá do: angličtiny, arabčiny, bengálčiny, bulharčiny, češtiny, čínštiny (zjednodušenej aj tradičnej), dánčiny, estónčiny, filipínčiny, fínčiny, francúzštiny, gréčtiny, hebrejčiny, hindčiny, holandčiny, chorvátčiny, indonézštiny, japončiny, katalánčiny, kórejčiny, litovčiny, lotyštiny, maďarčiny, malajčiny, nemčiny, nórčiny, perzštiny, poľštiny, portugalčiny, rumunčiny, ruštiny, slovenčiny, slovinčiny, srbčiny, španielčiny, švédčiny, taliančiny, thajčiny, turečtiny, ukrajinčiny a vietnamčiny
 
 ROZHRANIE V 42 JAZYKOCH
-Popup aj všetko, čo Snap Translate ukáže na stránke, je vo všetkých 42 jazykoch, do ktorých sa dá prekladať, vrátane arabčiny (sprava doľava). Riadi sa prehliadačom, alebo si jazyk vyber v "Jazyk a vzhľad". Tmavý alebo svetlý vzhľad, prípadne podľa prehliadača.
+Popup aj všetko, čo Snap Translate ukáže na stránke, je vo všetkých 42 jazykoch, do ktorých sa dá prekladať, vrátane češtiny, angličtiny a vietnamčiny. Riadi sa prehliadačom, alebo si jazyk vyber v "Jazyk a vzhľad". Tmavý alebo svetlý vzhľad, prípadne podľa prehliadača.
 
 SÚKROMIE
 Kým nepožiadaš o preklad, nič neopustí tvoj prehliadač. S Rýchlym zostane obrázok na tvojom počítači a do Google Translate ide len text, ktorý sa v ňom nájde. S AI prekladačom ide tomu poskytovateľovi screenshot len tej oblasti, ktorú si vybral, s tvojím API kľúčom. Kľúče sa ukladajú len v tomto zariadení. Žiadna analytika, žiadne účty. Rozšírenie beží len v karte, kde preklad spustíš, nikdy na všetkých weboch. Keď mi napíšeš cez "Problém alebo nápad?", správa mi príde e-mailom a nič sa neodošle, kým nestlačíš Odoslať.

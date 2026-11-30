@@ -34,7 +34,7 @@ VELG OVERSETTER
 • Oversetter til: arabisk, bengali, bulgarsk, dansk, engelsk, estisk, filipino, finsk, fransk, gresk, hebraisk, hindi, indonesisk, italiensk, japansk, katalansk, kinesisk (forenklet og tradisjonell), koreansk, kroatisk, latvisk, litauisk, malayisk, nederlandsk, norsk, persisk, polsk, portugisisk, rumensk, russisk, serbisk, slovakisk, slovensk, spansk, svensk, thai, tsjekkisk, tyrkisk, tysk, ukrainsk, ungarsk, vietnamesisk
 
 GRENSESNITT PÅ 42 SPRÅK
-Popupen og alt Snap Translate viser på siden, finnes på alle de 42 språkene det oversetter til, også arabisk (fra høyre mot venstre). Det følger nettleseren din, eller velg under "Språk og utseende". Mørkt eller lyst utseende, eller samme som nettleseren.
+Popupen og alt Snap Translate viser på siden, finnes på alle de 42 språkene det oversetter til, også tsjekkisk, engelsk og vietnamesisk. Det følger nettleseren din, eller velg under "Språk og utseende". Mørkt eller lyst utseende, eller samme som nettleseren.
 
 PERSONVERN
 Ingenting forlater nettleseren din før du ber om en oversettelse. Med Rask blir bildet på datamaskinen din, og bare teksten som finnes i det, går til Google Oversetter. Med en KI-oversetter går et skjermbilde av bare det valgte området til den leverandøren, med din API-nøkkel. Nøkler lagres bare på denne enheten. Ingen analyse, ingen kontoer. Utvidelsen kjører bare i fanen der du starter en oversettelse, aldri på alle nettsteder. Skriver du til meg via "Problem eller idé?", kommer meldingen til meg på e-post, og ingenting sendes før du trykker på Send.

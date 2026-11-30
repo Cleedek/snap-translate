@@ -13,7 +13,7 @@ Plain JavaScript, no build step, no dependencies.
 
 *On picture* (the default) wipes the original text from the picture and sets the translation in its place, with the colour, size, weight and alignment measured from the picture, so it reads as if made in that language. This all happens on your computer and adds no cost. A translation that can't fit gets a small bubble instead. *List* shows the translations in a card. Click a line to copy it.
 
-The interface is available in all 31 languages you can translate into, including Arabic (right to left). The texts are in `lib/ui/<code>.json`, with English as the key.
+The interface is available in all 42 languages you can translate into, including Czech, English and Vietnamese. The texts are in `lib/ui/<code>.json`, with English as the key.
 
 ## Translators
 

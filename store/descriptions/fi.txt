@@ -34,7 +34,7 @@ VALITSE KÄÄNTÄJÄ
 • Kääntää kielille: arabia, bengali, bulgaria, englanti, espanja, filipino, heprea, hindi, hollanti, indonesia, italia, japani, katalaani, kiina (yksinkertaistettu ja perinteinen), korea, kreikka, kroatia, latvia, liettua, malaiji, norja, persia, portugali, puola, ranska, romania, ruotsi, saksa, serbia, slovakki, sloveeni, suomi, tanska, thai, tšekki, turkki, ukraina, unkari, venäjä, vietnam, viro
 
 KÄYTTÖLIITTYMÄ 42 KIELELLÄ
-Ponnahdusikkuna ja kaikki, mitä Snap Translate näyttää sivulla, on saatavilla kaikilla 42 kielellä, joille se kääntää, arabia mukaan lukien (oikealta vasemmalle). Kieli seuraa selaintasi, tai valitse se kohdasta "Kieli ja ulkoasu". Tumma tai vaalea ulkoasu, tai sama kuin selaimessa.
+Ponnahdusikkuna ja kaikki, mitä Snap Translate näyttää sivulla, on saatavilla kaikilla 42 kielellä, joille se kääntää, tšekki, englanti ja vietnam mukaan lukien. Kieli seuraa selaintasi, tai valitse se kohdasta "Kieli ja ulkoasu". Tumma tai vaalea ulkoasu, tai sama kuin selaimessa.
 
 YKSITYISYYS
 Mikään ei lähde selaimestasi ennen kuin pyydät käännöstä. Nopealla kuva pysyy tietokoneellasi ja vain siitä löytynyt teksti menee Google Kääntäjälle. Tekoälykääntäjällä vain valitsemasi alueen kuvakaappaus menee kyseiselle palveluntarjoajalle, API-avaimesi kanssa. Avaimet tallennetaan vain tälle laitteelle. Ei analytiikkaa, ei tilejä. Laajennus toimii vain välilehdellä, jolla aloitat käännöksen, ei koskaan kaikilla sivustoilla. Jos kirjoitat minulle kohdasta "Ongelma tai idea?", viestisi tulee minulle sähköpostina, eikä mitään lähetetä ennen kuin painat Lähetä.

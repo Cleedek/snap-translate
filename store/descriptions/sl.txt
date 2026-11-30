@@ -34,7 +34,7 @@ IZBERI PREVAJALNIK
 • Prevaja v: angleščina, arabščina, bengalščina, bolgarščina, češčina, danščina, estonščina, filipinščina, finščina, francoščina, grščina, hebrejščina, hindijščina, hrvaščina, indonezijščina, italijanščina, japonščina, katalonščina, poenostavljena kitajščina, tradicionalna kitajščina, korejščina, latvijščina, litovščina, madžarščina, malajščina, nemščina, nizozemščina, norveščina, perzijščina, poljščina, portugalščina, romunščina, ruščina, slovaščina, slovenščina, srbščina, španščina, švedščina, tajščina, turščina, ukrajinščina, vietnamščina
 
 VMESNIK V 42 JEZIKIH
-Pojavno okno in vse, kar Snap Translate pokaže na strani, je na voljo v vseh 42 jezikih, v katere prevaja, tudi v arabščini, hebrejščini in perzijščini (od desne proti levi). Sledi tvojemu brskalniku ali pa jezik izberi v "Jezik in videz". Temna ali svetla podoba ali enako kot brskalnik.
+Pojavno okno in vse, kar Snap Translate pokaže na strani, je na voljo v vseh 42 jezikih, v katere prevaja, tudi v češčini, angleščini in vietnamščini. Sledi tvojemu brskalniku ali pa jezik izberi v "Jezik in videz". Temna ali svetla podoba ali enako kot brskalnik.
 
 ZASEBNOST
 Nič ne zapusti tvojega brskalnika, dokler ne zahtevaš prevoda. S Hitro slika ostane na tvojem računalniku, v Google Prevajalnik pa gre le besedilo, najdeno na njej. Z AI prevajalnikom gre temu ponudniku posnetek le izbranega območja, s tvojim API ključem. Ključi so shranjeni le na tej napravi. Brez analitike, brez računov. Razširitev deluje le v zavihku, kjer začneš prevod, nikoli na vseh straneh. Če mi pišeš prek "Težava ali ideja?", sporočilo dobim po e-pošti, in nič se ne pošlje, dokler ne pritisneš "Pošlji".

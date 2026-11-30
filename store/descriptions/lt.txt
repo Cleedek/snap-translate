@@ -34,7 +34,7 @@ PASIRINK VERTĖJĄ
 • Verčia į: anglų, arabų, bengalų, bulgarų, čekų, danų, estų, filipiniečių, graikų, hebrajų, hindi, indoneziečių, ispanų, italų, japonų, katalonų, supaprastintoji kinų, tradicinė kinų, korėjiečių, kroatų, latvių, lenkų, lietuvių, malajiečių, norvegų, olandų, persų, portugalų, prancūzų, rumunų, rusų, serbų, slovakų, slovėnų, suomių, švedų, tajų, turkų, ukrainiečių, vengrų, vietnamiečių, vokiečių
 
 SĄSAJA 42 KALBOMIS
-Iškylantysis langas ir viskas, ką Snap Translate rodo puslapyje, yra visomis 42 kalbomis, į kurias jis verčia, įskaitant arabų, hebrajų ir persų (iš dešinės į kairę). Kalba imama iš naršyklės arba pasirink ją skiltyje "Kalba ir išvaizda". Tamsi ar šviesi išvaizda arba kaip naršyklėje.
+Iškylantysis langas ir viskas, ką Snap Translate rodo puslapyje, yra visomis 42 kalbomis, į kurias jis verčia, įskaitant čekų, anglų ir vietnamiečių. Kalba imama iš naršyklės arba pasirink ją skiltyje "Kalba ir išvaizda". Tamsi ar šviesi išvaizda arba kaip naršyklėje.
 
 PRIVATUMAS
 Niekas neišeina iš tavo naršyklės, kol nepaprašai vertimo. Su Greitas paveikslėlis lieka tavo kompiuteryje, o į Google vertėją siunčiamas tik jame rastas tekstas. Su DI vertėju tam teikėjui siunčiama tik tavo pasirinktos srities ekrano kopija, su tavo API raktu. Raktai saugomi tik šiame įrenginyje. Jokios analitikos, jokių paskyrų. Plėtinys veikia tik tame skirtuke, kuriame pradedi vertimą, niekada visose svetainėse. Jei parašai man per "Problema ar idėja?", žinutė pasiekia mane el. paštu, ir niekas neišsiunčiama, kol nepaspaudi "Siųsti".

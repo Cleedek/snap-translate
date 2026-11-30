@@ -34,7 +34,7 @@ ALEGE TRADUCĂTORUL
 • Traduce în: arabă, bengaleză, bulgară, catalană, cehă, chineză (simplificată și tradițională), coreeană, croată, daneză, ebraică, engleză, estonă, filipineză, finlandeză, franceză, germană, greacă, hindi, indoneziană, italiană, japoneză, letonă, lituaniană, maghiară, malaieză, neerlandeză, norvegiană, persană, poloneză, portugheză, română, rusă, sârbă, slovacă, slovenă, spaniolă, suedeză, thailandeză, turcă, ucraineană, vietnameză
 
 INTERFAȚĂ ÎN 42 DE LIMBI
-Popupul și tot ce arată Snap Translate pe pagină sunt în toate cele 42 de limbi în care traduce, inclusiv araba (de la dreapta la stânga). Urmează browserul tău, sau alege din "Limbă și aspect". Aspect întunecat sau luminos, ori ca în browser.
+Popupul și tot ce arată Snap Translate pe pagină sunt în toate cele 42 de limbi în care traduce, inclusiv ceha, engleza și vietnameza. Urmează browserul tău, sau alege din "Limbă și aspect". Aspect întunecat sau luminos, ori ca în browser.
 
 CONFIDENȚIALITATE
 Nimic nu iese din browserul tău până nu ceri o traducere. Cu Rapid, imaginea rămâne pe calculatorul tău și doar textul găsit în ea ajunge la Google Traducere. Cu un traducător AI, o captură doar a zonei alese ajunge la acel furnizor, cu cheia ta API. Cheile sunt salvate doar pe acest dispozitiv. Fără analize, fără conturi. Extensia rulează doar în fila în care pornești o traducere, niciodată pe toate site-urile. Dacă îmi scrii prin "Problemă sau idee?", mesajul ajunge la mine pe e-mail și nimic nu se trimite până nu apeși Trimite.

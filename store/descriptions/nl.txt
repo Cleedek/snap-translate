@@ -34,7 +34,7 @@ KIES JE VERTALER
 • Vertaalt naar: Arabisch, Bengaals, Bulgaars, Catalaans, Chinees (vereenvoudigd en traditioneel), Deens, Duits, Engels, Estisch, Filipijns, Fins, Frans, Grieks, Hebreeuws, Hindi, Hongaars, Indonesisch, Italiaans, Japans, Koreaans, Kroatisch, Lets, Litouws, Maleis, Nederlands, Noors, Oekraïens, Perzisch, Pools, Portugees, Roemeens, Russisch, Servisch, Sloveens, Slowaaks, Spaans, Thai, Tsjechisch, Turks, Vietnamees, Zweeds
 
 INTERFACE IN 42 TALEN
-De popup en alles wat Snap Translate op de pagina toont, is er in alle 42 talen waarnaar het vertaalt, Arabisch inbegrepen (van rechts naar links). Het volgt je browser, of kies er een onder "Taal en weergave". Donkere of lichte weergave, of zoals de browser.
+De popup en alles wat Snap Translate op de pagina toont, is er in alle 42 talen waarnaar het vertaalt, waaronder Tsjechisch, Engels en Vietnamees. Het volgt je browser, of kies er een onder "Taal en weergave". Donkere of lichte weergave, of zoals de browser.
 
 PRIVACY
 Niets verlaat je browser totdat je om een vertaling vraagt. Met Snel blijft de afbeelding op je computer en gaat alleen de gevonden tekst naar Google Translate. Met een AI-vertaler gaat een screenshot van alleen het gekozen gebied naar die aanbieder, met jouw API-sleutel. Sleutels worden alleen op dit apparaat opgeslagen. Geen analytics, geen accounts. De extensie draait alleen in het tabblad waar je een vertaling start, nooit op elke site. Als je me schrijft via "Probleem of idee?", komt je bericht per e-mail bij mij aan, en er wordt niets verstuurd totdat je op Versturen drukt.
