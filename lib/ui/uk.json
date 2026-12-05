@@ -153,5 +153,16 @@
  "Free and open source": "Повністю безкоштовно й з відкритим кодом",
  "YouTube, Netflix and other video sites": "YouTube, Netflix та інші відеосайти",
  "Thanks, that makes me happy ♥": "Дякую, мені дуже приємно ♥",
- "I’m not leaving without you.": "Я не піду без тебе."
+ "I’m not leaving without you.": "Я не піду без тебе.",
+ "Translate this page": "Перекласти цю сторінку",
+ "Translating the page…": "Переклад сторінки…",
+ "Page translated": "Сторінку перекладено",
+ "Original page": "Оригінальна сторінка",
+ "Show original": "Показати оригінал",
+ "Couldn’t translate part of the page.": "Не вдалося перекласти частину сторінки.",
+ "Quick draft first": "Спершу швидка чернетка",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Під час перекладу всієї сторінки Google Перекладач показує її одразу, а потім ШІ її покращує.",
+ "Improving with {model}…": "Покращення за допомогою {model}…",
+ "Improved with {model}": "Покращено за допомогою {model}",
+ "Couldn’t improve part of the page.": "Не вдалося покращити частину сторінки."
 }

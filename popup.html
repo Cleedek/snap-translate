@@ -171,6 +171,7 @@
 
   <section id="startSection">
     <button id="select" class="primary wide">Select an area to translate</button>
+    <button id="page" class="wide page-btn">Translate this page</button>
     <p class="small"><span>Shortcut</span> <span id="combo" class="combo"></span> <span>· or right-click a picture and choose "Translate picture".</span></p>
     <p id="startMsg" class="error" hidden></p>
     <!-- The arrow says this opens somewhere else (the › on Support the creator stays inside the popup). Same arrow as on Subtitle Overlay below. -->
@@ -250,6 +251,14 @@
           </div>
         </div>
         <p id="modelMsg" class="hint" hidden></p>
+        <!-- Whole page only: Google's draft at once, then the AI improves it (overlay.js translatePage). -->
+        <div class="ai-fields draft-field" id="draftField" hidden>
+          <div class="setting-head">
+            <label for="draft" class="setting-label">Quick draft first</label>
+            <label class="toggle"><input id="draft" type="checkbox" role="switch"><span></span></label>
+          </div>
+          <p class="hint">When translating a whole page, Google Translate shows it in a moment, then the AI improves it.</p>
+        </div>
       </div>
     </div>
   </section>

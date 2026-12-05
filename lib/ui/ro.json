@@ -153,5 +153,16 @@
  "Free and open source": "Complet gratuit și open source",
  "YouTube, Netflix and other video sites": "YouTube, Netflix și alte site-uri video",
  "Thanks, that makes me happy ♥": "Mulțumesc, mă bucur mult ♥",
- "I’m not leaving without you.": "Nu plec fără tine."
+ "I’m not leaving without you.": "Nu plec fără tine.",
+ "Translate this page": "Tradu această pagină",
+ "Translating the page…": "Se traduce pagina…",
+ "Page translated": "Pagină tradusă",
+ "Original page": "Pagina originală",
+ "Show original": "Afișează originalul",
+ "Couldn’t translate part of the page.": "O parte din pagină nu a putut fi tradusă.",
+ "Quick draft first": "Mai întâi o ciornă rapidă",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "La traducerea unei pagini întregi, Google Traducere o afișează imediat, apoi AI o îmbunătățește.",
+ "Improving with {model}…": "Se îmbunătățește cu {model}…",
+ "Improved with {model}": "Îmbunătățit cu {model}",
+ "Couldn’t improve part of the page.": "O parte din pagină nu a putut fi îmbunătățită."
 }

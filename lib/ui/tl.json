@@ -153,5 +153,16 @@
  "Free and open source": "Ganap na libre at open source",
  "YouTube, Netflix and other video sites": "YouTube, Netflix at iba pang video site",
  "Thanks, that makes me happy ♥": "Salamat, tuwang-tuwa ako ♥",
- "I’m not leaving without you.": "Hindi ako aalis ng wala ka."
+ "I’m not leaving without you.": "Hindi ako aalis ng wala ka.",
+ "Translate this page": "Isalin ang page na ito",
+ "Translating the page…": "Isinasalin ang page…",
+ "Page translated": "Naisalin na ang page",
+ "Original page": "Orihinal na page",
+ "Show original": "Ipakita ang orihinal",
+ "Couldn’t translate part of the page.": "Hindi maisalin ang bahagi ng page.",
+ "Quick draft first": "Mabilis na draft muna",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Kapag isinasalin ang buong page, ipinapakita ito agad ng Google Translate, saka ito pinapahusay ng AI.",
+ "Improving with {model}…": "Pinapahusay gamit ang {model}…",
+ "Improved with {model}": "Pinahusay gamit ang {model}",
+ "Couldn’t improve part of the page.": "Hindi mapahusay ang bahagi ng page."
 }

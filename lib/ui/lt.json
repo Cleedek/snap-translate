@@ -153,5 +153,16 @@
  "Free and open source": "Visiškai nemokama ir atvirojo kodo",
  "YouTube, Netflix and other video sites": "YouTube, Netflix ir kitos vaizdo svetainės",
  "Thanks, that makes me happy ♥": "Ačiū, labai džiaugiuosi ♥",
- "I’m not leaving without you.": "Aš neišeisiu be tavęs."
+ "I’m not leaving without you.": "Aš neišeisiu be tavęs.",
+ "Translate this page": "Versti šį puslapį",
+ "Translating the page…": "Verčiamas puslapis…",
+ "Page translated": "Puslapis išverstas",
+ "Original page": "Originalus puslapis",
+ "Show original": "Rodyti originalą",
+ "Couldn’t translate part of the page.": "Dalies puslapio nepavyko išversti.",
+ "Quick draft first": "Pirmiausia greitas juodraštis",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Verčiant visą puslapį, Google Translate jį parodo akimirksniu, o tada DI jį pagerina.",
+ "Improving with {model}…": "Gerinama su {model}…",
+ "Improved with {model}": "Pagerinta su {model}",
+ "Couldn’t improve part of the page.": "Dalies puslapio nepavyko pagerinti."
 }

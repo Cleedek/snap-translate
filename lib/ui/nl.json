@@ -153,5 +153,16 @@
  "Free and open source": "Helemaal gratis en open source",
  "YouTube, Netflix and other video sites": "YouTube, Netflix en andere videosites",
  "Thanks, that makes me happy ♥": "Dank je, daar word ik blij van ♥",
- "I’m not leaving without you.": "Ik ga niet weg zonder jou."
+ "I’m not leaving without you.": "Ik ga niet weg zonder jou.",
+ "Translate this page": "Deze pagina vertalen",
+ "Translating the page…": "Pagina wordt vertaald…",
+ "Page translated": "Pagina vertaald",
+ "Original page": "Oorspronkelijke pagina",
+ "Show original": "Origineel tonen",
+ "Couldn’t translate part of the page.": "Een deel van de pagina kon niet worden vertaald.",
+ "Quick draft first": "Eerst een snel concept",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Bij een hele pagina toont Google Translate die meteen, daarna verbetert de AI hem.",
+ "Improving with {model}…": "Verbeteren met {model}…",
+ "Improved with {model}": "Verbeterd met {model}",
+ "Couldn’t improve part of the page.": "Een deel van de pagina kon niet worden verbeterd."
 }

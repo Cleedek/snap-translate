@@ -153,5 +153,16 @@
  "Free and open source": "Sepenuhnya gratis dan open source",
  "YouTube, Netflix and other video sites": "YouTube, Netflix, dan situs video lainnya",
  "Thanks, that makes me happy ♥": "Terima kasih, aku senang sekali ♥",
- "I’m not leaving without you.": "Aku tidak akan pergi tanpamu."
+ "I’m not leaving without you.": "Aku tidak akan pergi tanpamu.",
+ "Translate this page": "Terjemahkan halaman ini",
+ "Translating the page…": "Menerjemahkan halaman…",
+ "Page translated": "Halaman diterjemahkan",
+ "Original page": "Halaman asli",
+ "Show original": "Tampilkan asli",
+ "Couldn’t translate part of the page.": "Sebagian halaman tidak dapat diterjemahkan.",
+ "Quick draft first": "Draf cepat dulu",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Saat menerjemahkan seluruh halaman, Google Terjemahan menampilkannya seketika, lalu AI memperbaikinya.",
+ "Improving with {model}…": "Memperbaiki dengan {model}…",
+ "Improved with {model}": "Diperbaiki dengan {model}",
+ "Couldn’t improve part of the page.": "Sebagian halaman tidak dapat diperbaiki."
 }

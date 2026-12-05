@@ -153,5 +153,16 @@
  "Free and open source": "完全無料のオープンソース",
  "YouTube, Netflix and other video sites": "YouTube、Netflix などの動画サイト",
  "Thanks, that makes me happy ♥": "ありがとう、とてもうれしいです ♥",
- "I’m not leaving without you.": "あなたなしでは出発しません。"
+ "I’m not leaving without you.": "あなたなしでは出発しません。",
+ "Translate this page": "このページを翻訳",
+ "Translating the page…": "ページを翻訳中…",
+ "Page translated": "ページを翻訳しました",
+ "Original page": "元のページ",
+ "Show original": "原文を表示",
+ "Couldn’t translate part of the page.": "ページの一部を翻訳できませんでした。",
+ "Quick draft first": "まずすばやく下訳",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "ページ全体を翻訳するとき、Google 翻訳がすぐに表示し、その後 AI が改善します。",
+ "Improving with {model}…": "{model} で改善中…",
+ "Improved with {model}": "{model} で改善しました",
+ "Couldn’t improve part of the page.": "ページの一部を改善できませんでした。"
 }

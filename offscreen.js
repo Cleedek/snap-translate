@@ -159,11 +159,20 @@ function paragraphs({ data }, img) {
           // cards side by side then came out as one line across all of them.
           const heights = (l.words || []).map((w) => w.bbox.y1 - w.bbox.y0).sort((a, b) => a - b);
           const apart = 1.5 * heights[heights.length >> 1];
+          // Dot leaders on a menu ("Phở bò ........ 65.000đ") come out as words of dots or one
+          // repeated letter ("eee"): they part the name from the price, like a gap, and are dropped.
+          // Left in, they joined the two and pulled the line's confidence under the cut, so whole
+          // rows of a menu went missing.
+          const leader = (w) => /^[.·•…_\-–—:]{2,}$/u.test(w.text) || (w.confidence < 70 && /^(.)\1{2,}$/u.test(w.text))
+            || (w.confidence < 60 && !/[\p{L}\d]/u.test(w.text)); // a stray frame mark between a name and its price
           const pieces = [];
+          let cut = false;
           for (const w of l.words || []) {
+            if (leader(w)) { cut = true; continue; }
             const last = pieces.at(-1)?.at(-1);
-            if (last && w.bbox.x0 - last.bbox.x1 <= apart) pieces.at(-1).push(w);
+            if (last && !cut && w.bbox.x0 - last.bbox.x1 <= apart) pieces.at(-1).push(w);
             else pieces.push([w]);
+            cut = false;
           }
           return pieces.map((words) => {
             while (words.length && junk(words[0])) words.shift();

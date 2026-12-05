@@ -153,5 +153,16 @@
  "Free and open source": "Helt gratis og open source",
  "YouTube, Netflix and other video sites": "YouTube, Netflix og andre videosider",
  "Thanks, that makes me happy ♥": "Tak, det glæder mig meget ♥",
- "I’m not leaving without you.": "Jeg tager ikke af sted uden dig."
+ "I’m not leaving without you.": "Jeg tager ikke af sted uden dig.",
+ "Translate this page": "Oversæt denne side",
+ "Translating the page…": "Oversætter siden…",
+ "Page translated": "Siden er oversat",
+ "Original page": "Original side",
+ "Show original": "Vis original",
+ "Couldn’t translate part of the page.": "En del af siden kunne ikke oversættes.",
+ "Quick draft first": "Hurtigt udkast først",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Når en hel side oversættes, viser Google Translate den med det samme, og derefter forbedrer AI’en den.",
+ "Improving with {model}…": "Forbedrer med {model}…",
+ "Improved with {model}": "Forbedret med {model}",
+ "Couldn’t improve part of the page.": "En del af siden kunne ikke forbedres."
 }

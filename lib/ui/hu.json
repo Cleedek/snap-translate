@@ -153,5 +153,16 @@
  "Free and open source": "Teljesen ingyenes és nyílt forráskódú",
  "YouTube, Netflix and other video sites": "YouTube, Netflix és más videós oldalak",
  "Thanks, that makes me happy ♥": "Köszönöm, nagyon örülök ♥",
- "I’m not leaving without you.": "Nem megyek el nélküled."
+ "I’m not leaving without you.": "Nem megyek el nélküled.",
+ "Translate this page": "Az oldal lefordítása",
+ "Translating the page…": "Az oldal fordítása folyamatban…",
+ "Page translated": "Az oldal lefordítva",
+ "Original page": "Eredeti oldal",
+ "Show original": "Eredeti megjelenítése",
+ "Couldn’t translate part of the page.": "Az oldal egy részét nem sikerült lefordítani.",
+ "Quick draft first": "Először gyors vázlat",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Teljes oldal fordításakor a Google Fordító azonnal megmutatja, majd a mesterséges intelligencia javít rajta.",
+ "Improving with {model}…": "Javítás ezzel: {model}…",
+ "Improved with {model}": "Javítva ezzel: {model}",
+ "Couldn’t improve part of the page.": "Az oldal egy részét nem sikerült javítani."
 }

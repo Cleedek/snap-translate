@@ -77,7 +77,7 @@
  "Couldn’t find that picture. Drag over it instead": "找不到該圖片。請改為拖曳選取",
  "Copy translation": "複製翻譯",
  "Close (Esc)": "關閉 (Esc)",
- "Show translation": "顯示翻譯",
+ "Show translation": "顯示譯文",
  "List": "清單",
  "On picture": "圖片上",
  "This model only guesses where the text is, so on the picture the translations would sit in the wrong places. Quick or Gemini put them in the right place.": "此模型只能猜測文字位置,因此圖片上的翻譯會落在錯誤的地方。快速模式或 Gemini 可以放對位置。",
@@ -155,5 +155,16 @@
  "Free and open source": "完全免費且開源",
  "YouTube, Netflix and other video sites": "YouTube、Netflix 等影片網站",
  "Thanks, that makes me happy ♥": "謝謝，我很開心 ♥",
- "I’m not leaving without you.": "沒有你我不會離開。"
+ "I’m not leaving without you.": "沒有你我不會離開。",
+ "Translate this page": "翻譯此頁面",
+ "Translating the page…": "正在翻譯頁面…",
+ "Page translated": "頁面已翻譯",
+ "Original page": "原始頁面",
+ "Show original": "顯示原文",
+ "Couldn’t translate part of the page.": "無法翻譯頁面的部分內容。",
+ "Quick draft first": "先出快速草稿",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "翻譯整個頁面時，Google 翻譯會立即顯示譯文，接著由 AI 加以改進。",
+ "Improving with {model}…": "正在用 {model} 改進…",
+ "Improved with {model}": "已用 {model} 改進",
+ "Couldn’t improve part of the page.": "無法改進頁面的部分內容。"
 }

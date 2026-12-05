@@ -35,6 +35,7 @@ async function buildMenus() {
   await chrome.contextMenus.removeAll();
   chrome.contextMenus.create({ id: 'image', title: t('Translate picture'), contexts: ['image'] });
   chrome.contextMenus.create({ id: 'area', title: t('Translate an area…'), contexts: ['page', 'selection', 'link', 'video', 'frame'] });
+  chrome.contextMenus.create({ id: 'page', title: t('Translate this page'), contexts: ['page', 'selection', 'link', 'frame'] });
 }
 chrome.runtime.onInstalled.addListener(createMenus);
 chrome.runtime.onInstalled.addListener(rememberUpdate);
@@ -42,7 +43,8 @@ chrome.storage.onChanged.addListener((changes, area) => { if (area === 'local' &
 
 chrome.contextMenus.onClicked.addListener((info, tab) => {
   if (!(tab?.id >= 0)) return; // Chrome leaves out the tab for some places the menu opens (not a web page)
-  const msg = info.menuItemId === 'image' && info.frameId === 0 ? { type: 'image', src: info.srcUrl } : { type: 'pick' };
+  const msg = info.menuItemId === 'image' && info.frameId === 0 ? { type: 'image', src: info.srcUrl }
+    : info.menuItemId === 'page' ? { type: 'page' } : { type: 'pick' };
   start(tab.id, msg).catch(() => {});
 });
 
@@ -63,7 +65,7 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   const answer = (p) => SnapI18n.load().then(() => p).then((v) => reply({ ok: true, ...v }), (e) => reply({ ok: false, error: e.message }));
   switch (msg.type) {
     case 'start':
-      answer(start(msg.tabId, { type: 'pick' }).catch(() => {
+      answer(start(msg.tabId, { type: msg.page ? 'page' : 'pick' }).catch(() => {
         throw new Error(t('This page can’t be translated. Browser pages and the Web Store are off limits to extensions.'));
       }));
       return true;
@@ -75,8 +77,13 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
       if (sender.tab && !sender.tab.incognito) rememberGoodbyeSite(sender.tab.url || sender.url);
       answer(ask(msg.img).then(countPicture));
       return true;
-    case 'texts': // real text on the page, in the chosen area (overlay.js liveText)
-      answer(translateTexts(msg.groups));
+    case 'texts': // real text on the page: in an area (overlay.js liveText) or all of it (translatePage)
+      answer(translateTexts(msg.groups, msg.quick).then(async (res) => {
+        // With names and flags, for the whole page's progress label (overlay.js translatePage).
+        const { target } = await snapLoadSettings(), ui = SnapI18n.lang;
+        const named = (code) => ({ code, name: snapLangName(code, ui), flag: snapFlag(code) });
+        return { ...res, source: res.code ? named(res.code) : null, target: named(target) };
+      }));
       return true;
     case 'rated': // the review card on the page (overlay.js): rated, supported or shared
       chrome.storage.local.set({ rateAsk: { done: true } });
@@ -87,6 +94,9 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
       chrome.storage.local.set({ sisterClosed: true }); // the popup's footer card goes too
       if (msg.open) chrome.tabs.create({ url: SUBTITLE_OVERLAY_URL });
       return false;
+    case 'lang': // which translator and language, for what the whole page remembers (overlay.js translatePage)
+      answer(snapLoadSettings().then((x) => ({ provider: x.provider, target: x.target, draft: x.draft !== false, model: x.provider === 'quick' ? '' : (x[x.provider] || {}).model || '' })));
+      return true;
     case 'dict': // for the page script, which can't read the extension's files itself
       answer(fetch(chrome.runtime.getURL(`lib/ui/${msg.lang}.json`)).then((r) => r.json()).then((dict) => ({ dict })));
       return true;
@@ -187,11 +197,12 @@ const TEXTS_PROMPT = (lang) => [
   'Keep names, numbers and the tone. A string already in ' + lang + ' comes back as it is.',
 ].join('\n');
 
-async function translateTexts(groups) {
+// quick: Google Translate whatever the chosen translator, for the whole page's quick draft.
+async function translateTexts(groups, quick = false) {
   const marked = groups.map((g) => (g.length === 1 ? escapeHtml(g[0]) : g.map((x, i) => `<a i=${i}>${escapeHtml(x)}</a>`).join('')));
   const s = await snapLoadSettings();
   let code = '', out;
-  if (s.provider === 'quick') {
+  if (quick || s.provider === 'quick') {
     // All of it as one text, each group a <p i=N>: on its own, a lone "Mua" on a button came back
     // as "First"; beside the rest of the page it is "Buy". Big areas go in parts of about 4000 characters.
     const docs = [''];
@@ -235,16 +246,31 @@ async function translateTexts(groups) {
 }
 
 // "<a i=0>Buy</a> <a i=1>iPhone 18</a> now" back into its pieces: ["Buy ", "iPhone 18 now"].
-// Words the translation put outside every tag go with the piece before them.
+// Words the translation put outside every tag go with the piece before them. A translation can
+// change the order ("Ưu đãi <b>có hạn</b>" is "<b>Limited</b> time offer"), but the pieces stay
+// where they are on the page: then the words fill them in reading order, so the sentence reads
+// right and only the bold or the link may sit on a neighbouring word.
 function pieces(marked, n) {
-  if (n === 1) return [unescapeHtml(marked.replace(/<\/?a\b[^>]*>/gi, ''))];
-  const out = Array(n).fill('');
-  let last = 0;
+  const tidy = (x) => unescapeHtml(x.replace(/<[^>]*>/g, '')).replace(/\s+([,.])(?=\s|$)/g, '$1');
+  if (n === 1) return [tidy(marked)];
+  const parts = []; // { id, text } in the translation's order
   for (const m of marked.matchAll(/<a\s+i\s*=\s*"?(\d+)"?\s*>([\s\S]*?)<\/a>|([^<]+)|<[^>]*>/gi)) {
-    if (m[1] != null && +m[1] < n) { last = +m[1]; out[last] += m[2]; }
-    else if (m[3]) out[last] += m[3];
+    if (m[1] != null && +m[1] < n) parts.push({ id: +m[1], text: m[2] });
+    else if (m[3]) {
+      if (parts.length) parts[parts.length - 1].text += m[3];
+      else parts.push({ id: 0, text: m[3], loose: true });
+    }
   }
-  return out.map((x) => unescapeHtml(x.replace(/<[^>]*>/g, '')));
+  // Words before the first tag go with the first piece.
+  if (parts.length > 1 && parts[0].loose) {
+    const lead = parts.shift();
+    parts[0].text = lead.text + parts[0].text;
+  }
+  const out = Array(n).fill('');
+  const inOrder = parts.every((p, k) => k === 0 || p.id > parts[k - 1].id);
+  if (inOrder) parts.forEach((p) => { out[p.id] += p.text; });
+  else parts.forEach((p, k) => { out[Math.min(k, n - 1)] += p.text; });
+  return out.map(tidy);
 }
 
 // ---------- the review card (overlay.js) ----------

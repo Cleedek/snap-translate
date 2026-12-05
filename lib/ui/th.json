@@ -153,5 +153,16 @@
  "Free and open source": "ฟรีทั้งหมดและเป็นโอเพนซอร์ส",
  "YouTube, Netflix and other video sites": "YouTube, Netflix และเว็บวิดีโออื่น ๆ",
  "Thanks, that makes me happy ♥": "ขอบคุณ ดีใจมากเลย ♥",
- "I’m not leaving without you.": "ฉันจะไม่จากไปโดยไม่มีคุณ"
+ "I’m not leaving without you.": "ฉันจะไม่จากไปโดยไม่มีคุณ",
+ "Translate this page": "แปลหน้านี้",
+ "Translating the page…": "กำลังแปลหน้า…",
+ "Page translated": "แปลหน้าแล้ว",
+ "Original page": "หน้าต้นฉบับ",
+ "Show original": "แสดงต้นฉบับ",
+ "Couldn’t translate part of the page.": "แปลบางส่วนของหน้าไม่ได้",
+ "Quick draft first": "ร่างคร่าว ๆ ก่อน",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "เมื่อแปลทั้งหน้า Google แปลภาษาจะแสดงให้เห็นทันที แล้ว AI จะปรับให้ดีขึ้น",
+ "Improving with {model}…": "กำลังปรับปรุงด้วย {model}…",
+ "Improved with {model}": "ปรับปรุงด้วย {model} แล้ว",
+ "Couldn’t improve part of the page.": "ปรับปรุงบางส่วนของหน้าไม่ได้"
 }

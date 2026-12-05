@@ -153,5 +153,16 @@
  "Free and open source": "کاملاً رایگان و متن‌باز",
  "YouTube, Netflix and other video sites": "YouTube، Netflix و سایت‌های ویدیویی دیگر",
  "Thanks, that makes me happy ♥": "ممنون، خیلی خوشحالم کردی ♥",
- "I’m not leaving without you.": "من بدون تو نمی روم"
+ "I’m not leaving without you.": "من بدون تو نمی روم",
+ "Translate this page": "ترجمهٔ این صفحه",
+ "Translating the page…": "در حال ترجمهٔ صفحه…",
+ "Page translated": "صفحه ترجمه شد",
+ "Original page": "متن اصلی صفحه",
+ "Show original": "نمایش متن اصلی",
+ "Couldn’t translate part of the page.": "بخشی از صفحه ترجمه نشد.",
+ "Quick draft first": "اول یک پیش‌نویس سریع",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "هنگام ترجمهٔ کل صفحه، Google Translate آن را فوراً نشان می‌دهد و سپس هوش مصنوعی آن را بهتر می‌کند.",
+ "Improving with {model}…": "در حال بهبود با {model}…",
+ "Improved with {model}": "بهبودیافته با {model}",
+ "Couldn’t improve part of the page.": "بخشی از صفحه بهبود نیافت."
 }

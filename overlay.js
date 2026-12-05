@@ -222,6 +222,24 @@
     .rate .add { width: 100%; padding: 9px 10px; }
     .rate.thanks .pic { margin-top: 1px; }
 
+    /* The whole page (translatePage): a bar at the bottom with the progress and "Show original". */
+    .pagebar {
+      /* Bottom centre: the bottom right corner is where many sites keep their chat button. */
+      position: fixed; bottom: 16px; left: 0; right: 0; margin-inline: auto; width: max-content; max-width: calc(100vw - 32px); display: flex; align-items: center; gap: 10px;
+      padding: 7px 7px 7px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 12px;
+      box-shadow: 0 12px 36px var(--shadow-strong); animation: in .18s var(--ease);
+    }
+    .pagebar .state { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .pagebar .state .spinner { flex: none; width: 14px; height: 14px; }
+    .pagebar .state .done { flex: none; display: flex; color: var(--success); }
+    .pagebar .text { display: flex; flex-direction: column; min-width: 0; }
+    .pagebar .what { font-weight: 600; white-space: nowrap; }
+    .pagebar .langs, .pagebar .count { color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+    .pagebar .err { color: var(--danger); font-size: 12px; }
+    .pagebar .improve { color: var(--accent-hover); font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .pagebar .btns { display: flex; align-items: center; gap: 4px; flex: none; }
+    .pagebar button.toggle, .pagebar button.retry { padding: 5px 10px; white-space: nowrap; }
+
     @media (prefers-reduced-motion: reduce) {
       * { transition: none !important; animation: none !important; }
       .rate .film .orig { clip-path: inset(0 0 0 100%); }
@@ -273,6 +291,7 @@
     await Promise.all([SnapI18n.load(), SnapTheme.load()]);
     if (msg.type === 'pick') pick();
     if (msg.type === 'image') image(msg.src);
+    if (msg.type === 'page') translatePage();
   });
 
   // ---------- picking an area ----------
@@ -796,6 +815,319 @@
   // for letters the model could have read (under 6 px of the picture per line), blank inside,
   // or mostly on the same place as another piece of text. When most boxes look like that,
   // none can be trusted.
+  // ---------- the whole page ----------
+
+  // Every text on the page translated in the page itself, the same way as real text in an area
+  // (liveText): only the words of each text node change, so the page keeps its layout, links and
+  // styles, and lays itself out again. What is on screen (and a screen around it) goes first; the
+  // rest of the page follows in the background while you read, so it is ready when you scroll.
+  // Text the page adds later (more results, an opened menu) is translated when it shows up.
+  // A paragraph on its way pulses gently. The bar at the bottom shows the progress, switches back
+  // to the original and closes it all.
+  //
+  // With an AI translator a whole page takes a while, so by default it goes in two passes, as in
+  // Subtitle Overlay: Google Translate's quick draft first, in a moment, then the AI improves it
+  // paragraph by paragraph, in the same order (what is on screen first). Each pass is a "lane"
+  // with its own queue and progress. The draft never replaces a paragraph already improved.
+  let page = null;
+  // Translations stay for as long as you are on this page: turned on again after ×, the page is
+  // translated at once, with no new requests. Kept per translator and language.
+  const memory = new Map();
+
+  async function translatePage() {
+    ensureHost();
+    if (page) return page.showTranslation();
+    const known = new Map(); // text node -> { node, orig, now, g }
+    const groups = new Map(); // paragraph, button, heading -> { el, nodes, st, back, seen, pulse }, in page order
+    let lanes = [], showing = true, filled = false, timer = 0, langs = memory.langs || '', model = '';
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const trim = (s) => s.replace(/\s+/g, ' ').trim();
+
+    const blocks = new WeakMap(); // looked up once per element: a long page has thousands
+    const blockOf = (e) => {
+      if (blocks.has(e)) return blocks.get(e);
+      const b = e.parentElement && /^(inline|contents)$/.test(getComputedStyle(e).display) ? blockOf(e.parentElement) : e;
+      blocks.set(e, b);
+      return b;
+    };
+    // Only the first pass pulses: a paragraph in the draft is already readable while it improves.
+    const pulse = (g, on) => {
+      if (on && !g.pulse) {
+        g.pulse = reduce ? g.el.animate([{ opacity: 0.55 }], { duration: 1, fill: 'forwards' })
+          : g.el.animate([{ opacity: 1 }, { opacity: 0.45 }], { duration: 900, iterations: Infinity, direction: 'alternate', easing: 'ease-in-out' });
+      } else if (!on && g.pulse) {
+        g.pulse.cancel();
+        g.pulse = null;
+      }
+    };
+    const waiting = (s) => s === 'queued' || s === 'pending';
+    const settled = (s) => s === 'done' || s === 'failed' || s === 'pending';
+
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        const g = groups.get(e.target);
+        if (!g) continue;
+        g.seen = e.isIntersecting;
+        if (g.seen) want(g);
+        pulse(g, g.seen && waiting(g.st[0]));
+      }
+      // Once what is on screen is known, the rest of the page queues up behind it.
+      if (!filled) {
+        filled = true;
+        for (const g of groups.values()) want(g);
+      }
+    }, { rootMargin: '100% 0px' }); // a screen above and below
+
+    const want = (g) => lanes.forEach((L) => wantIn(L, g));
+    // Into a lane's queue: on screen to the front, the rest behind. Something waiting in the
+    // back that comes on screen moves to the front.
+    function wantIn(L, g) {
+      if (!showing || !g.el.isConnected) return;
+      const i = L.i;
+      if (g.st[i] === 'queued' && g.seen && g.back[i]) {
+        L.rest.splice(L.rest.indexOf(g), 1);
+        g.back[i] = false;
+        L.urgent.push(g);
+        return schedule();
+      }
+      if (g.st[i] !== 'new') return;
+      if (!g.seen && !filled) return; // the background waits for the first look at the screen
+      if (i === 0 && lanes[1] && g.st[1] === 'done') { g.st[0] = 'done'; return; } // improved already
+      g.st[i] = 'queued';
+      g.back[i] = !g.seen;
+      L.total++;
+      (g.back[i] ? L.rest : L.urgent).push(g);
+      if (i === 0) pulse(g, g.seen);
+      schedule();
+    }
+    const schedule = () => { if (!timer) timer = setTimeout(() => { timer = 0; flush(); }, 80); };
+    const again = (g) => { g.st = g.st.map(() => 'new'); want(g); };
+
+    // Text nodes under root, each joined to its paragraph.
+    const add = (n) => {
+      if (known.has(n) || !/\p{L}/u.test(n.nodeValue)) return;
+      const parent = n.parentElement;
+      if (!parent || parent.closest('script, style, noscript, textarea, template, code, pre, kbd, [contenteditable=""], [contenteditable="true"]')) return;
+      const block = blockOf(parent);
+      const f = { node: n, orig: n.nodeValue, now: null, g: null };
+      known.set(n, f);
+      let g = groups.get(block);
+      if (!g) {
+        g = { el: block, nodes: [f], st: lanes.map(() => 'new'), back: [], sent: [], key: [], seen: false };
+        f.g = g;
+        groups.set(block, g);
+        io.observe(block);
+        want(g);
+        return;
+      }
+      f.g = g;
+      g.nodes.push(f);
+      // A new piece in a paragraph already sent or translated: the whole sentence again.
+      if (g.st.some(settled)) again(g);
+    };
+    const collect = (root) => {
+      if (root.nodeType === 3) return add(root);
+      if (root.nodeType !== 1 || root === host || SKIP_TAGS.test(root.tagName) || root.isContentEditable) return;
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+        acceptNode: (n) => (n.nodeType === 3 ? NodeFilter.FILTER_ACCEPT
+          : n === host || SKIP_TAGS.test(n.tagName) || n.isContentEditable ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP),
+      });
+      for (let n; (n = walker.nextNode());) add(n);
+    };
+
+    // A lane's translation into the page. A piece the translation left empty (its words went to
+    // a neighbour) is emptied too, so no original words are left in a translated sentence.
+    // No translation at all: as it was.
+    const put = (L, g, pieces, words) => {
+      g.st[L.i] = 'done';
+      L.done++;
+      if (L.i === 0) pulse(g, false);
+      if (!words.some((w) => trim(w))) return;
+      if (L.i === 0 && lanes[1] && g.st[1] === 'done') return; // the draft never replaces the improved one
+      pieces.forEach((f, j) => {
+        const v = f.node.nodeValue;
+        if (v !== f.orig && v !== f.now) return; // the page changed it meanwhile: it goes again
+        f.now = f.orig.match(/^\s*/)[0] + trim(words[j] || '') + f.orig.match(/\s*$/)[0];
+        if (showing) f.node.nodeValue = f.now;
+      });
+    };
+
+    // Several paragraphs per request, a few requests at a time. What is on screen goes in small
+    // requests, so it comes back quickly; the rest in bigger ones (bigger still for Google, which
+    // is free), so a long page needs fewer.
+    const flush = () => { lanes.forEach(flushLane); bar.update(); };
+    function flushLane(L) {
+      while (L.running < L.parallel && (L.urgent.length || L.rest.length)) {
+        const front = L.urgent.length > 0, queue = front ? L.urgent : L.rest;
+        const max = front ? { n: 30, chars: 3000 } : L.quick ? { n: 80, chars: 10000 } : { n: 40, chars: 5000 };
+        const batch = [];
+        let chars = 0;
+        while (queue.length && batch.length < max.n && chars < max.chars) {
+          const g = queue.shift();
+          if (!g.el.isConnected) { g.st[L.i] = 'new'; L.total--; if (L.i === 0) pulse(g, false); continue; }
+          const texts = g.nodes.map((f) => trim(f.orig));
+          const json = JSON.stringify(texts);
+          // Remembered from before: at once. For the draft, the improved translation is better still.
+          const better = lanes[1] && L.i === 0 && memory.get(lanes[1].key + '\u0000' + json);
+          if (better && g.st[1] !== 'done') {
+            const L1 = lanes[1];
+            if (g.st[1] === 'new') L1.total++; // counted here, as it would have been in its own queue
+            for (const q of [L1.urgent, L1.rest]) { const k = q.indexOf(g); if (k >= 0) q.splice(k, 1); } // no need to ask again
+            put(L1, g, g.nodes.slice(), better);
+          }
+          if (better) { put(L, g, g.nodes.slice(), better); continue; }
+          const key = L.key + '\u0000' + json;
+          if (memory.has(key)) { put(L, g, g.nodes.slice(), memory.get(key)); continue; }
+          g.st[L.i] = 'pending';
+          g.sent[L.i] = g.nodes.slice();
+          g.key[L.i] = key;
+          batch.push({ g, texts });
+          chars += texts.join('').length;
+        }
+        if (!batch.length) continue;
+        L.running++;
+        send({ type: 'texts', groups: batch.map((b) => b.texts), quick: L.quick }).then((res) => {
+          L.running--;
+          if (!page || page.id !== id) return;
+          if (!res.ok) {
+            L.failed += batch.length;
+            L.lastError = res.error || '';
+            batch.forEach(({ g }) => {
+              if (g.st[L.i] !== 'pending') return;
+              g.st[L.i] = 'failed';
+              if (L.i === 0) pulse(g, false);
+            });
+          } else {
+            if (res.target) {
+              langs = res.source && res.source.code !== res.target.code ? `${res.source.flag} ${res.source.name} → ${res.target.flag} ${res.target.name}` : `${res.target.flag} ${res.target.name}`;
+              memory.langs = langs;
+            }
+            batch.forEach(({ g }, i) => {
+              const words = res.translations[i] || [];
+              memory.set(g.key[L.i], words);
+              if (g.st[L.i] === 'pending') put(L, g, g.sent[L.i], words); // changed while away: it went again
+            });
+          }
+          flush();
+        });
+      }
+    }
+
+    // Text the page adds or changes later. Our own changes (a translation, the original put
+    // back) are recognised by their words and left alone.
+    const mo = new MutationObserver((records) => {
+      for (const r of records) {
+        if (r.type === 'characterData') {
+          const f = known.get(r.target);
+          if (!f) { add(r.target); continue; }
+          const v = r.target.nodeValue;
+          if (v === f.orig || v === f.now) continue;
+          f.orig = v;
+          f.now = null;
+          if (f.g.st.some(settled)) again(f.g);
+        } else {
+          r.addedNodes.forEach(collect);
+        }
+      }
+    });
+
+    const setShowing = (on) => {
+      showing = on;
+      for (const f of known.values()) {
+        if (f.now == null) continue;
+        if (on && f.node.nodeValue === f.orig) f.node.nodeValue = f.now;
+        if (!on && f.node.nodeValue === f.now) f.node.nodeValue = f.orig;
+      }
+      if (on) for (const g of groups.values()) want(g);
+      else {
+        for (const L of lanes) {
+          for (const g of [...L.urgent, ...L.rest]) { g.st[L.i] = 'new'; L.total--; if (L.i === 0) pulse(g, false); }
+          L.urgent.length = L.rest.length = 0;
+        }
+      }
+      bar.update();
+    };
+
+    const bar = (() => {
+      const n = el('div', 'pagebar', `
+        <div class="state"><div class="spinner"></div><span class="done" hidden>${ICON.check}</span>
+          <div class="text"><span class="what"></span><span class="langs" dir="auto"></span><span class="improve" hidden></span><span class="err" hidden></span></div></div>
+        <div class="btns">
+          <button class="retry" hidden>${esc(t('Try again'))}</button>
+          <button class="toggle"></button>
+          <button class="icon close" title="${esc(t('Close'))}" aria-label="${esc(t('Close'))}">${ICON.close}</button>
+        </div>`);
+      n.setAttribute('role', 'status');
+      ui.append(n);
+      const $ = (q) => n.querySelector(q);
+      $('.toggle').addEventListener('click', () => setShowing(!showing));
+      $('.close').addEventListener('click', () => page.close());
+      $('.retry').addEventListener('click', () => {
+        for (const L of lanes) L.failed = 0;
+        for (const g of groups.values()) {
+          if (!g.st.includes('failed')) continue;
+          g.st = g.st.map((s) => (s === 'failed' ? 'new' : s));
+          want(g);
+        }
+        bar.update();
+      });
+      const busyIn = (L) => !!L && showing && (L.running > 0 || L.urgent.length > 0 || L.rest.length > 0);
+      return {
+        el: n,
+        update() {
+          const [L0, L1] = lanes;
+          const busy0 = showing && (!L0 || busyIn(L0) || !filled), busy1 = busyIn(L1);
+          const failed = lanes.reduce((a, L) => a + L.failed, 0);
+          $('.spinner').hidden = !busy0 && !busy1;
+          $('.done').hidden = busy0 || busy1 || !showing || failed > 0;
+          $('.what').textContent = !showing ? t('Original page') : busy0 ? t('Translating the page…') : t('Page translated');
+          $('.langs').textContent = busy0 && L0 && L0.total ? `${langs ? langs + ' · ' : ''}${L0.done} / ${L0.total}` : langs;
+          $('.langs').hidden = !$('.langs').textContent;
+          // The second pass: how far the AI has got, then which one improved it.
+          const improve = !L1 || !showing ? '' : busy1 ? `${t('Improving with {model}…', { model })} ${L1.done} / ${L1.total}`
+            : L1.done && !L1.failed ? t('Improved with {model}', { model }) : '';
+          $('.improve').textContent = improve;
+          $('.improve').hidden = !improve;
+          const err = lanes.find((L) => L.failed);
+          $('.err').hidden = !err || !showing;
+          $('.err').textContent = !err ? '' : `${err.i === 1 ? t('Couldn’t improve part of the page.') : t('Couldn’t translate part of the page.')} ${err.lastError}`.trim();
+          $('.retry').hidden = !failed || !showing || busy0 || busy1;
+          $('.toggle').textContent = showing ? t('Show original') : t('Show translation');
+        },
+      };
+    })();
+
+    const id = Symbol('page');
+    page = {
+      id,
+      showTranslation: () => setShowing(true),
+      close() {
+        mo.disconnect();
+        io.disconnect();
+        clearTimeout(timer);
+        for (const L of lanes) L.urgent.length = L.rest.length = 0;
+        for (const g of groups.values()) pulse(g, false);
+        for (const f of known.values()) if (f.now != null && f.node.nodeValue === f.now) f.node.nodeValue = f.orig;
+        bar.el.remove();
+        page = null;
+      },
+    };
+    bar.update();
+    // Which translator and language: what is remembered belongs to them.
+    const lang = await send({ type: 'lang' });
+    if (!page || page.id !== id) return;
+    const provider = lang.ok ? lang.provider : 'quick', target = lang.ok ? lang.target : '';
+    model = lang.model || provider;
+    const lane = (i, quick, parallel) => ({ i, quick, parallel, key: `${quick ? 'quick' : provider}:${target}`, urgent: [], rest: [], running: 0, done: 0, total: 0, failed: 0, lastError: '' });
+    lanes = provider === 'quick' ? [lane(0, true, 3)]
+      : lang.draft ? [lane(0, true, 3), lane(1, false, 2)]
+      : [lane(0, false, 2)];
+    collect(document.body);
+    if (!groups.size) filled = true; // nothing to translate: no first look will come
+    mo.observe(document.body, { childList: true, subtree: true, characterData: true });
+    bar.update();
+  }
+
   // ---------- real text on the page ----------
 
   // The text in the area that is real text on the page, not pixels of a picture: a button, a
@@ -887,8 +1219,9 @@
           if (applied) return;
           applied = true;
           list.forEach((g, i) => g.forEach((f, j) => {
-            const tr = trim((words[i] && words[i][j]) || '');
-            if (!tr) { f.now = f.orig; return; }
+            // As for the whole page: an empty piece in a translated sentence is emptied too.
+            if (!(words[i] || []).some((w) => trim(w))) { f.now = f.orig; return; }
+            const tr = trim(words[i][j] || '');
             // The spaces around it stay: they part it from the words next to it.
             f.now = (f.orig.match(/^\s*/)[0]) + tr + (f.orig.match(/\s*$/)[0]);
             f.node.nodeValue = f.now;

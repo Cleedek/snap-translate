@@ -77,7 +77,7 @@
  "Couldn’t find that picture. Drag over it instead": "Không tìm thấy ảnh đó. Hãy kéo chọn trên ảnh",
  "Copy translation": "Sao chép bản dịch",
  "Close (Esc)": "Đóng (Esc)",
- "Show translation": "Hiển thị bản dịch",
+ "Show translation": "Hiện bản dịch",
  "List": "Danh sách",
  "On picture": "Trên ảnh",
  "This model only guesses where the text is, so on the picture the translations would sit in the wrong places. Quick or Gemini put them in the right place.": "Mô hình này chỉ đoán vị trí của chữ, nên trên ảnh các bản dịch sẽ nằm sai chỗ. Nhanh hoặc Gemini đặt chúng đúng chỗ.",
@@ -153,5 +153,16 @@
  "Free and open source": "Hoàn toàn miễn phí và mã nguồn mở",
  "YouTube, Netflix and other video sites": "YouTube, Netflix và các trang video khác",
  "Thanks, that makes me happy ♥": "Cảm ơn bạn, mình rất vui ♥",
- "I’m not leaving without you.": "Tôi sẽ không rời đi mà không có bạn."
+ "I’m not leaving without you.": "Tôi sẽ không rời đi mà không có bạn.",
+ "Translate this page": "Dịch trang này",
+ "Translating the page…": "Đang dịch trang…",
+ "Page translated": "Đã dịch trang",
+ "Original page": "Trang gốc",
+ "Show original": "Hiện bản gốc",
+ "Couldn’t translate part of the page.": "Không dịch được một phần của trang.",
+ "Quick draft first": "Bản nháp nhanh trước",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Khi dịch cả trang, Google Dịch hiển thị ngay, sau đó AI sẽ cải thiện bản dịch.",
+ "Improving with {model}…": "Đang cải thiện bằng {model}…",
+ "Improved with {model}": "Đã cải thiện bằng {model}",
+ "Couldn’t improve part of the page.": "Không cải thiện được một phần của trang."
 }

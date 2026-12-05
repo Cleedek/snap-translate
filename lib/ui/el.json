@@ -153,5 +153,16 @@
  "Free and open source": "Εντελώς δωρεάν και ανοιχτού κώδικα",
  "YouTube, Netflix and other video sites": "YouTube, Netflix και άλλοι ιστότοποι βίντεο",
  "Thanks, that makes me happy ♥": "Ευχαριστώ, με χαροποιεί πολύ ♥",
- "I’m not leaving without you.": "Δεν φεύγω χωρίς εσένα."
+ "I’m not leaving without you.": "Δεν φεύγω χωρίς εσένα.",
+ "Translate this page": "Μετάφραση αυτής της σελίδας",
+ "Translating the page…": "Μετάφραση σελίδας…",
+ "Page translated": "Η σελίδα μεταφράστηκε",
+ "Original page": "Πρωτότυπη σελίδα",
+ "Show original": "Εμφάνιση πρωτοτύπου",
+ "Couldn’t translate part of the page.": "Δεν ήταν δυνατή η μετάφραση μέρους της σελίδας.",
+ "Quick draft first": "Πρώτα ένα γρήγορο προσχέδιο",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Όταν μεταφράζετε ολόκληρη σελίδα, το Google Translate τη δείχνει αμέσως και μετά η τεχνητή νοημοσύνη τη βελτιώνει.",
+ "Improving with {model}…": "Βελτίωση με {model}…",
+ "Improved with {model}": "Βελτιώθηκε με {model}",
+ "Couldn’t improve part of the page.": "Δεν ήταν δυνατή η βελτίωση μέρους της σελίδας."
 }

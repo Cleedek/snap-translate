@@ -92,6 +92,7 @@ button:active { background: var(--line); }
 button.primary { background: var(--accent); border-color: var(--accent); color: oklch(0.99 0.003 290); font-weight: 600; }
 button.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
 button.wide { width: 100%; padding: 8px 10px; }
+.page-btn { margin-top: 6px; }
 button.ghost { background: transparent; }
 button.ghost:hover { background: var(--panel); }
 button.link { display: inline-flex; align-items: center; gap: 5px; border-color: transparent; padding: 4px 0; margin-top: 10px; font-size: 11.5px; color: var(--muted); }
@@ -364,3 +365,4 @@ body.prefs #prefsView { display: block !important; }
 /* Room between the credit line and GitHub / What's new, with a short hairline. */
 .foot-links { position: relative; margin-top: 16px; padding-top: 16px; }
 .foot-links::before { content: ""; position: absolute; top: 0; left: 50%; width: 32px; margin-left: -16px; border-top: 1px solid var(--line); }
+.draft-field { margin-top: 10px; }

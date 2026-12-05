@@ -153,5 +153,16 @@
  "Free and open source": "Tamamen ücretsiz ve açık kaynak",
  "YouTube, Netflix and other video sites": "YouTube, Netflix ve diğer video siteleri",
  "Thanks, that makes me happy ♥": "Teşekkürler, çok mutlu oldum ♥",
- "I’m not leaving without you.": "Sen olmadan gitmiyorum."
+ "I’m not leaving without you.": "Sen olmadan gitmiyorum.",
+ "Translate this page": "Bu sayfayı çevir",
+ "Translating the page…": "Sayfa çevriliyor…",
+ "Page translated": "Sayfa çevrildi",
+ "Original page": "Orijinal sayfa",
+ "Show original": "Orijinali göster",
+ "Couldn’t translate part of the page.": "Sayfanın bir kısmı çevrilemedi.",
+ "Quick draft first": "Önce hızlı bir taslak",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Bir sayfanın tamamı çevrilirken Google Çeviri onu hemen gösterir, ardından yapay zekâ iyileştirir.",
+ "Improving with {model}…": "{model} ile iyileştiriliyor…",
+ "Improved with {model}": "{model} ile iyileştirildi",
+ "Couldn’t improve part of the page.": "Sayfanın bir kısmı iyileştirilemedi."
 }

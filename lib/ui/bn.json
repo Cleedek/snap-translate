@@ -153,5 +153,16 @@
  "Free and open source": "সম্পূর্ণ ফ্রি এবং ওপেন সোর্স",
  "YouTube, Netflix and other video sites": "YouTube, Netflix এবং অন্যান্য ভিডিও সাইট",
  "Thanks, that makes me happy ♥": "ধন্যবাদ, খুব খুশি হলাম ♥",
- "I’m not leaving without you.": "তোমাকে ছাড়া আমি যাবো না।"
+ "I’m not leaving without you.": "তোমাকে ছাড়া আমি যাবো না।",
+ "Translate this page": "এই পৃষ্ঠাটি অনুবাদ করুন",
+ "Translating the page…": "পৃষ্ঠাটি অনুবাদ হচ্ছে…",
+ "Page translated": "পৃষ্ঠা অনূদিত হয়েছে",
+ "Original page": "মূল পৃষ্ঠা",
+ "Show original": "মূল দেখান",
+ "Couldn’t translate part of the page.": "পৃষ্ঠার কিছু অংশ অনুবাদ করা যায়নি।",
+ "Quick draft first": "আগে দ্রুত খসড়া",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "পুরো পৃষ্ঠা অনুবাদের সময় Google Translate মুহূর্তেই সেটি দেখায়, তারপর AI তা উন্নত করে।",
+ "Improving with {model}…": "{model} দিয়ে উন্নত করা হচ্ছে…",
+ "Improved with {model}": "{model} দিয়ে উন্নত করা হয়েছে",
+ "Couldn’t improve part of the page.": "পৃষ্ঠার কিছু অংশ উন্নত করা যায়নি।"
 }

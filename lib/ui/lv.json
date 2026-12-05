@@ -153,5 +153,16 @@
  "Free and open source": "Pilnīgi bez maksas un atvērtā koda",
  "YouTube, Netflix and other video sites": "YouTube, Netflix un citas video vietnes",
  "Thanks, that makes me happy ♥": "Paldies, tas mani ļoti iepriecina ♥",
- "I’m not leaving without you.": "Es neaiziešu bez tevis."
+ "I’m not leaving without you.": "Es neaiziešu bez tevis.",
+ "Translate this page": "Tulkot šo lapu",
+ "Translating the page…": "Lapa tiek tulkota…",
+ "Page translated": "Lapa iztulkota",
+ "Original page": "Oriģinālā lapa",
+ "Show original": "Rādīt oriģinālu",
+ "Couldn’t translate part of the page.": "Daļu lapas neizdevās iztulkot.",
+ "Quick draft first": "Vispirms ātrs melnraksts",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Tulkojot visu lapu, Google tulkotājs to parāda uzreiz, pēc tam MI to uzlabo.",
+ "Improving with {model}…": "Uzlabo ar {model}…",
+ "Improved with {model}": "Uzlabots ar {model}",
+ "Couldn’t improve part of the page.": "Daļu lapas neizdevās uzlabot."
 }

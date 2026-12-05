@@ -153,5 +153,16 @@
  "Free and open source": "Úplně zdarma a open source",
  "Thanks, that makes me happy ♥": "Díky, moc mě to těší ♥",
  "YouTube, Netflix and other video sites": "YouTube, Netflix a další weby s videem",
- "I’m not leaving without you.": "Bez tebe neodejdu."
+ "I’m not leaving without you.": "Bez tebe neodejdu.",
+ "Translate this page": "Přeložit tuto stránku",
+ "Translating the page…": "Překládám stránku…",
+ "Page translated": "Stránka přeložena",
+ "Original page": "Původní stránka",
+ "Show original": "Zobrazit originál",
+ "Couldn’t translate part of the page.": "Část stránky se nepodařilo přeložit.",
+ "Quick draft first": "Nejdřív rychlý koncept",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Při překladu celé stránky ji Google Překladač ukáže hned a AI ji pak vylepší.",
+ "Improving with {model}…": "Vylepšuji pomocí {model}…",
+ "Improved with {model}": "Vylepšeno pomocí {model}",
+ "Couldn’t improve part of the page.": "Část stránky se nepodařilo vylepšit."
 }

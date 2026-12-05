@@ -77,7 +77,7 @@
  "Couldn’t find that picture. Drag over it instead": "تعذّر العثور على تلك الصورة. اسحب فوقها بدلًا من ذلك",
  "Copy translation": "نسخ الترجمة",
  "Close (Esc)": "إغلاق (Esc)",
- "Show translation": "إظهار الترجمة",
+ "Show translation": "عرض الترجمة",
  "List": "قائمة",
  "On picture": "على الصورة",
  "This model only guesses where the text is, so on the picture the translations would sit in the wrong places. Quick or Gemini put them in the right place.": "هذا النموذج يخمّن موضع النص فقط، لذا ستظهر الترجمات على الصورة في أماكن خاطئة. الوضع السريع أو Gemini يضعها في مكانها الصحيح.",
@@ -138,10 +138,7 @@
  "The original text is wiped and the translation set in its place.": "يُمحى النص الأصلي وتوضع الترجمة في مكانه.",
  "The interface comes in 31 languages, plus a light look.": "الواجهة متوفرة بـ 31 لغة، مع مظهر فاتح.",
  "Translation bubbles no longer overlap.": "فقاعات الترجمة لم تعد تتداخل.",
- "{n} pictures translated": {
-  "few": "تُرجمت {n} صور",
-  "other": "تُرجمت {n} صورة"
- },
+ "{n} pictures translated": {"few": "تُرجمت {n} صور", "other": "تُرجمت {n} صورة"},
  "I make Snap Translate on my own. Any honest rating helps: it shows me what to improve and helps other people find it.": "أصنع Snap Translate بمفردي. أي تقييم صادق يساعد: يُريني ما يجب تحسينه ويساعد الآخرين على إيجاده.",
  "Rate it in the Chrome Web Store": "قيّمه في Chrome Web Store",
  "Share with a friend": "مشاركة مع صديق",
@@ -156,5 +153,16 @@
  "Free and open source": "مجاني بالكامل ومفتوح المصدر",
  "YouTube, Netflix and other video sites": "YouTube وNetflix ومواقع فيديو أخرى",
  "Thanks, that makes me happy ♥": "شكرًا، هذا يسعدني ♥",
- "I’m not leaving without you.": "أنا لن أغادر بدونك."
+ "I’m not leaving without you.": "أنا لن أغادر بدونك.",
+ "Translate this page": "ترجمة هذه الصفحة",
+ "Translating the page…": "جارٍ ترجمة الصفحة…",
+ "Page translated": "تمت ترجمة الصفحة",
+ "Original page": "الصفحة الأصلية",
+ "Show original": "عرض الأصل",
+ "Couldn’t translate part of the page.": "تعذّرت ترجمة جزء من الصفحة.",
+ "Quick draft first": "مسودة سريعة أولًا",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "عند ترجمة صفحة كاملة، يعرضها Google Translate خلال لحظة، ثم يحسّنها الذكاء الاصطناعي.",
+ "Improving with {model}…": "جارٍ التحسين باستخدام {model}…",
+ "Improved with {model}": "تم التحسين باستخدام {model}",
+ "Couldn’t improve part of the page.": "تعذّر تحسين جزء من الصفحة."
 }

@@ -77,7 +77,7 @@
  "Couldn’t find that picture. Drag over it instead": "Immagine non trovata. Trascina sopra di essa",
  "Copy translation": "Copia la traduzione",
  "Close (Esc)": "Chiudi (Esc)",
- "Show translation": "Mostra la traduzione",
+ "Show translation": "Mostra traduzione",
  "List": "Elenco",
  "On picture": "Sull'immagine",
  "This model only guesses where the text is, so on the picture the translations would sit in the wrong places. Quick or Gemini put them in the right place.": "Questo modello indovina soltanto dove si trova il testo, quindi sull'immagine le traduzioni finirebbero nei punti sbagliati. Rapido o Gemini le mettono al posto giusto.",
@@ -153,5 +153,16 @@
  "Free and open source": "Completamente gratuito e open source",
  "YouTube, Netflix and other video sites": "YouTube, Netflix e altri siti video",
  "Thanks, that makes me happy ♥": "Grazie, mi fa molto piacere ♥",
- "I’m not leaving without you.": "Non me ne andrò senza di te."
+ "I’m not leaving without you.": "Non me ne andrò senza di te.",
+ "Translate this page": "Traduci questa pagina",
+ "Translating the page…": "Traduzione della pagina…",
+ "Page translated": "Pagina tradotta",
+ "Original page": "Pagina originale",
+ "Show original": "Mostra originale",
+ "Couldn’t translate part of the page.": "Non è stato possibile tradurre parte della pagina.",
+ "Quick draft first": "Prima una bozza rapida",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Quando traduci un’intera pagina, Google Traduttore la mostra subito, poi l’IA la migliora.",
+ "Improving with {model}…": "Miglioramento con {model}…",
+ "Improved with {model}": "Migliorato con {model}",
+ "Couldn’t improve part of the page.": "Non è stato possibile migliorare parte della pagina."
 }

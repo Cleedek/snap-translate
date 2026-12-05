@@ -153,5 +153,16 @@
  "Free and open source": "Полностью бесплатно и с открытым кодом",
  "YouTube, Netflix and other video sites": "YouTube, Netflix и другие видеосайты",
  "Thanks, that makes me happy ♥": "Спасибо, очень приятно ♥",
- "I’m not leaving without you.": "Я не уйду без тебя."
+ "I’m not leaving without you.": "Я не уйду без тебя.",
+ "Translate this page": "Перевести эту страницу",
+ "Translating the page…": "Перевод страницы…",
+ "Page translated": "Страница переведена",
+ "Original page": "Исходная страница",
+ "Show original": "Показать оригинал",
+ "Couldn’t translate part of the page.": "Не удалось перевести часть страницы.",
+ "Quick draft first": "Сначала быстрый черновик",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "При переводе всей страницы Google Переводчик показывает её сразу, а затем ИИ её улучшает.",
+ "Improving with {model}…": "Улучшение с помощью {model}…",
+ "Improved with {model}": "Улучшено с помощью {model}",
+ "Couldn’t improve part of the page.": "Не удалось улучшить часть страницы."
 }

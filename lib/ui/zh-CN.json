@@ -155,5 +155,16 @@
  "Free and open source": "完全免费且开源",
  "YouTube, Netflix and other video sites": "YouTube、Netflix 等视频网站",
  "Thanks, that makes me happy ♥": "谢谢，我很开心 ♥",
- "I’m not leaving without you.": "没有你我不会离开。"
+ "I’m not leaving without you.": "没有你我不会离开。",
+ "Translate this page": "翻译此页面",
+ "Translating the page…": "正在翻译页面…",
+ "Page translated": "页面已翻译",
+ "Original page": "原始页面",
+ "Show original": "显示原文",
+ "Couldn’t translate part of the page.": "页面的部分内容无法翻译。",
+ "Quick draft first": "先出快速草稿",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "翻译整个页面时，Google 翻译会立即显示译文，随后由 AI 加以改进。",
+ "Improving with {model}…": "正在用 {model} 改进…",
+ "Improved with {model}": "已用 {model} 改进",
+ "Couldn’t improve part of the page.": "页面的部分内容无法改进。"
 }

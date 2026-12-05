@@ -153,5 +153,16 @@
  "Free and open source": "Täysin ilmainen ja avointa lähdekoodia",
  "YouTube, Netflix and other video sites": "YouTube, Netflix ja muut videosivustot",
  "Thanks, that makes me happy ♥": "Kiitos, ilahduin kovasti ♥",
- "I’m not leaving without you.": "En lähde ilman sinua."
+ "I’m not leaving without you.": "En lähde ilman sinua.",
+ "Translate this page": "Käännä tämä sivu",
+ "Translating the page…": "Sivua käännetään…",
+ "Page translated": "Sivu käännetty",
+ "Original page": "Alkuperäinen sivu",
+ "Show original": "Näytä alkuperäinen",
+ "Couldn’t translate part of the page.": "Osaa sivusta ei voitu kääntää.",
+ "Quick draft first": "Ensin nopea luonnos",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Kun koko sivu käännetään, Google Kääntäjä näyttää sen heti, ja sitten tekoäly parantaa sitä.",
+ "Improving with {model}…": "Parannetaan mallilla {model}…",
+ "Improved with {model}": "Paranneltu mallilla {model}",
+ "Couldn’t improve part of the page.": "Osaa sivusta ei voitu parantaa."
 }

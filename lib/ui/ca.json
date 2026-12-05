@@ -153,5 +153,16 @@
  "Free and open source": "Totalment gratuït i de codi obert",
  "YouTube, Netflix and other video sites": "YouTube, Netflix i altres webs de vídeo",
  "Thanks, that makes me happy ♥": "Gràcies, em fa molta il·lusió ♥",
- "I’m not leaving without you.": "No me'n vaig sense tu."
+ "I’m not leaving without you.": "No me'n vaig sense tu.",
+ "Translate this page": "Tradueix aquesta pàgina",
+ "Translating the page…": "S’està traduint la pàgina…",
+ "Page translated": "Pàgina traduïda",
+ "Original page": "Pàgina original",
+ "Show original": "Mostra l’original",
+ "Couldn’t translate part of the page.": "No s’ha pogut traduir part de la pàgina.",
+ "Quick draft first": "Primer un esborrany ràpid",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "En traduir una pàgina sencera, Google Translate la mostra en un moment i després la IA la millora.",
+ "Improving with {model}…": "S’està millorant amb {model}…",
+ "Improved with {model}": "Millorat amb {model}",
+ "Couldn’t improve part of the page.": "No s’ha pogut millorar part de la pàgina."
 }

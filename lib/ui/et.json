@@ -153,5 +153,16 @@
  "Free and open source": "Täiesti tasuta ja avatud lähtekoodiga",
  "YouTube, Netflix and other video sites": "YouTube, Netflix ja teised videosaidid",
  "Thanks, that makes me happy ♥": "Aitäh, see teeb mulle rõõmu ♥",
- "I’m not leaving without you.": "Ma ei lahku ilma sinuta."
+ "I’m not leaving without you.": "Ma ei lahku ilma sinuta.",
+ "Translate this page": "Tõlgi see leht",
+ "Translating the page…": "Lehte tõlgitakse…",
+ "Page translated": "Leht on tõlgitud",
+ "Original page": "Algne leht",
+ "Show original": "Näita originaali",
+ "Couldn’t translate part of the page.": "Osa lehest ei õnnestunud tõlkida.",
+ "Quick draft first": "Kõigepealt kiire mustand",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Terve lehe tõlkimisel näitab Google Translate seda kohe ja seejärel parandab tehisaru seda.",
+ "Improving with {model}…": "Parandamine mudeliga {model}…",
+ "Improved with {model}": "Parandatud mudeliga {model}",
+ "Couldn’t improve part of the page.": "Osa lehest ei õnnestunud parandada."
 }

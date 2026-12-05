@@ -38,9 +38,12 @@ async function init() {
   });
 
   $('model').addEventListener('change', () => { s[s.provider].model = $('model').value; save(); });
+  $('draft').checked = s.draft !== false;
+  $('draft').addEventListener('change', () => { s.draft = $('draft').checked; save(); });
   $('reload').addEventListener('click', () => loadModels(true));
   $('aiRetry').addEventListener('click', () => loadModels(true));
-  $('select').addEventListener('click', startSelection);
+  $('select').addEventListener('click', () => startSelection());
+  $('page').addEventListener('click', () => startSelection(true));
   $('shortcuts').addEventListener('click', () => chrome.tabs.create({ url: 'chrome://extensions/shortcuts' }));
 
   showShortcut();
@@ -158,7 +161,8 @@ function save() { snapSaveSettings(s); }
 
 const cap = (text) => text.charAt(0).toLocaleUpperCase(SnapI18n.lang) + text.slice(1);
 
-async function startSelection() {
+// page: the whole page translated (overlay.js translatePage) instead of an area.
+async function startSelection(page = false) {
   // An AI translator without its key would only fail after the area is drawn: point to the field now.
   const keyInput = document.querySelector(`input[data-provider="${s.provider}"][data-field="key"]`);
   if (keyInput && !keyInput.value.trim()) {
@@ -168,7 +172,7 @@ async function startSelection() {
     return;
   }
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
-  const res = await chrome.runtime.sendMessage({ type: 'start', tabId: tab.id });
+  const res = await chrome.runtime.sendMessage({ type: 'start', tabId: tab.id, page });
   if (res && res.ok) return window.close();
   $('startMsg').textContent = (res && res.error) || t('Couldn’t start on this page.');
   $('startMsg').hidden = false;
@@ -185,6 +189,7 @@ async function showShortcut() {
 function showProvider() {
   document.querySelectorAll('[data-provider][role=radio]').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.provider === s.provider)));
   document.querySelectorAll('.ai-fields[data-for]').forEach((f) => { f.hidden = f.dataset.for !== s.provider; });
+  $('draftField').hidden = s.provider === 'quick';
   // Quick reads only the languages whose data is bundled; the AI models read nearly anything.
   $('reads').textContent = s.provider === 'quick'
     ? SNAP_QUICK_READS.map((c) => `${snapFlag(c)} ${cap(snapLangName(c, SnapI18n.lang))}`).join('  ·  ')

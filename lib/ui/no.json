@@ -77,7 +77,7 @@
  "Couldn’t find that picture. Drag over it instead": "Fant ikke bildet. Dra over det i stedet",
  "Copy translation": "Kopier oversettelsen",
  "Close (Esc)": "Lukk (Esc)",
- "Show translation": "Vis oversettelsen",
+ "Show translation": "Vis oversettelse",
  "List": "Liste",
  "On picture": "På bildet",
  "This model only guesses where the text is, so on the picture the translations would sit in the wrong places. Quick or Gemini put them in the right place.": "Denne modellen bare gjetter hvor teksten er, så på bildet ville oversettelsene havnet feil. Rask eller Gemini plasserer dem riktig.",
@@ -153,5 +153,16 @@
  "Free and open source": "Helt gratis og åpen kildekode",
  "YouTube, Netflix and other video sites": "YouTube, Netflix og andre videosider",
  "Thanks, that makes me happy ♥": "Takk, det gleder meg veldig ♥",
- "I’m not leaving without you.": "Jeg drar ikke uten deg."
+ "I’m not leaving without you.": "Jeg drar ikke uten deg.",
+ "Translate this page": "Oversett denne siden",
+ "Translating the page…": "Oversetter siden…",
+ "Page translated": "Siden er oversatt",
+ "Original page": "Opprinnelig side",
+ "Show original": "Vis original",
+ "Couldn’t translate part of the page.": "Deler av siden kunne ikke oversettes.",
+ "Quick draft first": "Raskt utkast først",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Når en hel side oversettes, viser Google Oversetter den med en gang, og så forbedrer KI-en den.",
+ "Improving with {model}…": "Forbedrer med {model}…",
+ "Improved with {model}": "Forbedret med {model}",
+ "Couldn’t improve part of the page.": "Deler av siden kunne ikke forbedres."
 }

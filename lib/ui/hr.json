@@ -153,5 +153,16 @@
  "Free and open source": "Potpuno besplatno i otvorenog koda",
  "YouTube, Netflix and other video sites": "YouTube, Netflix i druge stranice s videom",
  "Thanks, that makes me happy ♥": "Hvala, jako me veseli ♥",
- "I’m not leaving without you.": "Ne idem bez tebe."
+ "I’m not leaving without you.": "Ne idem bez tebe.",
+ "Translate this page": "Prevedi ovu stranicu",
+ "Translating the page…": "Prevođenje stranice…",
+ "Page translated": "Stranica je prevedena",
+ "Original page": "Izvorna stranica",
+ "Show original": "Prikaži izvornik",
+ "Couldn’t translate part of the page.": "Dio stranice nije bilo moguće prevesti.",
+ "Quick draft first": "Prvo brzi nacrt",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Pri prijevodu cijele stranice Google Prevoditelj je prikaže odmah, a zatim je AI poboljša.",
+ "Improving with {model}…": "Poboljšavanje s {model}…",
+ "Improved with {model}": "Poboljšano s {model}",
+ "Couldn’t improve part of the page.": "Dio stranice nije bilo moguće poboljšati."
 }

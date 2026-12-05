@@ -153,5 +153,16 @@
  "Free and open source": "חינמי לגמרי וקוד פתוח",
  "YouTube, Netflix and other video sites": "YouTube,‏ Netflix ואתרי וידאו נוספים",
  "Thanks, that makes me happy ♥": "תודה, זה ממש משמח אותי ♥",
- "I’m not leaving without you.": "אני לא עוזב בלעדייך."
+ "I’m not leaving without you.": "אני לא עוזב בלעדייך.",
+ "Translate this page": "תרגום הדף הזה",
+ "Translating the page…": "מתרגם את הדף…",
+ "Page translated": "הדף תורגם",
+ "Original page": "הדף המקורי",
+ "Show original": "הצגת המקור",
+ "Couldn’t translate part of the page.": "לא ניתן היה לתרגם חלק מהדף.",
+ "Quick draft first": "קודם טיוטה מהירה",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "בתרגום דף שלם, Google Translate מציג אותו מיד, ואז הבינה המלאכותית משפרת אותו.",
+ "Improving with {model}…": "משפר עם {model}…",
+ "Improved with {model}": "שופר עם {model}",
+ "Couldn’t improve part of the page.": "לא ניתן היה לשפר חלק מהדף."
 }

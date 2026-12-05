@@ -153,5 +153,16 @@
  "Free and open source": "Totalmente grátis e de código aberto",
  "YouTube, Netflix and other video sites": "YouTube, Netflix e outros sites de vídeo",
  "Thanks, that makes me happy ♥": "Obrigado, fico muito feliz ♥",
- "I’m not leaving without you.": "Eu não vou embora sem você."
+ "I’m not leaving without you.": "Eu não vou embora sem você.",
+ "Translate this page": "Traduzir esta página",
+ "Translating the page…": "Traduzindo a página…",
+ "Page translated": "Página traduzida",
+ "Original page": "Página original",
+ "Show original": "Mostrar original",
+ "Couldn’t translate part of the page.": "Não foi possível traduzir parte da página.",
+ "Quick draft first": "Primeiro um rascunho rápido",
+ "When translating a whole page, Google Translate shows it in a moment, then the AI improves it.": "Ao traduzir uma página inteira, o Google Tradutor mostra-a num instante e depois a IA melhora-a.",
+ "Improving with {model}…": "Melhorando com {model}…",
+ "Improved with {model}": "Melhorado com {model}",
+ "Couldn’t improve part of the page.": "Não foi possível melhorar parte da página."
 }
