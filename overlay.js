@@ -1140,6 +1140,21 @@
   // Not text hidden under something else (a menu, a dialog over it). A see-through layer on top
   // doesn't hide it: Apple, among many, lays an empty link over a whole tile to make it clickable.
   const SOLID_TAGS = /^(IMG|VIDEO|CANVAS|IFRAME|PICTURE|svg|EMBED|OBJECT)$/i;
+  // A layer you can read through: no picture, only colours and gradients that are mostly clear
+  // (a shade over a card's text, a light scrim at the bottom of a tile). A dark backdrop under a
+  // dialog is not: the text under it is not what you are looking at.
+  const alphaOf = (c) => {
+    if (c === 'transparent') return 0;
+    const slash = c.match(/\/\s*([\d.]+)(%?)\s*\)$/);
+    if (slash) return parseFloat(slash[1]) / (slash[2] ? 100 : 1);
+    const rgba = c.match(/^rgba\([^,]+,[^,]+,[^,]+,\s*([\d.]+)\)$/);
+    return rgba ? parseFloat(rgba[1]) : 1;
+  };
+  function seeThrough(s) {
+    if (/url\(|image-set|element\(|paint\(/i.test(s.backgroundImage)) return false;
+    const colours = [s.backgroundColor, ...(s.backgroundImage.match(/(rgba?|hsla?|oklch|oklab|lab|lch|color)\([^()]*\)|\btransparent\b/gi) || [])];
+    return colours.every((c) => alphaOf(c) <= 0.4);
+  }
   // Text that lets clicks through (pointer-events: none, again Apple's tiles) is left out of
   // elementsFromPoint, so for that one look it takes clicks; its own style is put back at once.
   function onTop(el, x, y) {
@@ -1155,8 +1170,7 @@
       if (n === el || el.contains(n) || n.contains(el)) return true;
       if (n === host) continue;
       const s = getComputedStyle(n);
-      const clear = !SOLID_TAGS.test(n.tagName) && s.backgroundImage === 'none' && !/[1-9]/.test(s.backdropFilter)
-        && (s.backgroundColor === 'transparent' || /rgba\(.*,\s*0(\.0+)?\)$/.test(s.backgroundColor)) && !n.textContent.trim();
+      const clear = !SOLID_TAGS.test(n.tagName) && seeThrough(s) && !/[1-9]/.test(s.backdropFilter) && !n.textContent.trim();
       if (!clear && s.opacity !== '0' && s.visibility !== 'hidden') return false;
     }
     return false;

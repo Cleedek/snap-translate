@@ -266,10 +266,28 @@ function pieces(marked, n) {
     const lead = parts.shift();
     parts[0].text = lead.text + parts[0].text;
   }
+  // The longest run of pieces still in page order keeps its own words. The words of a piece the
+  // translation moved ("Read our <a>terms</a> before you sign up" puts "before you sign up" first
+  // in Czech) join the kept piece before them, or the first kept piece. So the sentence reads in
+  // the translation's order and the link or the bold stays on its own words.
+  const best = parts.map(() => 1), prev = parts.map(() => -1);
+  parts.forEach((p, k) => {
+    for (let j = 0; j < k; j++) if (parts[j].id < p.id && best[j] + 1 > best[k]) { best[k] = best[j] + 1; prev[k] = j; }
+  });
   const out = Array(n).fill('');
-  const inOrder = parts.every((p, k) => k === 0 || p.id > parts[k - 1].id);
-  if (inOrder) parts.forEach((p) => { out[p.id] += p.text; });
-  else parts.forEach((p, k) => { out[Math.min(k, n - 1)] += p.text; });
+  // Only two pieces, swapped: no run to keep, so the words fill the pieces in reading order.
+  if (parts.length > 1 && Math.max(...best) < 2) {
+    parts.forEach((p, k) => { out[Math.min(k, n - 1)] += p.text; });
+    return out.map(tidy);
+  }
+  const kept = new Set();
+  for (let k = best.indexOf(Math.max(0, ...best)); k >= 0; k = prev[k]) kept.add(k);
+  let owner = -1, before = '';
+  parts.forEach((p, k) => {
+    if (kept.has(k)) { owner = p.id; out[owner] += before + p.text; before = ''; }
+    else if (owner < 0) before += p.text;
+    else out[owner] += p.text;
+  });
   return out.map(tidy);
 }
 
