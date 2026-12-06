@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Resimlerdeki metni olduğu yerde çevirir: bir resme sağ tıklayın veya sayfanın herhangi bir bölümü üzerinde sürükleyin."
+    "message": "Resimlerdeki metni yerinde ya da tüm sayfayı tek tıkla çevirir. Bir resme sağ tıklayın veya sayfanın bir bölümü üzerinde sürükleyin."
   },
   "cmdSelect": {
     "message": "Çevrilecek bir alan seçin"

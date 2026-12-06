@@ -1,9 +1,11 @@
-Dịch chữ trong ảnh ngay tại chỗ trên trang web.
+Dịch chữ trong ảnh, hoặc cả trang, ngay tại chỗ.
 
 Không còn chụp màn hình, lưu, tải lên AI, đọc rồi quay lại. Nhấp chuột phải vào ảnh hoặc kéo chọn bất kỳ phần nào của trang, Snap Translate sẽ xóa chữ gốc khỏi ảnh và đặt bản dịch vào đúng chỗ đó, cùng màu, cùng cỡ chữ và độ đậm. Bức ảnh đọc như thể được làm bằng ngôn ngữ của bạn ngay từ đầu.
 
 ★ ĐIỂM NỔI BẬT
 ★ Nhấp chuột phải vào ảnh và chọn "Dịch ảnh", hoặc kéo chọn bất kỳ phần nào của trang
+★ Mới: dịch cả trang chỉ với một cú nhấp, và AI cải thiện bản nháp nhanh của Google ngay khi bạn đọc
+★ Chữ thật trên trang được dịch ngay trong trang, nên giữ nguyên bố cục, liên kết và chữ đậm
 ★ Bản dịch nằm ngay trên ảnh, ở chỗ chữ gốc
 ★ Thích dạng danh sách hơn? Xem từng dòng bên cạnh ảnh và nhấp để sao chép
 ★ Dịch sang 42 ngôn ngữ
@@ -20,10 +22,18 @@ HAI CÁCH BẮT ĐẦU
 • Esc để hủy; có thể đặt phím tắt khác trong cài đặt phím tắt của Chrome
 
 TRÊN ẢNH HOẶC DẠNG DANH SÁCH
+• Nút, tiêu đề và đoạn văn trong vùng chọn được dịch như chữ thật, không vẽ đè lên: bản dịch dài hơn tự xuống dòng tự nhiên, chữ đậm và liên kết giữ nguyên kiểu
 • Trên ảnh (mặc định): chữ gốc được xóa khỏi ảnh và bản dịch được đặt vào chỗ đó, với màu, cỡ chữ, độ đậm và căn lề đo từ chính bức ảnh. Mọi thứ diễn ra trên máy bạn và hoàn toàn miễn phí
 • Bản dịch quá dài so với chỗ trống sẽ hiện trong một bong bóng nhỏ bên cạnh, có đường nối tới chữ gốc
 • Danh sách: từng đoạn chữ kèm bản dịch, trong thẻ bên cạnh ảnh. Nhấp vào một dòng để sao chép, hoặc sao chép tất cả cùng lúc
 • Tên riêng, giá tiền và chữ đã là ngôn ngữ của bạn được giữ nguyên
+
+CẢ TRANG
+• Nhấp "Dịch trang này" trong cửa sổ bật lên, hoặc nhấp chuột phải vào trang và chọn ở đó
+• Chữ của chính trang được thay ngay tại chỗ: phần bạn đang thấy trước, phần còn lại chạy ngầm
+• Một thanh ở cuối trang hiện tiến độ, kèm "Hiện bản gốc" để quay lại bất cứ lúc nào
+• Với trình dịch AI, Google Dịch dịch nháp cả trang trong chốc lát, rồi AI cải thiện từng dòng. Muốn chỉ chờ AI? Tắt "Bản nháp nhanh trước"
+• Chữ mà trang thêm vào sau, khi bạn cuộn hoặc nhấp, được dịch ngay khi xuất hiện
 
 CHỌN TRÌNH DỊCH
 • Nhanh (mặc định): miễn phí, không cần khóa. Đọc chữ tiếng Việt và tiếng Anh ngay trên máy bạn, rồi Google Dịch sẽ dịch. Hợp nhất với chữ rõ ràng như thực đơn, bài đăng và ảnh chụp màn hình
@@ -37,7 +47,7 @@ GIAO DIỆN 42 NGÔN NGỮ
 Cửa sổ bật lên và mọi thứ Snap Translate hiển thị trên trang đều có đủ 42 ngôn ngữ mà nó dịch được, kể cả tiếng Séc, tiếng Anh và tiếng Việt. Theo ngôn ngữ trình duyệt của bạn, hoặc chọn trong "Ngôn ngữ và giao diện". Giao diện tối, sáng hoặc theo trình duyệt.
 
 QUYỀN RIÊNG TƯ
-Không có gì rời khỏi trình duyệt của bạn cho tới khi bạn yêu cầu dịch. Với Nhanh, ảnh vẫn ở trên máy bạn và chỉ phần chữ tìm thấy trong ảnh được gửi tới Google Dịch. Với trình dịch AI, chỉ ảnh chụp của vùng bạn chọn được gửi tới nhà cung cấp đó, kèm khóa API của bạn. Khóa chỉ được lưu trên thiết bị này. Không phân tích, không tài khoản. Tiện ích chỉ chạy trong thẻ bạn bắt đầu dịch, không bao giờ chạy trên mọi trang. Nếu bạn viết cho tôi qua "Sự cố hay ý tưởng?", tin nhắn sẽ đến tôi qua email, và không có gì được gửi cho tới khi bạn nhấn "Gửi".
+Không có gì rời khỏi trình duyệt của bạn cho tới khi bạn yêu cầu dịch. Với Nhanh, ảnh vẫn ở trên máy bạn và chỉ phần chữ tìm thấy trong ảnh được gửi tới Google Dịch. Với trình dịch AI, chỉ ảnh chụp của vùng bạn chọn được gửi tới nhà cung cấp đó, kèm khóa API của bạn. Chữ thật trên trang, trong vùng bạn chọn hoặc cả trang khi bạn dịch cả trang, được gửi dưới dạng văn bản tới trình dịch bạn chọn; với trình dịch AI và "Bản nháp nhanh trước" đang bật, cả trang cũng được gửi tới Google Dịch để dịch nháp nhanh. Khóa chỉ được lưu trên thiết bị này. Không phân tích, không tài khoản. Tiện ích chỉ chạy trong thẻ bạn bắt đầu dịch, không bao giờ chạy trên mọi trang. Nếu bạn viết cho tôi qua "Sự cố hay ý tưởng?", tin nhắn sẽ đến tôi qua email, và không có gì được gửi cho tới khi bạn nhấn "Gửi". Nếu bạn gỡ tiện ích, một trang ngắn sẽ hỏi lý do; trang đó có thể gợi ý vài trang web gần nhất mà bạn đã dịch ảnh làm câu trả lời, và không có gì được gửi cho tới khi bạn nhấn "Gửi".
 
 SỰ CỐ HAY Ý TƯỞNG?
 Nhấp "Sự cố hay ý tưởng?" ở cuối cửa sổ bật lên và viết cho tôi. Tôi đọc mọi tin nhắn.

@@ -1,9 +1,11 @@
-Přelož text v obrázcích přímo tam, kde jsou na stránce.
+Přelož text v obrázcích, nebo celou stránku, přímo tam, kde je.
 
 Už žádné screenshoty, ukládání, nahrávání do AI, čtení a návrat zpátky. Klikni pravým na obrázek nebo táhni přes jakoukoli část stránky a Snap Translate z obrázku smaže původní text a na jeho místo vysází překlad, ve stejné barvě, velikosti i tloušťce. Obrázek pak vypadá, jako by vznikl v tvém jazyce.
 
 ★ TO HLAVNÍ
 ★ Klikni pravým na obrázek a zvol "Přeložit obrázek", nebo táhni přes jakoukoli část stránky
+★ Novinka: celou stránku přeložíš jedním kliknutím a AI během čtení vylepší rychlý koncept od Googlu
+★ Skutečný text stránky se přeloží přímo ve stránce, takže zůstane rozvržení, odkazy i tučná slova
 ★ Překlad jde přímo do obrázku, tam, kde byl původní text
 ★ Raději seznam? Uvidíš každý řádek vedle obrázku a kliknutím ho zkopíruješ
 ★ Překládá do 42 jazyků
@@ -20,10 +22,18 @@ DVA ZPŮSOBY, JAK ZAČÍT
 • Esc výběr zruší; jinou zkratku nastavíš v nastavení zkratek Chromu
 
 V OBRÁZKU, NEBO V SEZNAMU
+• Tlačítka, nadpisy a odstavce v oblasti se přeloží jako skutečný text, ne přemalováním: delší překlad se přirozeně zalomí a tučná slova i odkazy si zachovají styl
 • V obrázku (výchozí): původní text zmizí z obrázku a na jeho místě je překlad, s barvou, velikostí, tloušťkou a zarovnáním změřenými z obrázku. Všechno se to děje na tvém počítači a nic to nestojí
 • Překlad, který se na své místo nevejde, dostane místo toho malou bublinu vedle, s čarou k originálu
 • Seznam: každý text s překladem v kartě vedle obrázku. Kliknutím řádek zkopíruješ, nebo zkopíruješ všechny naráz
 • Jména, ceny a text, který už je ve tvém jazyce, zůstanou, jak jsou
+
+CELÁ STRÁNKA
+• Klikni na "Přeložit tuto stránku" v popupu, nebo klikni pravým na stránku a zvol to tam
+• Text stránky se nahradí přímo na svém místě: nejdřív to, co vidíš, zbytek na pozadí
+• Lišta dole ukazuje průběh a tlačítkem "Zobrazit originál" se kdykoli vrátíš zpátky
+• S AI překladačem stránku hned přeloží Google Translate jako koncept a AI ho pak řádek po řádku vylepší. Raději počkáš jen na AI? Vypni "Nejdřív rychlý koncept"
+• Text, který stránka přidá později, třeba při posouvání nebo po kliknutí, se přeloží, jakmile se objeví
 
 VYBER SI PŘEKLADAČ
 • Rychlý (výchozí): zdarma, bez klíče. Přečte vietnamský a anglický text na tvém počítači a pak ho přeloží Google Translate. Nejlíp funguje na čistém textu, jako jsou jídelní lístky, příspěvky a screenshoty
@@ -37,7 +47,7 @@ ROZHRANÍ V 42 JAZYCÍCH
 Popup i všechno, co Snap Translate ukáže na stránce, je ve všech 42 jazycích, do kterých jde překládat, včetně češtiny, angličtiny a vietnamštiny. Řídí se prohlížečem, nebo si jazyk vyber v "Jazyk a vzhled". Tmavý nebo světlý vzhled, případně podle prohlížeče.
 
 SOUKROMÍ
-Dokud nepožádáš o překlad, nic neopustí tvůj prohlížeč. S Rychlým zůstane obrázek na tvém počítači a do Google Translate jde jen text, který se v něm najde. S AI překladačem jde tomu poskytovateli screenshot jen té oblasti, kterou jsi vybral, s tvým API klíčem. Klíče se ukládají jen v tomhle zařízení. Žádná analytika, žádné účty. Rozšíření běží jen v kartě, kde překlad spustíš, nikdy na všech webech. Když mi napíšeš přes "Problém nebo nápad?", zpráva mi přijde e-mailem a nic se neodešle, dokud nestiskneš Odeslat.
+Dokud nepožádáš o překlad, nic neopustí tvůj prohlížeč. S Rychlým zůstane obrázek na tvém počítači a do Google Translate jde jen text, který se v něm najde. S AI překladačem jde tomu poskytovateli screenshot jen té oblasti, kterou jsi vybral, s tvým API klíčem. Skutečný text stránky, ve vybrané oblasti nebo celé stránce, když ji překládáš, jde jako text zvolenému překladači; s AI překladačem a zapnutým "Nejdřív rychlý koncept" jde celá stránka i do Google Translate kvůli rychlému konceptu. Klíče se ukládají jen v tomhle zařízení. Žádná analytika, žádné účty. Rozšíření běží jen v kartě, kde překlad spustíš, nikdy na všech webech. Když mi napíšeš přes "Problém nebo nápad?", zpráva mi přijde e-mailem a nic se neodešle, dokud nestiskneš Odeslat. Když rozšíření odinstaluješ, otevře se krátká stránka s otázkou proč; může nabídnout pár posledních webů, kde jsi překládal obrázek, jako odpověď, a nic se neodešle, dokud nestiskneš Odeslat.
 
 PROBLÉM NEBO NÁPAD?
 Klikni na "Problém nebo nápad?" dole v popupu a napiš mi. Čtu každou zprávu.

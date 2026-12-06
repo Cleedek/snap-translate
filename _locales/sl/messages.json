@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Prevede besedilo na slikah kar tam, kjer je: z desnim klikom na sliko ali s potegom čez kateri koli del strani."
+    "message": "Prevede besedilo na slikah kar tam, kjer je, ali celo stran z enim klikom. Desni klik na sliko ali poteg čez kateri koli del."
   },
   "cmdSelect": {
     "message": "Izberi območje za prevod"

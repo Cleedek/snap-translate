@@ -16,6 +16,9 @@
   "k5": "Elige tu traductor",
   "h5": "Gratis desde ya. <em>Más listo con IA.</em>",
   "s5": "Rápido no necesita clave: lee la imagen en tu ordenador y Google Traductor traduce el texto. Gemini, Claude o un modelo local leen también memes, letra a mano y cualquier idioma.",
+  "k6": "La página entera",
+  "h6": "Páginas enteras <em>en tu idioma.</em>",
+  "s6": "Elige <q>Traducir esta página</q> en el popup o en el menú del clic derecho. Google la traduce en un momento y, con IA, después queda aún mejor.",
   "promises": [
     [
       "Gratis, sin anuncios",

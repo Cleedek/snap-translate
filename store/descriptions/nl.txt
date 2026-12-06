@@ -1,9 +1,11 @@
-Vertaal de tekst in afbeeldingen precies waar ze op de pagina staan.
+Vertaal de tekst in afbeeldingen, of de hele pagina, precies waar hij staat.
 
 Geen screenshot, opslaan, uploaden naar een AI, lezen en terugkeren meer. Klik met rechts op een afbeelding of sleep over een deel van de pagina, en Snap Translate veegt de originele tekst uit de afbeelding en zet de vertaling op zijn plek, in dezelfde kleur, grootte en dikte. De afbeelding leest alsof hij in jouw taal is gemaakt.
 
 ★ DE HOOGTEPUNTEN
 ★ Klik met rechts op een afbeelding en kies "Afbeelding vertalen", of sleep over een deel van de pagina
+★ Nieuw: vertaal een hele pagina met één klik, en AI verbetert het snelle concept van Google terwijl je leest
+★ Echte tekst op de pagina wordt in de pagina zelf vertaald, zodat de opmaak, links en vetgedrukte woorden blijven
 ★ De vertaling komt direct op de afbeelding, waar de originele tekst stond
 ★ Liever een lijst? Zie elke regel naast de afbeelding en klik om hem te kopiëren
 ★ Vertaalt naar 42 talen
@@ -20,10 +22,18 @@ TWEE MANIEREN OM TE BEGINNEN
 • Esc annuleert; een andere sneltoets stel je in bij de sneltoetsinstellingen van Chrome
 
 OP DE AFBEELDING OF IN EEN LIJST
+• Knoppen, koppen en alinea's binnen het gebied worden als echte tekst vertaald, niet overschilderd: langere vertalingen lopen netjes door op de volgende regel, en vetgedrukte woorden en links houden hun stijl
 • Op de afbeelding (standaard): de originele tekst wordt uit de afbeelding geveegd en de vertaling op zijn plek gezet, met de kleur, grootte, dikte en uitlijning gemeten uit de afbeelding. Dit gebeurt allemaal op je computer en kost niets
 • Een vertaling die te lang is voor haar plek krijgt in plaats daarvan een kleine ballon ernaast, met een lijntje naar het origineel
 • Lijst: elke tekst met zijn vertaling in een kaart naast de afbeelding. Klik op een regel om die te kopiëren, of kopieer ze allemaal tegelijk
 • Namen, prijzen en tekst die al in jouw taal is, blijven zoals ze zijn
+
+DE HELE PAGINA
+• Klik op "Deze pagina vertalen" in de popup, of klik met rechts op de pagina en kies het daar
+• De eigen tekst van de pagina wordt vervangen precies waar hij staat: eerst wat je ziet, de rest op de achtergrond
+• Een balk onderaan toont de voortgang, met "Origineel tonen" om op elk moment terug te schakelen
+• Met een AI-vertaler maakt Google Translate in een oogwenk een concept van de pagina en verbetert de AI het daarna regel voor regel. Wacht je liever alleen op de AI? Zet "Eerst een snel concept" uit
+• Tekst die de pagina later toevoegt, als je scrolt of klikt, wordt vertaald zodra hij verschijnt
 
 KIES JE VERTALER
 • Snel (standaard): gratis, geen sleutel nodig. Leest Vietnamese en Engelse tekst op je computer, waarna Google Translate hem vertaalt. Werkt het best op duidelijke tekst zoals menu's, posts en screenshots
@@ -37,7 +47,7 @@ INTERFACE IN 42 TALEN
 De popup en alles wat Snap Translate op de pagina toont, is er in alle 42 talen waarnaar het vertaalt, waaronder Tsjechisch, Engels en Vietnamees. Het volgt je browser, of kies er een onder "Taal en weergave". Donkere of lichte weergave, of zoals de browser.
 
 PRIVACY
-Niets verlaat je browser totdat je om een vertaling vraagt. Met Snel blijft de afbeelding op je computer en gaat alleen de gevonden tekst naar Google Translate. Met een AI-vertaler gaat een screenshot van alleen het gekozen gebied naar die aanbieder, met jouw API-sleutel. Sleutels worden alleen op dit apparaat opgeslagen. Geen analytics, geen accounts. De extensie draait alleen in het tabblad waar je een vertaling start, nooit op elke site. Als je me schrijft via "Probleem of idee?", komt je bericht per e-mail bij mij aan, en er wordt niets verstuurd totdat je op Versturen drukt.
+Niets verlaat je browser totdat je om een vertaling vraagt. Met Snel blijft de afbeelding op je computer en gaat alleen de gevonden tekst naar Google Translate. Met een AI-vertaler gaat een screenshot van alleen het gekozen gebied naar die aanbieder, met jouw API-sleutel. Tekst die echte tekst op de pagina is, in het gekozen gebied of de hele pagina als je die vertaalt, gaat als tekst naar de gekozen vertaler; met een AI-vertaler en "Eerst een snel concept" aan gaat een hele pagina ook naar Google Translate voor het snelle concept. Sleutels worden alleen op dit apparaat opgeslagen. Geen analytics, geen accounts. De extensie draait alleen in het tabblad waar je een vertaling start, nooit op elke site. Als je me schrijft via "Probleem of idee?", komt je bericht per e-mail bij mij aan, en er wordt niets verstuurd totdat je op Versturen drukt. Als je de extensie verwijdert, vraagt een korte pagina waarom; die kan de laatste paar websites waar je een afbeelding vertaalde als antwoorden aanbieden, en er wordt niets verstuurd totdat je op Versturen drukt.
 
 PROBLEEM OF IDEE?
 Klik onderaan de popup op "Probleem of idee?" en schrijf me. Ik lees elk bericht.

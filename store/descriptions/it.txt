@@ -1,9 +1,11 @@
-Traduci il testo nelle immagini proprio dove si trovano sulla pagina.
+Traduci il testo nelle immagini, o l’intera pagina, proprio dove si trova.
 
 Basta screenshot, salvataggi, caricamenti su un’IA, lettura e ritorno. Clic destro su un’immagine o trascina su qualsiasi parte della pagina: Snap Translate cancella il testo originale dall’immagine e mette la traduzione al suo posto, con lo stesso colore, la stessa dimensione e lo stesso spessore. L’immagine si legge come se fosse stata fatta nella tua lingua.
 
 ★ IN BREVE
 ★ Clic destro su un’immagine e scegli "Traduci immagine", oppure trascina su qualsiasi parte della pagina
+★ Novità: traduci un’intera pagina con un clic, e l’IA migliora la bozza rapida di Google mentre leggi
+★ Il vero testo della pagina viene tradotto nella pagina stessa, così mantiene impaginazione, link e parole in grassetto
 ★ La traduzione va direttamente sull’immagine, dove c’era il testo originale
 ★ Preferisci un elenco? Vedi ogni riga accanto all’immagine e cliccala per copiarla
 ★ Traduce in 42 lingue
@@ -20,10 +22,18 @@ DUE MODI PER INIZIARE
 • Esc annulla; un’altra scorciatoia si imposta nelle impostazioni delle scorciatoie di Chrome
 
 SULL’IMMAGINE O IN ELENCO
+• Pulsanti, titoli e paragrafi dentro l’area vengono tradotti come vero testo, non dipinti sopra: le traduzioni più lunghe vanno a capo in modo naturale, e parole in grassetto e link mantengono il loro stile
 • Sull'immagine (predefinito): il testo originale viene cancellato dall’immagine e la traduzione messa al suo posto, con colore, dimensione, spessore e allineamento misurati sull’immagine. Tutto avviene sul tuo computer e non costa nulla
 • Una traduzione troppo lunga per il suo spazio riceve invece un piccolo fumetto accanto, con una linea verso l’originale
 • Elenco: ogni testo con la sua traduzione, in una scheda accanto all’immagine. Clicca una riga per copiarla, o copiale tutte insieme
 • Nomi, prezzi e testo già nella tua lingua restano come sono
+
+L’INTERA PAGINA
+• Clicca "Traduci questa pagina" nel popup, oppure fai clic destro sulla pagina e sceglilo lì
+• Il testo della pagina viene sostituito proprio dove si trova: prima quello che vedi, il resto in sottofondo
+• Una barra in basso mostra l’avanzamento, con "Mostra originale" per tornare indietro in qualsiasi momento
+• Con un traduttore IA, Google Traduttore prepara una bozza della pagina in un attimo e poi l’IA la migliora riga per riga. Preferisci aspettare solo l’IA? Disattiva "Prima una bozza rapida"
+• Il testo che la pagina aggiunge dopo, mentre scorri o clicchi, viene tradotto appena compare
 
 SCEGLI IL TRADUTTORE
 • Rapido (predefinito): gratis, senza chiave. Legge il testo vietnamita e inglese sul tuo computer, poi Google Traduttore lo traduce. Funziona meglio con testo pulito come menu, post e screenshot
@@ -37,7 +47,7 @@ INTERFACCIA IN 42 LINGUE
 Il popup e tutto ciò che Snap Translate mostra sulla pagina sono in tutte le 42 lingue in cui traduce, compresi ceco, inglese e vietnamita. Segue il tuo browser, oppure scegli in "Lingua e aspetto". Aspetto scuro o chiaro, o come il browser.
 
 PRIVACY
-Nulla lascia il tuo browser finché non chiedi una traduzione. Con Rapido l’immagine resta sul tuo computer e solo il testo trovato al suo interno va a Google Traduttore. Con un traduttore IA, uno screenshot della sola area scelta va a quel fornitore, con la tua chiave API. Le chiavi sono salvate solo su questo dispositivo. Niente analisi, niente account. L’estensione funziona solo nella scheda in cui avvii una traduzione, mai su tutti i siti. Se mi scrivi con "Problema o idea?", il messaggio mi arriva per email, e non viene inviato nulla finché non premi Invia.
+Nulla lascia il tuo browser finché non chiedi una traduzione. Con Rapido l’immagine resta sul tuo computer e solo il testo trovato al suo interno va a Google Traduttore. Con un traduttore IA, uno screenshot della sola area scelta va a quel fornitore, con la tua chiave API. Il vero testo della pagina, nell’area scelta o nell’intera pagina quando la traduci, va come testo al traduttore scelto; con un traduttore IA e "Prima una bozza rapida" attivo, un’intera pagina va anche a Google Traduttore per la bozza rapida. Le chiavi sono salvate solo su questo dispositivo. Niente analisi, niente account. L’estensione funziona solo nella scheda in cui avvii una traduzione, mai su tutti i siti. Se mi scrivi con "Problema o idea?", il messaggio mi arriva per email, e non viene inviato nulla finché non premi Invia. Se rimuovi l’estensione, una breve pagina ti chiede perché; può proporre come risposte gli ultimi siti in cui hai tradotto un’immagine, e non viene inviato nulla finché non premi Invia.
 
 PROBLEMA O IDEA?
 Clicca "Problema o idea?" in fondo al popup e scrivimi. Leggo ogni messaggio.

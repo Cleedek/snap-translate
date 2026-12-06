@@ -1,9 +1,11 @@
-Tłumacz tekst na obrazach dokładnie tam, gdzie są na stronie.
+Tłumacz tekst na obrazach albo całą stronę dokładnie tam, gdzie jest.
 
 Koniec ze zrzutem ekranu, zapisywaniem, wrzucaniem do AI, czytaniem i powrotem. Kliknij obraz prawym przyciskiem albo przeciągnij po dowolnej części strony, a Snap Translate usunie z obrazu oryginalny tekst i wstawi w jego miejsce tłumaczenie, w tym samym kolorze, rozmiarze i grubości. Obraz wygląda tak, jakby powstał w twoim języku.
 
 ★ NAJWAŻNIEJSZE
 ★ Kliknij obraz prawym przyciskiem i wybierz "Przetłumacz obraz" albo przeciągnij po dowolnej części strony
+★ Nowość: przetłumacz całą stronę jednym kliknięciem, a AI ulepsza szybki szkic Google, gdy czytasz
+★ Prawdziwy tekst na stronie jest tłumaczony w samej stronie, więc zachowuje układ, linki i pogrubione słowa
 ★ Tłumaczenie trafia prosto na obraz, tam, gdzie był oryginalny tekst
 ★ Wolisz listę? Zobacz każdą linijkę obok obrazu i kliknij, by ją skopiować
 ★ Tłumaczy na 42 języki
@@ -20,10 +22,18 @@ DWA SPOSOBY NA START
 • Esc anuluje; inny skrót ustawisz w ustawieniach skrótów Chrome
 
 NA OBRAZIE LUB NA LIŚCIE
+• Przyciski, nagłówki i akapity w obszarze są tłumaczone jako prawdziwy tekst, a nie zamalowywane: dłuższe tłumaczenia naturalnie przechodzą do nowej linii, a pogrubione słowa i linki zachowują swój styl
 • Na obrazie (domyślnie): oryginalny tekst znika z obrazu, a w jego miejscu pojawia się tłumaczenie, z kolorem, rozmiarem, grubością i wyrównaniem zmierzonymi z obrazu. Wszystko dzieje się na twoim komputerze i nic nie kosztuje
 • Tłumaczenie za długie na swoje miejsce dostaje zamiast tego mały dymek obok, z linią do oryginału
 • Lista: każdy tekst z tłumaczeniem w karcie obok obrazu. Kliknij linijkę, by ją skopiować, albo skopiuj wszystkie naraz
 • Nazwy, ceny i tekst, który już jest w twoim języku, zostają bez zmian
+
+CAŁA STRONA
+• Kliknij "Przetłumacz tę stronę" w popupie albo kliknij stronę prawym przyciskiem i wybierz tę opcję tam
+• Własny tekst strony jest zastępowany dokładnie tam, gdzie jest: najpierw to, co widzisz, reszta w tle
+• Pasek na dole pokazuje postęp, z "Pokaż oryginał", by w każdej chwili wrócić
+• Z tłumaczem AI Tłumacz Google w mgnieniu oka robi szkic strony, a potem AI ulepsza go linijka po linijce. Wolisz poczekać tylko na AI? Wyłącz "Najpierw szybki szkic"
+• Tekst, który strona dodaje później, gdy przewijasz lub klikasz, jest tłumaczony, gdy tylko się pojawi
 
 WYBIERZ TŁUMACZA
 • Szybki (domyślny): za darmo, bez klucza. Odczytuje tekst po wietnamsku i angielsku na twoim komputerze, a potem tłumaczy go Tłumacz Google. Najlepiej działa na czystym tekście, takim jak menu, posty i zrzuty ekranu
@@ -37,7 +47,7 @@ INTERFEJS W 42 JĘZYKACH
 Popup i wszystko, co Snap Translate pokazuje na stronie, jest we wszystkich 42 językach, na które tłumaczy, także po czesku, angielsku i wietnamsku. Dopasowuje się do przeglądarki albo wybierz język w "Język i wygląd". Ciemny lub jasny wygląd albo jak w przeglądarce.
 
 PRYWATNOŚĆ
-Nic nie opuszcza twojej przeglądarki, dopóki nie poprosisz o tłumaczenie. Z Szybkim obraz zostaje na twoim komputerze, a do Tłumacza Google trafia tylko znaleziony w nim tekst. Z tłumaczem AI do tego dostawcy trafia zrzut tylko wybranego obszaru, z twoim kluczem API. Klucze są zapisane tylko na tym urządzeniu. Bez analityki, bez kont. Rozszerzenie działa tylko w karcie, w której zaczynasz tłumaczenie, nigdy na wszystkich stronach. Jeśli napiszesz do mnie przez "Problem czy pomysł?", wiadomość trafi do mnie e-mailem, a nic nie zostanie wysłane, dopóki nie naciśniesz Wyślij.
+Nic nie opuszcza twojej przeglądarki, dopóki nie poprosisz o tłumaczenie. Z Szybkim obraz zostaje na twoim komputerze, a do Tłumacza Google trafia tylko znaleziony w nim tekst. Z tłumaczem AI do tego dostawcy trafia zrzut tylko wybranego obszaru, z twoim kluczem API. Prawdziwy tekst na stronie, w wybranym obszarze albo na całej stronie, gdy ją tłumaczysz, trafia jako tekst do wybranego tłumacza; z tłumaczem AI i włączonym "Najpierw szybki szkic" cała strona trafia też do Tłumacza Google na szybki szkic. Klucze są zapisane tylko na tym urządzeniu. Bez analityki, bez kont. Rozszerzenie działa tylko w karcie, w której zaczynasz tłumaczenie, nigdy na wszystkich stronach. Jeśli napiszesz do mnie przez "Problem czy pomysł?", wiadomość trafi do mnie e-mailem, a nic nie zostanie wysłane, dopóki nie naciśniesz Wyślij. Jeśli usuniesz rozszerzenie, krótka strona zapyta dlaczego; jako odpowiedzi może zaproponować kilka ostatnich stron, na których był tłumaczony obraz, a nic nie zostanie wysłane, dopóki nie naciśniesz Wyślij.
 
 PROBLEM CZY POMYSŁ?
 Kliknij "Problem czy pomysł?" na dole popupu i napisz do mnie. Czytam każdą wiadomość.

@@ -1,9 +1,11 @@
-Terjemah teks dalam gambar tepat di tempatnya pada halaman.
+Terjemah teks dalam gambar, atau seluruh halaman, tepat di tempatnya.
 
 Tiada lagi tangkap layar, simpan, muat naik ke AI, baca dan kembali semula. Klik kanan pada gambar atau seret di mana-mana bahagian halaman, dan Snap Translate memadam teks asal daripada gambar lalu meletakkan terjemahan di tempatnya, dengan warna, saiz dan ketebalan yang sama. Gambar itu dibaca seolah-olah dibuat dalam bahasa anda.
 
 ★ SOROTAN
 ★ Klik kanan pada gambar dan pilih "Terjemah gambar", atau seret di mana-mana bahagian halaman
+★ Baharu: terjemah seluruh halaman dengan satu klik, dan AI menambah baik draf pantas Google semasa anda membaca
+★ Teks sebenar pada halaman diterjemah dalam halaman itu sendiri, jadi susun atur, pautan dan perkataan tebalnya kekal
 ★ Terjemahan terus masuk ke dalam gambar, di tempat teks asal
 ★ Lebih suka senarai? Lihat setiap baris di sebelah gambar dan klik untuk menyalinnya
 ★ Menterjemah ke 42 bahasa
@@ -20,10 +22,18 @@ DUA CARA UNTUK BERMULA
 • Esc membatalkan; pintasan lain boleh ditetapkan dalam tetapan pintasan Chrome
 
 PADA GAMBAR ATAU DALAM SENARAI
+• Butang, tajuk dan perenggan dalam kawasan itu diterjemah sebagai teks sebenar, bukan dicat di atasnya: terjemahan yang lebih panjang turun ke baris baharu secara semula jadi, dan perkataan tebal serta pautan mengekalkan gayanya
 • Pada gambar (lalai): teks asal dipadam daripada gambar dan terjemahan diletakkan di tempatnya, dengan warna, saiz, ketebalan dan penjajaran yang diukur daripada gambar. Semuanya berlaku dalam komputer anda dan tiada kos
 • Terjemahan yang terlalu panjang untuk tempatnya mendapat gelembung kecil di sebelah, dengan garisan ke teks asal
 • Senarai: setiap teks bersama terjemahannya, dalam kad di sebelah gambar. Klik satu baris untuk menyalinnya, atau salin semuanya sekali gus
 • Nama, harga dan teks yang sudah dalam bahasa anda kekal seperti asal
+
+SELURUH HALAMAN
+• Klik "Terjemah halaman ini" dalam popup, atau klik kanan pada halaman dan pilihnya di situ
+• Teks halaman itu sendiri diganti tepat di tempatnya: apa yang anda lihat dahulu, selebihnya di latar belakang
+• Bar di bahagian bawah menunjukkan kemajuan, dengan "Tunjukkan asal" untuk kembali pada bila-bila masa
+• Dengan penterjemah AI, Google Terjemah membuat draf halaman dalam sekelip mata dan AI kemudian menambah baiknya baris demi baris. Lebih suka menunggu AI sahaja? Matikan "Draf pantas dahulu"
+• Teks yang ditambah oleh halaman kemudian, semasa anda menatal atau mengklik, diterjemah sebaik sahaja ia muncul
 
 PILIH PENTERJEMAH ANDA
 • Pantas (lalai): percuma, tanpa kunci. Membaca teks bahasa Vietnam dan Inggeris dalam komputer anda, kemudian Google Terjemah menterjemahkannya. Paling sesuai untuk teks yang jelas seperti menu, siaran dan tangkap layar
@@ -37,7 +47,7 @@ ANTARA MUKA DALAM 42 BAHASA
 Popup dan semua yang dipaparkan Snap Translate pada halaman tersedia dalam kesemua 42 bahasa yang boleh diterjemah, termasuk bahasa Czech, Inggeris dan Vietnam. Ia mengikut pelayar anda, atau pilih dalam "Bahasa dan rupa". Rupa gelap atau cerah, atau sama seperti pelayar.
 
 PRIVASI
-Tiada apa-apa yang keluar dari pelayar anda sehingga anda meminta terjemahan. Dengan Pantas, gambar kekal dalam komputer anda dan hanya teks yang ditemui di dalamnya dihantar ke Google Terjemah. Dengan penterjemah AI, tangkap layar kawasan yang anda pilih sahaja dihantar kepada pembekal itu, bersama kunci API anda. Kunci disimpan pada peranti ini sahaja. Tiada analitik, tiada akaun. Sambungan hanya berjalan dalam tab tempat anda memulakan terjemahan, tidak sekali-kali pada semua laman. Jika anda menulis kepada saya melalui "Masalah atau idea?", mesej anda sampai kepada saya melalui e-mel, dan tiada apa-apa dihantar sehingga anda menekan Hantar.
+Tiada apa-apa yang keluar dari pelayar anda sehingga anda meminta terjemahan. Dengan Pantas, gambar kekal dalam komputer anda dan hanya teks yang ditemui di dalamnya dihantar ke Google Terjemah. Dengan penterjemah AI, tangkap layar kawasan yang anda pilih sahaja dihantar kepada pembekal itu, bersama kunci API anda. Teks yang merupakan teks sebenar pada halaman, dalam kawasan yang anda pilih atau seluruh halaman apabila anda menterjemahnya, dihantar sebagai teks kepada penterjemah yang anda pilih; dengan penterjemah AI dan "Draf pantas dahulu" dihidupkan, seluruh halaman juga dihantar ke Google Terjemah untuk draf pantas. Kunci disimpan pada peranti ini sahaja. Tiada analitik, tiada akaun. Sambungan hanya berjalan dalam tab tempat anda memulakan terjemahan, tidak sekali-kali pada semua laman. Jika anda menulis kepada saya melalui "Masalah atau idea?", mesej anda sampai kepada saya melalui e-mel, dan tiada apa-apa dihantar sehingga anda menekan Hantar. Jika anda membuang sambungan, satu halaman ringkas bertanya sebabnya; ia boleh menawarkan beberapa laman web terakhir tempat anda menterjemah gambar sebagai jawapan, dan tiada apa-apa dihantar sehingga anda menekan Hantar.
 
 MASALAH ATAU IDEA?
 Klik "Masalah atau idea?" di bahagian bawah popup dan tulis kepada saya. Saya membaca setiap mesej.

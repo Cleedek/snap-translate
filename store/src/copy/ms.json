@@ -16,6 +16,9 @@
   "k5": "Pilih penterjemah anda",
   "h5": "Percuma dari awal. <em>Lebih bijak dengan AI.</em>",
   "s5": "Pantas tidak perlukan kunci: gambar dibaca pada komputer anda dan Google Terjemah menterjemah teksnya. Gemini, Claude atau model tempatan juga membaca meme, tulisan tangan dan apa-apa bahasa.",
+  "k6": "Seluruh halaman",
+  "h6": "Seluruh halaman, <em>dalam bahasa anda.</em>",
+  "s6": "Pilih <q>Terjemah halaman ini</q> dalam popup atau menu klik kanan. Google menterjemahkannya dalam sekelip mata, dan dengan AI hasilnya kemudian lebih baik lagi.",
   "promises": [
     [
       "Percuma, tanpa iklan",

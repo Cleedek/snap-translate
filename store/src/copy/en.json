@@ -16,6 +16,9 @@
   "k5": "Pick your translator",
   "h5": "Free to start. <em>Smarter with AI.</em>",
   "s5": "Quick needs no key: it reads the picture on your computer and Google Translate translates the text. Gemini, Claude or a local model read memes, handwriting and any language.",
+  "k6": "The whole page",
+  "h6": "Whole pages, <em>in your language.</em>",
+  "s6": "Pick <q>Translate this page</q> in the popup or the right-click menu. Google translates it in a moment, and with AI it then gets even better.",
   "promises": [
     ["Free, no ads", "No account needed"],
     ["Your picture stays here", "Quick sends only the text"],

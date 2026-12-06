@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Prekladá text v obrázkoch priamo na stránke: kliknite pravým tlačidlom na obrázok alebo potiahnite cez ktorúkoľvek časť stránky."
+    "message": "Prekladá text v obrázkoch na mieste alebo celú stránku jedným kliknutím. Kliknite pravým na obrázok alebo potiahnite cez stránku."
   },
   "cmdSelect": {
     "message": "Vybrať oblasť na preklad"

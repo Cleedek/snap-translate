@@ -99,9 +99,28 @@
       tx('promises').forEach(([a, b], i) => row.append(el('div', 'promise', `<svg width="24" height="24" viewBox="0 0 24 24">${icons[i]}</svg><span>${a}<small>${b}</small></span>`)));
     }
 
+    // ---------- 6: the whole page ----------
+    // A Vietnamese article (article.html) translated by the real page script, as after
+    // "Translate this page": the page's own text replaced, the bar at the bottom.
+    async function shot6() {
+      textBlock(6, 'text-left', 'top:236px');
+      const box = put(el('div', 'browser', null, 'left:540px;top:70px;width:700px;height:660px'));
+      box.append(el('div', 'browser-bar', `<span class="dots"><i></i><i></i><i></i></span><span class="url">saigoneats.example/sushi-saigon</span><img class="ext-icon" src="../../icons/icon128.png" alt="">`));
+      const frame = el('iframe', 'page-frame', null, 'height:620px');
+      frame.src = `article.html?lang=${lang}`;
+      box.append(frame);
+      await new Promise((r) => { frame.onload = r; });
+      await frame.contentWindow.translatePage();
+    }
+
+    // The five store screenshots, in their order: the right-click menu (2) made way for the whole page (6).
+    // ?scene=N renders any of them on its own.
+    const ORDER = [shot1, shot6, shot3, shot4, shot5];
+    const SCENES = { 1: shot1, 2: shot2, 3: shot3, 4: shot4, 5: shot5, 6: shot6 };
+
     (async () => {
       await Promise.all([loadCopy(), fontsLoaded(lang), StorePictures.load()]);
-      await [shot1, shot2, shot3, shot4, shot5][shot - 1]();
+      await (params.get('scene') ? SCENES[params.get('scene')] : ORDER[shot - 1])();
       await document.fonts.ready;
       await wait(300);
       window.shotReady = true;

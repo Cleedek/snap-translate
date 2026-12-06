@@ -16,6 +16,9 @@
   "k5": "Válassz fordítót",
   "h5": "Azonnal ingyen. <em>Okosabban MI-vel.</em>",
   "s5": "A Gyors nem kér kulcsot: a gépeden olvassa be a képet, a szöveget a Google Fordító fordítja. A Gemini, a Claude vagy egy helyi modell mémeket, kézírást és bármilyen nyelvet is elolvas.",
+  "k6": "Az egész oldal",
+  "h6": "Teljes oldalak <em>a saját nyelveden.</em>",
+  "s6": "Kattints erre a felugró ablakban vagy a jobb gombos menüben: <q>Az oldal lefordítása</q>. A Google egy pillanat alatt lefordítja, MI-vel pedig utána még jobb lesz.",
   "promises": [
     [
       "Ingyenes, reklám nélkül",

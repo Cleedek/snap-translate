@@ -16,6 +16,9 @@
   "k5": "Vælg din oversætter",
   "h5": "Gratis fra start. <em>Klogere med AI.</em>",
   "s5": "Hurtig kræver ingen nøgle: billedet læses på din computer, og Google Oversæt oversætter teksten. Gemini, Claude eller en lokal model læser også memes, håndskrift og alle sprog.",
+  "k6": "Hele siden",
+  "h6": "Hele sider <em>på dit sprog.</em>",
+  "s6": "Vælg <q>Oversæt denne side</q> i popuppen eller i højreklikmenuen. Google oversætter den på et øjeblik, og med AI bliver den derefter endnu bedre.",
   "promises": [
     [
       "Gratis, ingen reklamer",

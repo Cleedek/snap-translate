@@ -16,6 +16,9 @@
   "k5": "Izberi prevajalnik",
   "h5": "Takoj brezplačno. <em>Pametneje z AI.</em>",
   "s5": "Hitro ne potrebuje ključa: sliko prebere na tvojem računalniku, besedilo pa prevede Google Prevajalnik. Gemini, Claude ali lokalni model preberejo meme, rokopis in kateri koli jezik.",
+  "k6": "Vsa stran",
+  "h6": "Cele strani <em>v tvojem jeziku.</em>",
+  "s6": "V pojavnem oknu ali meniju desnega klika izberi <q>Prevedi to stran</q>. Google jo prevede v trenutku, z umetno inteligenco pa je prevod nato še boljši.",
   "promises": [
     [
       "Brezplačno, brez oglasov",

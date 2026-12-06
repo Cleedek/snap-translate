@@ -1,9 +1,11 @@
-Isalin ang teksto sa mga larawan mismo kung nasaan sila sa page.
+Isalin ang teksto sa mga larawan, o ang buong page, mismo kung nasaan ito.
 
 Wala nang screenshot, save, upload sa AI, basa, at balik. I-right-click ang isang larawan o i-drag sa anumang bahagi ng page, at buburahin ng Snap Translate ang orihinal na teksto sa larawan at ilalagay ang salin sa puwesto nito, sa parehong kulay, laki, at kapal. Mababasa ang larawan na parang ginawa ito sa wika mo.
 
 ★ MGA TAMPOK
 ★ I-right-click ang isang larawan at piliin ang "Isalin ang larawan", o i-drag sa anumang bahagi ng page
+★ Bago: isalin ang buong page sa isang click, at pinapaganda ng AI ang mabilis na draft ng Google habang nagbabasa ka
+★ Ang totoong teksto sa page ay isinasalin sa mismong page, kaya nananatili ang layout, mga link, at mga bold na salita nito
 ★ Diretso sa larawan ang salin, kung saan naroon ang orihinal na teksto
 ★ Mas gusto ng listahan? Makita ang bawat linya sa tabi ng larawan at i-click para kopyahin
 ★ Nagsasalin sa 42 wika
@@ -20,10 +22,18 @@ DALAWANG PARAAN PARA MAGSIMULA
 • Kinakansela ng Esc; maitatakda ang ibang shortcut sa mga setting ng shortcut ng Chrome
 
 SA LARAWAN O SA LISTAHAN
+• Ang mga button, heading, at talata sa loob ng lugar ay isinasalin bilang totoong teksto, hindi pinipinturahan sa ibabaw: natural na lumilipat sa susunod na linya ang mas mahahabang salin, at nananatili ang istilo ng mga bold na salita at link
 • Sa larawan (default): binubura ang orihinal na teksto sa larawan at inilalagay ang salin sa puwesto nito, na may kulay, laki, kapal, at alignment na sinukat mula sa larawan. Lahat ng ito ay nangyayari sa computer mo at walang bayad
 • Ang salin na masyadong mahaba para sa puwesto nito ay nagkakaroon na lang ng maliit na bubble sa tabi, na may linya papunta sa orihinal
 • Listahan: bawat teksto kasama ang salin nito, sa isang card sa tabi ng larawan. I-click ang isang linya para kopyahin ito, o kopyahin lahat nang sabay
 • Nananatili ang mga pangalan, presyo, at tekstong nasa wika mo na
+
+ANG BUONG PAGE
+• I-click ang "Isalin ang page na ito" sa popup, o i-right-click ang page at piliin ito roon
+• Pinapalitan ang sariling teksto ng page mismo kung nasaan ito: una ang nakikita mo, ang iba sa background
+• May bar sa ibaba na nagpapakita ng progreso, na may "Ipakita ang orihinal" para bumalik anumang oras
+• Sa isang AI na tagasalin, gumagawa agad ang Google Translate ng draft ng page at saka ito pinapaganda ng AI linya por linya. Mas gusto mong hintayin na lang ang AI? I-off ang "Mabilis na draft muna"
+• Ang tekstong idinadagdag ng page mamaya, habang nag-i-scroll o nagki-click ka, ay isinasalin agad paglabas nito
 
 PUMILI NG TAGASALIN
 • Mabilis (default): libre, walang key. Binabasa ang tekstong Vietnamese at English sa computer mo, saka isinasalin ng Google Translate. Pinakamahusay sa malinaw na teksto gaya ng mga menu, post, at screenshot
@@ -37,7 +47,7 @@ INTERFACE SA 42 WIKA
 Ang popup at lahat ng ipinapakita ng Snap Translate sa page ay nasa lahat ng 42 wikang maisasalin nito, kasama ang Czech, English at Vietnamese. Sumusunod ito sa browser mo, o pumili sa "Wika at hitsura". Madilim o maliwanag na hitsura, o katulad ng browser.
 
 PRIVACY
-Walang lumalabas sa browser mo hangga't hindi ka humihingi ng salin. Sa Mabilis, nasa computer mo lang ang larawan at ang tekstong nakita rito lang ang napupunta sa Google Translate. Sa isang AI na tagasalin, screenshot lang ng lugar na pinili mo ang napupunta sa provider na iyon, kasama ang API key mo. Sa device na ito lang naka-save ang mga key. Walang analytics, walang account. Tumatakbo lang ang extension sa tab kung saan mo sinimulan ang salin, hindi kailanman sa lahat ng site. Kung susulat ka sa akin sa "Problema o ideya?", aabot sa akin ang mensahe mo sa email, at walang maipapadala hangga't hindi mo pinipindot ang Ipadala.
+Walang lumalabas sa browser mo hangga't hindi ka humihingi ng salin. Sa Mabilis, nasa computer mo lang ang larawan at ang tekstong nakita rito lang ang napupunta sa Google Translate. Sa isang AI na tagasalin, screenshot lang ng lugar na pinili mo ang napupunta sa provider na iyon, kasama ang API key mo. Ang totoong teksto sa page, sa lugar na pinili mo o sa buong page kapag isinalin mo ito, ay napupunta bilang teksto sa tagasaling pinili mo; sa isang AI na tagasalin na naka-on ang "Mabilis na draft muna", napupunta rin ang buong page sa Google Translate para sa mabilis na draft. Sa device na ito lang naka-save ang mga key. Walang analytics, walang account. Tumatakbo lang ang extension sa tab kung saan mo sinimulan ang salin, hindi kailanman sa lahat ng site. Kung susulat ka sa akin sa "Problema o ideya?", aabot sa akin ang mensahe mo sa email, at walang maipapadala hangga't hindi mo pinipindot ang Ipadala. Kung aalisin mo ang extension, magtatanong ang isang maikling page kung bakit; maaari nitong ialok bilang mga sagot ang huling ilang website kung saan ka nagsalin ng larawan, at walang maipapadala hangga't hindi mo pinipindot ang Ipadala.
 
 PROBLEMA O IDEYA?
 I-click ang "Problema o ideya?" sa ibaba ng popup at sumulat sa akin. Binabasa ko ang bawat mensahe.

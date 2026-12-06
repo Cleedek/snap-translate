@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" class="welcome">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to Snap Translate</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="welcome.css">
+  <script src="lib/theme.js"></script>
+</head>
+<body>
+  <!-- Opened once, right after the extension is installed (background.js). Three steps: the language
+       to translate into, a practice picture, pinning the icon. The pin step is left out when it's pinned. -->
+  <header class="w-head">
+    <img src="icons/icon128.png" width="44" height="44" alt="">
+    <div>
+      <h1>Welcome to Snap Translate</h1>
+      <p class="muted">Three short steps, and you can translate text in any picture.</p>
+    </div>
+  </header>
+
+  <div id="progress" class="w-progress" aria-hidden="true"></div>
+
+  <!-- 1. Language -->
+  <div id="stepLang" class="w-step" hidden>
+    <h2 class="w-title">Which language should I translate into?</h2>
+    <label class="w-search">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <input id="search" type="search" placeholder="Search languages" aria-label="Search languages" autocomplete="off" spellcheck="false">
+    </label>
+    <p id="suggestLabel" class="w-group">Suggested from your browser</p>
+    <div id="suggested" class="w-langs" role="radiogroup" aria-labelledby="suggestLabel"></div>
+    <button id="showAll" class="ghost w-more">Show all languages</button>
+    <div id="allLangs" class="w-langs" role="radiogroup" aria-label="Show all languages" hidden></div>
+    <div id="results" class="w-langs" role="radiogroup" aria-label="Search languages" hidden></div>
+    <p id="noMatch" class="muted w-empty" hidden></p>
+    <div class="w-actions">
+      <button id="langNext" class="primary">Continue</button>
+      <span class="hint">You can change it any time in the extension’s settings.</span>
+    </div>
+  </div>
+
+  <!-- 2. Practice picture (the page itself has the page script, so the right-click menu works here) -->
+  <div id="stepTry" class="w-step" hidden>
+    <h2 class="w-title">Try it on this picture</h2>
+    <p>Right-click the picture and choose "Translate picture".</p>
+    <figure class="w-practice">
+      <img id="practice" width="420" height="420" alt="A sushi restaurant poster with text in another language">
+    </figure>
+    <p id="tryKeys" class="hint w-keys"></p>
+    <p id="tryDone" class="w-done" role="status" hidden>
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3.2 3.2L13 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>It works. The same goes for pictures on any website.</span>
+    </p>
+    <div class="w-actions">
+      <button id="tryNext" class="ghost">Skip</button>
+    </div>
+  </div>
+
+  <!-- 3. Pin the icon -->
+  <div id="stepPin" class="w-step" hidden>
+    <h2 class="w-title">Pin the icon to the toolbar</h2>
+    <p id="pinHow" class="w-pin-how"></p>
+    <p id="pinDone" class="w-done" role="status" hidden>
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3.2 3.2L13 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Pinned. Snap Translate is now next to the address bar.</span>
+    </p>
+    <div class="w-actions">
+      <button id="pinNext" class="primary">Done</button>
+    </div>
+  </div>
+
+  <script src="lib/i18n.js"></script>
+  <script src="lib/settings.js"></script>
+  <!-- The page script, as background.js adds it to web pages, for the practice picture. -->
+  <script src="lib/pixels.js"></script>
+  <script src="lib/typeset.js"></script>
+  <script src="overlay.js"></script>
+  <script src="welcome.js"></script>
+</body>
+</html>

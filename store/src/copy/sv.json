@@ -16,6 +16,9 @@
   "k5": "Välj översättare",
   "h5": "Gratis direkt. <em>Smartare med AI.</em>",
   "s5": "Snabb behöver ingen nyckel: bilden läses på din dator och Google Översätt översätter texten. Gemini, Claude eller en lokal modell läser också memes, handskrift och alla språk.",
+  "k6": "Hela sidan",
+  "h6": "Hela sidor <em>på ditt språk.</em>",
+  "s6": "Välj <q>Översätt den här sidan</q> i popupen eller i högerklicksmenyn. Google översätter den på ett ögonblick, och med AI blir den sedan ännu bättre.",
   "promises": [
     [
       "Gratis, ingen reklam",

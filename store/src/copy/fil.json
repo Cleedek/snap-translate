@@ -16,6 +16,9 @@
   "k5": "Pumili ng tagasalin",
   "h5": "Libre agad. <em>Mas matalino gamit ang AI.</em>",
   "s5": "Hindi kailangan ng key ang Mabilis: binabasa nito ang larawan sa computer mo at isinasalin ng Google Translate ang teksto. Nababasa rin ng Gemini, Claude, o isang lokal na model ang mga meme, sulat-kamay, at anumang wika.",
+  "k6": "Ang buong page",
+  "h6": "Buong page, <em>sa wika mo.</em>",
+  "s6": "Piliin ang <q>Isalin ang page na ito</q> sa popup o sa right-click menu. Isasalin ito ng Google sa isang iglap, at sa AI ay mas gaganda pa ito pagkatapos.",
   "promises": [
     [
       "Libre, walang ads",

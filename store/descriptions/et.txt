@@ -1,9 +1,11 @@
-Tõlgib piltidel oleva teksti otse seal, kus see lehel on.
+Tõlgib piltidel oleva teksti või terve lehe otse seal, kus see on.
 
 Aitab "ekraanipilt, salvesta, laadi tehisarule üles, loe, tule tagasi" ringist. Paremklõpsa pildil või lohista üle mis tahes lehe osa ning Snap Translate kustutab pildilt algse teksti ja paneb selle asemele tõlke, sama värvi, suuruse ja paksusega. See loeb nii, nagu oleks pilt tehtud sinu keeles.
 
 ★ PEAMINE
 ★ Paremklõpsa pildil ja vali "Tõlgi pilt" või lohista üle mis tahes lehe osa
+★ Uus: tõlgi terve leht ühe klõpsuga ja tehisaru teeb Google'i kiire mustandi lugemise ajal paremaks
+★ Päris tekst lehel tõlgitakse lehes endas, nii et see säilitab oma paigutuse, lingid ja paksus kirjas sõnad
 ★ Tõlge läheb otse pildile, sinna, kus oli algne tekst
 ★ Eelistad loendit? Iga rida pildi kõrval, klõpsa real, et see kopeerida
 ★ Tõlgib 42 keelde
@@ -20,10 +22,18 @@ KAKS VIISI ALUSTAMISEKS
 • Esc tühistab; teise kiirklahvi saab määrata Chrome'i kiirklahvide seadetes
 
 PILDIL VÕI LOENDINA
+• Alas olevad nupud, pealkirjad ja lõigud tõlgitakse päris tekstina, mitte üle maalides: pikemad tõlked murduvad loomulikult uuele reale ning paksus kirjas sõnad ja lingid säilitavad oma stiili
 • Pildil (vaikimisi): algne tekst kustutatakse pildilt ja selle asemele pannakse tõlge, pildilt mõõdetud värvi, suuruse, paksuse ja joondusega. Kõik see toimub sinu arvutis ega maksa midagi
 • Tõlge, mis on oma kohale liiga pikk, saab selle kõrvale väikese mulli joonega originaalini
 • Loend: iga tekst koos tõlkega kaardil pildi kõrval. Klõpsa real, et see kopeerida, või kopeeri kõik korraga
 • Nimed, hinnad ja juba sinu keeles olev tekst jäävad samaks
+
+TERVE LEHT
+• Klõpsa hüpikaknas "Tõlgi see leht" või paremklõpsa lehel ja vali see sealt
+• Lehe enda tekst asendatakse otse seal, kus see on: esmalt see, mida näed, ülejäänu taustal
+• Riba all näitab edenemist ja "Näita originaali" abil saad igal ajal tagasi lülituda
+• Tehisaru-tõlkijaga teeb Google Tõlge hetkega lehest mustandi ja tehisaru parandab seda siis rida realt. Eelistad oodata ainult tehisaru? Lülita "Kõigepealt kiire mustand" välja
+• Tekst, mille leht hiljem lisab, kui kerid või klõpsad, tõlgitakse kohe, kui see ilmub
 
 VALI TÕLKIJA
 • Kiire (vaikimisi): tasuta, võtit pole vaja. Loeb vietnami- ja ingliskeelset teksti sinu arvutis, seejärel tõlgib Google Tõlge selle. Sobib kõige paremini puhtale tekstile, nagu menüüd, postitused ja ekraanipildid
@@ -37,7 +47,7 @@ LIIDES 42 KEELES
 Hüpikaken ja kõik, mida Snap Translate lehel näitab, on olemas kõigis 42 keeles, millesse see tõlgib, sealhulgas tšehhi, inglise ja vietnami keeles. See järgib sinu brauserit või vali keel jaotises "Keel ja välimus". Tume või hele välimus või sama mis brauseris.
 
 PRIVAATSUS
-Midagi ei lahku su brauserist enne, kui palud tõlget. Kiire puhul jääb pilt sinu arvutisse ja Google Tõlkesse läheb ainult sealt leitud tekst. Tehisaru-tõlkijaga läheb sellele teenusepakkujale ainult sinu valitud ala ekraanipilt koos sinu API-võtmega. Võtmeid hoitakse ainult selles seadmes. Analüütikat ega kontosid pole. Laiendus töötab ainult vahelehel, kus alustad tõlget, mitte kunagi kõigil saitidel. Kui kirjutad mulle "Probleem või idee?" kaudu, jõuab sõnum minuni e-postiga ja midagi ei saadeta enne, kui vajutad "Saada".
+Midagi ei lahku su brauserist enne, kui palud tõlget. Kiire puhul jääb pilt sinu arvutisse ja Google Tõlkesse läheb ainult sealt leitud tekst. Tehisaru-tõlkijaga läheb sellele teenusepakkujale ainult sinu valitud ala ekraanipilt koos sinu API-võtmega. Lehe päris tekst, sinu valitud alas või terve leht, kui selle tõlgid, läheb tekstina sinu valitud tõlkijale; tehisaru-tõlkija ja sisse lülitatud "Kõigepealt kiire mustand" korral läheb terve leht kiire mustandi jaoks ka Google Tõlkesse. Võtmeid hoitakse ainult selles seadmes. Analüütikat ega kontosid pole. Laiendus töötab ainult vahelehel, kus alustad tõlget, mitte kunagi kõigil saitidel. Kui kirjutad mulle "Probleem või idee?" kaudu, jõuab sõnum minuni e-postiga ja midagi ei saadeta enne, kui vajutad "Saada". Kui laienduse eemaldad, küsib lühike leht, miks; see võib vastusteks pakkuda viimaseid veebisaite, kus sa pilti tõlkisid, ja midagi ei saadeta enne, kui vajutad "Saada".
 
 PROBLEEM VÕI IDEE?
 Klõpsa hüpikakna allosas "Probleem või idee?" ja kirjuta mulle. Loen iga sõnumit.

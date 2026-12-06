@@ -1,9 +1,11 @@
-Oversæt teksten i billeder lige der, hvor de står på siden.
+Oversæt teksten i billeder, eller hele siden, lige der, hvor den står.
 
 Slut med skærmbillede, gem, upload til en AI, læs og gå tilbage. Højreklik på et billede, eller træk hen over en hvilken som helst del af siden, så fjerner Snap Translate den oprindelige tekst fra billedet og sætter oversættelsen på dens plads, i samme farve, størrelse og tykkelse. Billedet læses, som om det var lavet på dit sprog.
 
 ★ HØJDEPUNKTERNE
 ★ Højreklik på et billede og vælg "Oversæt billede", eller træk hen over en hvilken som helst del af siden
+★ Nyt: oversæt en hel side med ét klik, og AI gør Googles hurtige udkast bedre, mens du læser
+★ Rigtig tekst på siden oversættes i selve siden, så den beholder sit layout, sine links og fede ord
 ★ Oversættelsen havner direkte på billedet, hvor den oprindelige tekst stod
 ★ Hellere en liste? Se hver linje ved siden af billedet, og klik for at kopiere den
 ★ Oversætter til 42 sprog
@@ -20,10 +22,18 @@ TO MÅDER AT STARTE PÅ
 • Esc annullerer; en anden genvej indstiller du i Chromes indstillinger for tastaturgenveje
 
 PÅ BILLEDET ELLER I EN LISTE
+• Knapper, overskrifter og afsnit inden for området oversættes som rigtig tekst, ikke malet ovenpå: længere oversættelser ombrydes naturligt, og fede ord og links beholder deres stil
 • På billedet (standard): den oprindelige tekst fjernes fra billedet, og oversættelsen sættes på dens plads, med farve, størrelse, tykkelse og justering målt fra billedet. Det hele sker på din computer og koster intet
 • En oversættelse, der er for lang til sin plads, får i stedet en lille taleboble ved siden af, med en streg til originalen
 • Liste: hver tekst med sin oversættelse på et kort ved siden af billedet. Klik på en linje for at kopiere den, eller kopiér dem alle på én gang
 • Navne, priser og tekst, der allerede er på dit sprog, forbliver, som de er
+
+HELE SIDEN
+• Klik på "Oversæt denne side" i popuppen, eller højreklik på siden og vælg det der
+• Sidens egen tekst erstattes lige der, hvor den står: det, du ser, først, resten i baggrunden
+• En bjælke nederst viser fremskridtet, med "Vis original" til at skifte tilbage når som helst
+• Med en AI-oversætter laver Google Oversæt et udkast af siden på et øjeblik, og AI'en forbedrer det derefter linje for linje. Vil du hellere vente på AI'en alene? Slå "Hurtigt udkast først" fra
+• Tekst, som siden tilføjer senere, når du scroller eller klikker, oversættes, så snart den dukker op
 
 VÆLG DIN OVERSÆTTER
 • Hurtig (standard): gratis, ingen nøgle. Læser vietnamesisk og engelsk tekst på din computer, og så oversætter Google Oversæt den. Virker bedst på tydelig tekst som menuer, opslag og skærmbilleder
@@ -37,7 +47,7 @@ BRUGERFLADE PÅ 42 SPROG
 Popuppen og alt, hvad Snap Translate viser på siden, findes på alle 42 sprog, det oversætter til, også tjekkisk, engelsk og vietnamesisk. Det følger din browser, eller vælg under "Sprog og udseende". Mørkt eller lyst udseende, eller det samme som browseren.
 
 PRIVATLIV
-Intet forlader din browser, før du beder om en oversættelse. Med Hurtig bliver billedet på din computer, og kun den tekst, der findes i det, sendes til Google Oversæt. Med en AI-oversætter sendes et skærmbillede af kun det valgte område til den udbyder, med din API-nøgle. Nøgler gemmes kun på denne enhed. Ingen analyse, ingen konti. Udvidelsen kører kun i den fane, hvor du starter en oversættelse, aldrig på alle websteder. Hvis du skriver til mig via "Problem eller idé?", når beskeden mig på e-mail, og intet sendes, før du trykker på Send.
+Intet forlader din browser, før du beder om en oversættelse. Med Hurtig bliver billedet på din computer, og kun den tekst, der findes i det, sendes til Google Oversæt. Med en AI-oversætter sendes et skærmbillede af kun det valgte område til den udbyder, med din API-nøgle. Tekst, der er rigtig tekst på siden, i det valgte område eller hele siden, når du oversætter den, sendes som tekst til den oversætter, du har valgt; med en AI-oversætter og "Hurtigt udkast først" slået til sendes en hel side også til Google Oversæt til det hurtige udkast. Nøgler gemmes kun på denne enhed. Ingen analyse, ingen konti. Udvidelsen kører kun i den fane, hvor du starter en oversættelse, aldrig på alle websteder. Hvis du skriver til mig via "Problem eller idé?", når beskeden mig på e-mail, og intet sendes, før du trykker på Send. Hvis du fjerner udvidelsen, spørger en kort side hvorfor; den kan foreslå de seneste websteder, hvor du har oversat et billede, som svar, og intet sendes, før du trykker på Send.
 
 PROBLEM ELLER IDÉ?
 Klik på "Problem eller idé?" nederst i popuppen, og skriv til mig. Jeg læser hver besked.

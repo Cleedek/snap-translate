@@ -1,9 +1,11 @@
-Išverčia tekstą paveikslėliuose tiesiai ten, kur jis yra puslapyje.
+Išverčia tekstą paveikslėliuose arba visą puslapį tiesiai ten, kur jis yra.
 
 Užteks "ekrano kopija, išsaugoti, įkelti į DI, perskaityti, grįžti". Spustelėk paveikslėlį dešiniuoju pelės mygtuku arba pažymėk pele bet kurią puslapio dalį, ir Snap Translate ištrins originalų tekstą iš paveikslėlio bei įrašys vertimą jo vietoje, ta pačia spalva, dydžiu ir storiu. Skaitosi taip, lyg paveikslėlis būtų sukurtas tavo kalba.
 
 ★ SVARBIAUSIA
 ★ Dešiniuoju pelės mygtuku spustelėk paveikslėlį ir pasirink "Išversti paveikslėlį" arba pažymėk pele bet kurią puslapio dalį
+★ Nauja: išversk visą puslapį vienu spustelėjimu, o DI pagerina greitą Google juodraštį, kol skaitai
+★ Tikras puslapio tekstas verčiamas pačiame puslapyje, todėl išlaiko išdėstymą, nuorodas ir paryškintus žodžius
 ★ Vertimas atsiduria tiesiai paveikslėlyje, ten, kur buvo originalus tekstas
 ★ Patogiau sąrašu? Kiekviena eilutė šalia paveikslėlio, spustelėk ją ir nukopijuosi
 ★ Verčia į 42 kalbas
@@ -20,10 +22,18 @@ DU BŪDAI PRADĖTI
 • Esc atšaukia; kitą spartųjį klavišą galima nustatyti Chrome sparčiųjų klavišų nustatymuose
 
 PAVEIKSLĖLYJE ARBA SĄRAŠE
+• Mygtukai, antraštės ir pastraipos srityje verčiami kaip tikras tekstas, o ne užpiešiami: ilgesni vertimai natūraliai keliami į kitą eilutę, o paryškinti žodžiai ir nuorodos išlaiko savo stilių
 • Paveikslėlyje (numatytasis): originalus tekstas ištrinamas iš paveikslėlio, o jo vietoje įrašomas vertimas, su spalva, dydžiu, storiu ir lygiuote, išmatuotais iš paveikslėlio. Visa tai vyksta tavo kompiuteryje ir nieko nekainuoja
 • Per ilgas savo vietai vertimas gauna mažą burbulą šalia, su linija iki originalo
 • Sąrašas: kiekvienas tekstas su vertimu kortelėje šalia paveikslėlio. Spustelėk eilutę, kad ją nukopijuotum, arba kopijuok visas iš karto
 • Vardai, kainos ir tekstas, kuris jau yra tavo kalba, lieka nepakitę
+
+VISAS PUSLAPIS
+• Spustelėk "Versti šį puslapį" iškylančiajame lange arba spustelėk puslapį dešiniuoju pelės mygtuku ir pasirink tai ten
+• Paties puslapio tekstas pakeičiamas tiesiai ten, kur jis yra: pirmiausia tai, ką matai, likusi dalis fone
+• Juosta apačioje rodo eigą, su "Rodyti originalą", kad bet kada grįžtum atgal
+• Su DI vertėju Google vertėjas per akimirką parengia puslapio juodraštį, o DI tada jį patobulina eilutė po eilutės. Nori palaukti tik DI? Išjunk "Pirmiausia greitas juodraštis"
+• Tekstas, kurį puslapis prideda vėliau, kai slenki ar spusteli, išverčiamas vos tik atsiranda
 
 PASIRINK VERTĖJĄ
 • Greitas (numatytasis): nemokamai, raktas nereikalingas. Vietnamietišką ir anglišką tekstą perskaito tavo kompiuteryje, tada išverčia Google vertėjas. Geriausiai tinka aiškiam tekstui, pvz., meniu, įrašams ir ekrano kopijoms
@@ -37,7 +47,7 @@ SĄSAJA 42 KALBOMIS
 Iškylantysis langas ir viskas, ką Snap Translate rodo puslapyje, yra visomis 42 kalbomis, į kurias jis verčia, įskaitant čekų, anglų ir vietnamiečių. Kalba imama iš naršyklės arba pasirink ją skiltyje "Kalba ir išvaizda". Tamsi ar šviesi išvaizda arba kaip naršyklėje.
 
 PRIVATUMAS
-Niekas neišeina iš tavo naršyklės, kol nepaprašai vertimo. Su Greitas paveikslėlis lieka tavo kompiuteryje, o į Google vertėją siunčiamas tik jame rastas tekstas. Su DI vertėju tam teikėjui siunčiama tik tavo pasirinktos srities ekrano kopija, su tavo API raktu. Raktai saugomi tik šiame įrenginyje. Jokios analitikos, jokių paskyrų. Plėtinys veikia tik tame skirtuke, kuriame pradedi vertimą, niekada visose svetainėse. Jei parašai man per "Problema ar idėja?", žinutė pasiekia mane el. paštu, ir niekas neišsiunčiama, kol nepaspaudi "Siųsti".
+Niekas neišeina iš tavo naršyklės, kol nepaprašai vertimo. Su Greitas paveikslėlis lieka tavo kompiuteryje, o į Google vertėją siunčiamas tik jame rastas tekstas. Su DI vertėju tam teikėjui siunčiama tik tavo pasirinktos srities ekrano kopija, su tavo API raktu. Tikras puslapio tekstas, tavo pasirinktoje srityje arba visame puslapyje, kai jį verti, siunčiamas kaip tekstas tavo pasirinktam vertėjui; su DI vertėju ir įjungtu "Pirmiausia greitas juodraštis" visas puslapis dar siunčiamas ir į Google vertėją greitam juodraščiui. Raktai saugomi tik šiame įrenginyje. Jokios analitikos, jokių paskyrų. Plėtinys veikia tik tame skirtuke, kuriame pradedi vertimą, niekada visose svetainėse. Jei parašai man per "Problema ar idėja?", žinutė pasiekia mane el. paštu, ir niekas neišsiunčiama, kol nepaspaudi "Siųsti". Jei pašalini plėtinį, trumpas puslapis paklausia kodėl; kaip atsakymus jis gali pasiūlyti kelias paskutines svetaines, kuriose vertei paveikslėlį, ir niekas neišsiunčiama, kol nepaspaudi "Siųsti".
 
 PROBLEMA AR IDĖJA?
 Spustelėk "Problema ar idėja?" iškylančiojo lango apačioje ir parašyk man. Perskaitau kiekvieną žinutę.

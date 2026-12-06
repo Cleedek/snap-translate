@@ -16,6 +16,9 @@
   "k5": "Izvēlies tulkotāju",
   "h5": "Bez maksas uzreiz. <em>Gudrāk ar MI.</em>",
   "s5": "Ātrajam nav vajadzīga atslēga: attēlu tas nolasa tavā datorā, bet tekstu pārtulko Google tulkotājs. Gemini, Claude vai lokāls modelis nolasa mēmus, rokrakstu un jebkuru valodu.",
+  "k6": "Visa lapa",
+  "h6": "Veselas lapas <em>tavā valodā.</em>",
+  "s6": "Uznirstošajā logā vai labās pogas izvēlnē izvēlies <q>Tulkot šo lapu</q>. Google to iztulko acumirklī, un ar MI tulkojums pēc tam kļūst vēl labāks.",
   "promises": [
     [
       "Bez maksas, bez reklāmām",

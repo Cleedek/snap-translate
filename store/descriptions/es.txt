@@ -1,9 +1,11 @@
-Traduce el texto de las imágenes justo donde están en la página.
+Traduce el texto de las imágenes, o la página entera, justo donde está.
 
 Se acabó hacer captura, guardar, subir a una IA, leer y volver. Haz clic derecho en una imagen o arrastra sobre cualquier parte de la página, y Snap Translate borra el texto original de la imagen y coloca la traducción en su lugar, con el mismo color, tamaño y grosor. La imagen se lee como si se hubiera hecho en tu idioma.
 
 ★ LO MÁS DESTACADO
 ★ Haz clic derecho en una imagen y elige "Traducir imagen", o arrastra sobre cualquier parte de la página
+★ Novedad: traduce una página entera con un clic, y la IA mejora el borrador rápido de Google mientras lees
+★ El texto real de la página se traduce dentro de la propia página, así conserva su diseño, sus enlaces y sus negritas
 ★ La traducción va directamente a la imagen, donde estaba el texto original
 ★ ¿Prefieres una lista? Mira cada línea junto a la imagen y haz clic para copiarla
 ★ Traduce a 42 idiomas
@@ -20,10 +22,18 @@ DOS FORMAS DE EMPEZAR
 • Esc cancela; otro atajo se configura en los ajustes de atajos de Chrome
 
 EN LA IMAGEN O EN UNA LISTA
+• Los botones, títulos y párrafos dentro del área se traducen como texto real, sin pintar encima: las traducciones más largas pasan de línea con naturalidad, y las negritas y los enlaces mantienen su estilo
 • En la imagen (por defecto): el texto original se borra de la imagen y la traducción ocupa su lugar, con el color, el tamaño, el grosor y la alineación medidos en la imagen. Todo pasa en tu ordenador y no cuesta nada
 • Una traducción demasiado larga para su sitio recibe en su lugar una pequeña burbuja al lado, con una línea hasta el original
 • Lista: cada texto con su traducción, en una tarjeta junto a la imagen. Haz clic en una línea para copiarla, o cópialas todas a la vez
 • Los nombres, los precios y el texto que ya está en tu idioma se quedan como están
+
+LA PÁGINA ENTERA
+• Haz clic en "Traducir esta página" en el popup, o haz clic derecho en la página y elígelo ahí
+• El propio texto de la página se sustituye justo donde está: primero lo que ves, el resto en segundo plano
+• Una barra abajo muestra el progreso, con "Mostrar original" para volver en cualquier momento
+• Con un traductor de IA, Google Traductor hace un borrador de la página en un momento y luego la IA lo mejora línea a línea. ¿Prefieres esperar solo a la IA? Desactiva "Primero un borrador rápido"
+• El texto que la página añade después, al desplazarte o hacer clic, se traduce en cuanto aparece
 
 ELIGE TU TRADUCTOR
 • Rápido (por defecto): gratis, sin clave. Lee texto en vietnamita e inglés en tu ordenador y luego Google Traductor lo traduce. Funciona mejor con texto limpio como menús, publicaciones y capturas de pantalla
@@ -37,7 +47,7 @@ INTERFAZ EN 42 IDIOMAS
 El popup y todo lo que Snap Translate muestra en la página están en los 42 idiomas a los que traduce, incluidos el checo, el inglés y el vietnamita. Sigue a tu navegador, o elige uno en "Idioma y apariencia". Apariencia oscura o clara, o igual que el navegador.
 
 PRIVACIDAD
-Nada sale de tu navegador hasta que pides una traducción. Con Rápido, la imagen se queda en tu ordenador y solo el texto que se encuentra en ella va a Google Traductor. Con un traductor de IA, una captura solo del área que elegiste va a ese proveedor, con tu clave de API. Las claves se guardan solo en este dispositivo. Sin analíticas, sin cuentas. La extensión solo funciona en la pestaña donde inicias una traducción, nunca en todos los sitios. Si me escribes con "¿Problema o idea?", tu mensaje me llega por correo, y no se envía nada hasta que pulsas Enviar.
+Nada sale de tu navegador hasta que pides una traducción. Con Rápido, la imagen se queda en tu ordenador y solo el texto que se encuentra en ella va a Google Traductor. Con un traductor de IA, una captura solo del área que elegiste va a ese proveedor, con tu clave de API. El texto que es texto real de la página, en el área que elegiste o en toda la página cuando la traduces, va como texto al traductor que elegiste; con un traductor de IA y "Primero un borrador rápido" activado, una página entera también va a Google Traductor para el borrador rápido. Las claves se guardan solo en este dispositivo. Sin analíticas, sin cuentas. La extensión solo funciona en la pestaña donde inicias una traducción, nunca en todos los sitios. Si me escribes con "¿Problema o idea?", tu mensaje me llega por correo, y no se envía nada hasta que pulsas Enviar. Si quitas la extensión, una página breve te pregunta por qué; puede ofrecer como respuestas los últimos sitios web donde tradujiste una imagen, y no se envía nada hasta que pulsas Enviar.
 
 ¿PROBLEMA O IDEA?
 Haz clic en "¿Problema o idea?" abajo en el popup y escríbeme. Leo todos los mensajes.

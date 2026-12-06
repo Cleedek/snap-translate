@@ -1,9 +1,11 @@
-Traduis le texte des images directement là où elles sont sur la page.
+Traduis le texte des images, ou la page entière, directement là où il est.
 
 Fini la capture d’écran, l’enregistrement, l’envoi à une IA, la lecture et le retour. Clic droit sur une image, ou fais glisser sur n’importe quelle partie de la page : Snap Translate efface le texte d’origine de l’image et pose la traduction à sa place, avec la même couleur, la même taille et la même graisse. L’image se lit comme si elle avait été faite dans ta langue.
 
 ★ L’ESSENTIEL
 ★ Clic droit sur une image puis "Traduire l'image", ou fais glisser sur n’importe quelle partie de la page
+★ Nouveau : traduis une page entière en un clic, et l’IA améliore le brouillon rapide de Google pendant que tu lis
+★ Le vrai texte de la page est traduit dans la page elle-même, et garde sa mise en page, ses liens et ses mots en gras
 ★ La traduction va directement sur l’image, là où était le texte d’origine
 ★ Tu préfères une liste ? Vois chaque ligne à côté de l’image et clique pour la copier
 ★ Traduit dans 42 langues
@@ -20,10 +22,18 @@ DEUX FAÇONS DE COMMENCER
 • Échap annule ; un autre raccourci se règle dans les paramètres des raccourcis de Chrome
 
 SUR L’IMAGE OU EN LISTE
+• Les boutons, titres et paragraphes dans la zone sont traduits comme du vrai texte, pas peints par-dessus : les traductions plus longues passent à la ligne naturellement, et les mots en gras et les liens gardent leur style
 • Sur l'image (par défaut) : le texte d’origine est effacé de l’image et la traduction posée à sa place, avec la couleur, la taille, la graisse et l’alignement mesurés sur l’image. Tout se passe sur ton ordinateur et ne coûte rien
 • Une traduction trop longue pour sa place reçoit plutôt une petite bulle à côté, reliée à l’original par un trait
 • Liste : chaque texte avec sa traduction, dans une carte à côté de l’image. Clique sur une ligne pour la copier, ou copie-les toutes d’un coup
 • Les noms, les prix et le texte déjà dans ta langue restent tels quels
+
+LA PAGE ENTIÈRE
+• Clique sur "Traduire cette page" dans le popup, ou fais un clic droit sur la page et choisis-le là
+• Le texte de la page est remplacé là où il est : d’abord ce que tu vois, le reste en arrière-plan
+• Une barre en bas montre la progression, avec "Afficher l’original" pour revenir en arrière à tout moment
+• Avec un traducteur IA, Google Traduction fait un brouillon de la page en un instant, puis l’IA l’améliore ligne par ligne. Tu préfères attendre l’IA seule ? Désactive "D’abord un brouillon rapide"
+• Le texte que la page ajoute plus tard, quand tu défiles ou cliques, est traduit dès qu’il apparaît
 
 CHOISIS TON TRADUCTEUR
 • Rapide (par défaut) : gratuit, sans clé. Lit le texte vietnamien et anglais sur ton ordinateur, puis Google Traduction le traduit. Idéal pour du texte net comme les menus, les publications et les captures d’écran
@@ -37,7 +47,7 @@ INTERFACE EN 42 LANGUES
 Le popup et tout ce que Snap Translate affiche sur la page existent dans les 42 langues vers lesquelles il traduit, dont le tchèque, l'anglais et le vietnamien. Il suit ton navigateur, ou choisis dans "Langue et apparence". Apparence sombre ou claire, ou comme le navigateur.
 
 CONFIDENTIALITÉ
-Rien ne quitte ton navigateur tant que tu ne demandes pas de traduction. Avec Rapide, l’image reste sur ton ordinateur et seul le texte trouvé dedans part vers Google Traduction. Avec un traducteur IA, une capture de la seule zone choisie part vers ce fournisseur, avec ta clé API. Les clés sont enregistrées uniquement sur cet appareil. Pas d’analytics, pas de comptes. L’extension ne tourne que dans l’onglet où tu lances une traduction, jamais sur tous les sites. Si tu m’écris via "Problème ou idée ?", ton message m’arrive par e-mail, et rien n’est envoyé avant que tu appuies sur Envoyer.
+Rien ne quitte ton navigateur tant que tu ne demandes pas de traduction. Avec Rapide, l’image reste sur ton ordinateur et seul le texte trouvé dedans part vers Google Traduction. Avec un traducteur IA, une capture de la seule zone choisie part vers ce fournisseur, avec ta clé API. Le vrai texte de la page, dans la zone choisie ou sur toute la page quand tu la traduis, part sous forme de texte vers le traducteur choisi ; avec un traducteur IA et "D’abord un brouillon rapide" activé, une page entière part aussi vers Google Traduction pour le brouillon rapide. Les clés sont enregistrées uniquement sur cet appareil. Pas d’analytics, pas de comptes. L’extension ne tourne que dans l’onglet où tu lances une traduction, jamais sur tous les sites. Si tu m’écris via "Problème ou idée ?", ton message m’arrive par e-mail, et rien n’est envoyé avant que tu appuies sur Envoyer. Si tu supprimes l’extension, une courte page te demande pourquoi ; elle peut proposer comme réponses les derniers sites où tu as traduit une image, et rien n’est envoyé avant que tu appuies sur Envoyer.
 
 PROBLÈME OU IDÉE ?
 Clique sur "Problème ou idée ?" en bas du popup et écris-moi. Je lis chaque message.

@@ -1,9 +1,11 @@
-Terjemahkan teks di gambar tepat di tempatnya di halaman.
+Terjemahkan teks di gambar, atau seluruh halaman, tepat di tempatnya.
 
 Tidak perlu lagi tangkapan layar, simpan, unggah ke AI, baca, lalu kembali. Klik kanan gambar atau seret di bagian mana pun di halaman, dan Snap Translate menghapus teks asli dari gambar lalu menaruh terjemahannya di tempat itu, dengan warna, ukuran, dan ketebalan yang sama. Gambarnya terbaca seolah dibuat dalam bahasamu.
 
 ★ SOROTAN
 ★ Klik kanan gambar dan pilih "Terjemahkan gambar", atau seret di bagian mana pun di halaman
+★ Baru: terjemahkan seluruh halaman dengan sekali klik, dan AI menyempurnakan draf cepat Google selagi kamu membaca
+★ Teks sungguhan di halaman diterjemahkan di halaman itu sendiri, jadi tata letak, tautan, dan kata tebalnya tetap terjaga
 ★ Terjemahan langsung masuk ke gambar, di tempat teks aslinya
 ★ Lebih suka daftar? Lihat setiap baris di samping gambar dan klik untuk menyalinnya
 ★ Menerjemahkan ke 42 bahasa
@@ -20,10 +22,18 @@ DUA CARA MEMULAI
 • Esc membatalkan; pintasan lain bisa diatur di setelan pintasan Chrome
 
 DI GAMBAR ATAU DALAM DAFTAR
+• Tombol, judul, dan paragraf di dalam area diterjemahkan sebagai teks sungguhan, bukan dilukis di atasnya: terjemahan yang lebih panjang pindah baris dengan wajar, dan kata tebal serta tautan tetap mempertahankan gayanya
 • Di gambar (bawaan): teks asli dihapus dari gambar dan terjemahan ditaruh di tempatnya, dengan warna, ukuran, ketebalan, dan perataan yang diukur dari gambar. Semua terjadi di komputermu dan tidak ada biayanya
 • Terjemahan yang terlalu panjang untuk tempatnya mendapat gelembung kecil di sampingnya, dengan garis ke teks aslinya
 • Daftar: setiap teks dengan terjemahannya, di kartu di samping gambar. Klik satu baris untuk menyalinnya, atau salin semuanya sekaligus
 • Nama, harga, dan teks yang sudah dalam bahasamu tetap seperti apa adanya
+
+SELURUH HALAMAN
+• Klik "Terjemahkan halaman ini" di popup, atau klik kanan halaman dan pilih di sana
+• Teks halaman itu sendiri diganti tepat di tempatnya: yang kamu lihat lebih dulu, sisanya di latar belakang
+• Bilah di bagian bawah menunjukkan progresnya, dengan "Tampilkan asli" untuk kembali kapan saja
+• Dengan penerjemah AI, Google Terjemahan membuat draf halaman dalam sekejap, lalu AI menyempurnakannya baris demi baris. Lebih suka menunggu AI saja? Matikan "Draf cepat dulu"
+• Teks yang ditambahkan halaman belakangan, saat kamu menggulir atau mengklik, langsung diterjemahkan begitu muncul
 
 PILIH PENERJEMAHMU
 • Cepat (bawaan): gratis, tanpa kunci. Membaca teks bahasa Vietnam dan Inggris di komputermu, lalu Google Terjemahan menerjemahkannya. Paling bagus untuk teks yang jelas seperti menu, postingan, dan tangkapan layar
@@ -37,7 +47,7 @@ ANTARMUKA DALAM 42 BAHASA
 Popup dan semua yang ditampilkan Snap Translate di halaman tersedia dalam ke-42 bahasa tujuan terjemahannya, termasuk Ceko, Inggris, dan Vietnam. Mengikuti browsermu, atau pilih di "Bahasa dan tampilan". Tampilan gelap atau terang, atau sama seperti browser.
 
 PRIVASI
-Tidak ada yang keluar dari browsermu sampai kamu meminta terjemahan. Dengan Cepat, gambar tetap di komputermu dan hanya teks yang ditemukan di dalamnya yang dikirim ke Google Terjemahan. Dengan penerjemah AI, tangkapan layar dari area yang kamu pilih saja yang dikirim ke penyedia itu, bersama kunci API-mu. Kunci hanya disimpan di perangkat ini. Tanpa analitik, tanpa akun. Ekstensi hanya berjalan di tab tempat kamu memulai terjemahan, tidak pernah di semua situs. Kalau kamu menulis padaku lewat "Masalah atau ide?", pesanmu sampai padaku lewat email, dan tidak ada yang dikirim sampai kamu menekan Kirim.
+Tidak ada yang keluar dari browsermu sampai kamu meminta terjemahan. Dengan Cepat, gambar tetap di komputermu dan hanya teks yang ditemukan di dalamnya yang dikirim ke Google Terjemahan. Dengan penerjemah AI, tangkapan layar dari area yang kamu pilih saja yang dikirim ke penyedia itu, bersama kunci API-mu. Teks sungguhan di halaman, di area yang kamu pilih atau seluruh halaman saat kamu menerjemahkannya, dikirim sebagai teks ke penerjemah yang kamu pilih; dengan penerjemah AI dan "Draf cepat dulu" aktif, seluruh halaman juga dikirim ke Google Terjemahan untuk draf cepatnya. Kunci hanya disimpan di perangkat ini. Tanpa analitik, tanpa akun. Ekstensi hanya berjalan di tab tempat kamu memulai terjemahan, tidak pernah di semua situs. Kalau kamu menulis padaku lewat "Masalah atau ide?", pesanmu sampai padaku lewat email, dan tidak ada yang dikirim sampai kamu menekan Kirim. Kalau kamu menghapus ekstensi, sebuah halaman singkat menanyakan alasannya; halaman itu bisa menawarkan beberapa situs terakhir tempat kamu menerjemahkan gambar sebagai pilihan jawaban, dan tidak ada yang dikirim sampai kamu menekan Kirim.
 
 MASALAH ATAU IDE?
 Klik "Masalah atau ide?" di bagian bawah popup dan tulis padaku. Aku membaca setiap pesan.

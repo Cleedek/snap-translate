@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Prevodi tekst na slikama točno na mjestu: desni klik na sliku ili povucite preko bilo kojeg dijela stranice."
+    "message": "Prevodi tekst na slikama točno na mjestu ili cijelu stranicu jednim klikom: desni klik na sliku ili povucite preko željenog dijela."
   },
   "cmdSelect": {
     "message": "Odaberite područje za prijevod"

@@ -143,6 +143,14 @@
     .error { margin: 10px 0 8px; color: var(--danger); }
     .actions { display: flex; gap: 6px; margin-bottom: 10px; }
 
+    /* The language question for someone new (targetQuestion). */
+    .ask { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; background: var(--accent-soft); border-bottom: 1px solid var(--line); }
+    .ask p { margin: 0; }
+    .ask .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .ask .chip { border-radius: 999px; padding: 3px 10px; font-size: 12px; background: var(--bg); }
+    .ask .chip.on { border-color: var(--accent); font-weight: 600; }
+    .ask .keep { align-self: flex-start; padding: 5px 12px; }
+
     .loading { display: flex; align-items: center; gap: 10px; padding: 12px 0; color: var(--muted); }
     .spinner { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--line-strong); border-top-color: var(--accent); animation: spin .8s linear infinite; }
     @keyframes spin { to { transform: rotate(360deg); } }
@@ -287,11 +295,16 @@
 
   const t = SnapI18n.t;
 
-  chrome.runtime.onMessage.addListener(async (msg) => {
-    await Promise.all([SnapI18n.load(), SnapTheme.load()]);
-    if (msg.type === 'pick') pick();
-    if (msg.type === 'image') image(msg.src);
-    if (msg.type === 'page') translatePage();
+  // Not async, and only these three: on the welcome page this script also hears the messages the
+  // extension sends to itself (the text reader's, say), and a promise returned here would answer them first.
+  chrome.runtime.onMessage.addListener((msg) => {
+    if (msg.type !== 'pick' && msg.type !== 'image' && msg.type !== 'page') return false;
+    Promise.all([SnapI18n.load(), SnapTheme.load()]).then(() => {
+      if (msg.type === 'pick') pick();
+      else if (msg.type === 'page') translatePage();
+      else image(msg.src);
+    });
+    return false;
   });
 
   // ---------- picking an area ----------
@@ -397,11 +410,13 @@
     // the screenshot's width is that part's width (a scrollbar doesn't zoom). Measured from the
     // window instead, a zoomed page gave translations bigger than the text and off to one side.
     const v = visualViewport;
-    const shot = await send({
+    let shot = await send({
       type: 'capture',
       rect: { x: rect.x - v.offsetLeft, y: rect.y - v.offsetTop, w: rect.w, h: rect.h },
       vw: v.width + (innerWidth - document.documentElement.clientWidth) / v.scale,
     });
+    // The welcome page may not be screenshot (no activeTab on the extension's own page): it draws its practice picture itself (welcome.js).
+    if (!shot.ok && window.snapOwnCapture) shot = await window.snapOwnCapture(rect).catch((e) => ({ ok: false, error: e.message }));
     host.style.setProperty('visibility', 'visible', 'important');
     // Page position, so the result stays on the picture when the page scrolls.
     const pos = { x: rect.x + scrollX, y: rect.y + scrollY, w: rect.w, h: rect.h };
@@ -493,6 +508,7 @@
       if (!current || current.card !== card) return; // closed while waiting
       if (!res.ok) return error(res.error, img);
       render(res, img);
+      if (res.askTarget) targetQuestion(res.askTarget, img);
       if (res.rate) rateCard(res.rate, res.storeUrl);
       else if (res.sister) sisterCard();
     };
@@ -685,6 +701,38 @@
       // On the picture is what this is for: the list opens by itself only if you chose it, or when positions can't be trusted.
       const { view = 'picture' } = await chrome.storage.local.get('view').catch(() => ({}));
       if (view === 'picture' && (!unsure || texts) && current && current.card === card) choose('picture');
+    };
+
+    // For someone new who hasn't chosen a language yet (background.js decides): is this the right
+    // one? Under the title, so it stays when the card folds up for "On picture". Another language
+    // translates the picture again; "Other…" opens the settings.
+    const targetQuestion = (choices, img) => {
+      card.querySelector('.ask')?.remove();
+      const [now] = choices;
+      const name = (l) => l.name.charAt(0).toLocaleUpperCase(SnapI18n.lang) + l.name.slice(1);
+      const box = el('div', 'ask', `<p>${esc(t('Translation language: {language}. Is that right?', { language: name(now) }))}</p><div class="chips"></div>`);
+      box.setAttribute('role', 'group');
+      const chips = box.querySelector('.chips');
+      for (const l of choices) {
+        const b = el('button', l.code === now.code ? 'chip on' : 'chip');
+        b.textContent = `${l.flag} ${name(l)}`.trim();
+        b.setAttribute('aria-pressed', String(l.code === now.code));
+        b.addEventListener('click', async () => {
+          box.remove();
+          place();
+          await send({ type: 'target', code: l.code });
+          if (l.code !== now.code && current && current.card === card) ask(img);
+        });
+        chips.append(b);
+      }
+      const other = el('button', 'chip', esc(t('Other…')));
+      other.addEventListener('click', () => send({ type: 'options' }));
+      chips.append(other);
+      const keep = el('button', 'primary keep', esc(t('Yes, keep it')));
+      keep.addEventListener('click', () => { box.remove(); place(); send({ type: 'target' }); });
+      box.append(keep);
+      $('.head').after(box);
+      place();
     };
 
     return { ask, error };

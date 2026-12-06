@@ -1,9 +1,11 @@
-Prelož text v obrázkoch priamo tam, kde sú na stránke.
+Prelož text v obrázkoch alebo celú stránku priamo tam, kde je.
 
 Už žiadne screenshoty, ukladanie, nahrávanie do AI, čítanie a návrat späť. Klikni pravým na obrázok alebo ťahaj cez akúkoľvek časť stránky a Snap Translate z obrázka zmaže pôvodný text a na jeho miesto vysádze preklad, v rovnakej farbe, veľkosti aj hrúbke. Obrázok potom vyzerá, akoby vznikol v tvojom jazyku.
 
 ★ TO HLAVNÉ
 ★ Klikni pravým na obrázok a zvoľ "Preložiť obrázok", alebo ťahaj cez akúkoľvek časť stránky
+★ Novinka: prelož celú stránku jedným kliknutím a AI počas čítania vylepší rýchly koncept od Googlu
+★ Skutočný text na stránke sa preloží priamo v stránke, takže si zachová rozloženie, odkazy aj tučné slová
 ★ Preklad ide priamo do obrázka, tam, kde bol pôvodný text
 ★ Radšej zoznam? Uvidíš každý riadok vedľa obrázka a kliknutím ho skopíruješ
 ★ Prekladá do 42 jazykov
@@ -20,10 +22,18 @@ DVA SPÔSOBY, AKO ZAČAŤ
 • Esc výber zruší; inú skratku nastavíš v nastaveniach skratiek Chromu
 
 V OBRÁZKU, ALEBO V ZOZNAME
+• Tlačidlá, nadpisy a odseky v oblasti sa preložia ako skutočný text, nie premaľovaním: dlhšie preklady sa prirodzene zalomia a tučné slová aj odkazy si zachovajú štýl
 • V obrázku (predvolené): pôvodný text zmizne z obrázka a na jeho mieste je preklad, s farbou, veľkosťou, hrúbkou a zarovnaním odmeranými z obrázka. Všetko sa to deje na tvojom počítači a nič to nestojí
 • Preklad, ktorý sa na svoje miesto nezmestí, dostane namiesto toho malú bublinu vedľa, s čiarou k originálu
 • Zoznam: každý text s prekladom v karte vedľa obrázka. Kliknutím riadok skopíruješ, alebo skopíruješ všetky naraz
 • Mená, ceny a text, ktorý už je v tvojom jazyku, zostanú, ako sú
+
+CELÁ STRÁNKA
+• Klikni na "Preložiť túto stránku" v popupe, alebo klikni pravým na stránku a zvoľ to tam
+• Vlastný text stránky sa nahradí priamo tam, kde je: najprv to, čo vidíš, zvyšok na pozadí
+• Lišta dole ukazuje priebeh a cez "Zobraziť originál" sa môžeš kedykoľvek vrátiť späť
+• S AI prekladačom pripraví Google Translate za chvíľu koncept stránky a AI ho potom riadok po riadku vylepší. Radšej počkáš len na AI? Vypni "Najprv rýchly koncept"
+• Text, ktorý stránka pridá neskôr, keď posúvaš alebo klikáš, sa preloží hneď, ako sa objaví
 
 VYBER SI PREKLADAČ
 • Rýchly (predvolený): zadarmo, bez kľúča. Prečíta vietnamský a anglický text na tvojom počítači a potom ho preloží Google Translate. Najlepšie funguje na čistom texte, ako sú jedálne lístky, príspevky a screenshoty
@@ -37,7 +47,7 @@ ROZHRANIE V 42 JAZYKOCH
 Popup aj všetko, čo Snap Translate ukáže na stránke, je vo všetkých 42 jazykoch, do ktorých sa dá prekladať, vrátane češtiny, angličtiny a vietnamčiny. Riadi sa prehliadačom, alebo si jazyk vyber v "Jazyk a vzhľad". Tmavý alebo svetlý vzhľad, prípadne podľa prehliadača.
 
 SÚKROMIE
-Kým nepožiadaš o preklad, nič neopustí tvoj prehliadač. S Rýchlym zostane obrázok na tvojom počítači a do Google Translate ide len text, ktorý sa v ňom nájde. S AI prekladačom ide tomu poskytovateľovi screenshot len tej oblasti, ktorú si vybral, s tvojím API kľúčom. Kľúče sa ukladajú len v tomto zariadení. Žiadna analytika, žiadne účty. Rozšírenie beží len v karte, kde preklad spustíš, nikdy na všetkých weboch. Keď mi napíšeš cez "Problém alebo nápad?", správa mi príde e-mailom a nič sa neodošle, kým nestlačíš Odoslať.
+Kým nepožiadaš o preklad, nič neopustí tvoj prehliadač. S Rýchlym zostane obrázok na tvojom počítači a do Google Translate ide len text, ktorý sa v ňom nájde. S AI prekladačom ide tomu poskytovateľovi screenshot len tej oblasti, ktorú si vybral, s tvojím API kľúčom. Text, ktorý je na stránke skutočným textom, v oblasti, ktorú si vybral, alebo na celej stránke, keď ju prekladáš, ide ako text prekladaču, ktorý si zvolil; s AI prekladačom a so zapnutým "Najprv rýchly koncept" ide celá stránka aj do Google Translate kvôli rýchlemu konceptu. Kľúče sa ukladajú len v tomto zariadení. Žiadna analytika, žiadne účty. Rozšírenie beží len v karte, kde preklad spustíš, nikdy na všetkých weboch. Keď mi napíšeš cez "Problém alebo nápad?", správa mi príde e-mailom a nič sa neodošle, kým nestlačíš Odoslať. Keď rozšírenie odstrániš, krátka stránka sa opýta prečo; ako odpovede môže ponúknuť posledných pár webov, kde si prekladal obrázok, a nič sa neodošle, kým nestlačíš Odoslať.
 
 PROBLÉM ALEBO NÁPAD?
 Klikni na "Problém alebo nápad?" dole v popupe a napíš mi. Čítam každú správu.

@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Isinasalin ang teksto sa mga larawan sa mismong lugar: i-right click ang larawan o i-drag sa anumang bahagi ng page."
+    "message": "Isinasalin ang teksto sa larawan sa mismong lugar, o ang buong page sa isang click. I-right click ang larawan o i-drag kahit saan."
   },
   "cmdSelect": {
     "message": "Pumili ng lugar na isasalin"

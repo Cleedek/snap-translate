@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <!-- A Vietnamese article (English for the Vietnamese store page), for the "whole page" store image.
+       Snap Translate's real page script (overlay.js translatePage) translates it, with stand-ins for
+       chrome.*: "lang" says Quick, "texts" answers with the saved Google Translate result (copy/gt, "article").
+       ?lang=<store language> &theme=dark|light. translatePage() in this window starts it. -->
+  <base href="../../">
+  <title>Saigon Eats</title>
+  <style>
+    html, body { margin: 0; background: #f7f6f3; color: #1c1b22; font-family: Inter, "Be Vietnam Pro", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    html { scrollbar-width: none; }
+    header { display: flex; align-items: center; height: 54px; padding: 0 28px; border-bottom: 1px solid #e6e4de; background: #fff; }
+    header b { font-size: 17px; letter-spacing: -.02em; }
+    header nav { margin-inline-start: auto; display: flex; gap: 22px; font-size: 13px; font-weight: 500; color: #6b6876; }
+    main { padding: 26px 28px 80px; max-width: 600px; }
+    h1 { margin: 0 0 6px; font-size: 24px; line-height: 1.2; letter-spacing: -.02em; }
+    .meta { margin: 0 0 14px; font-size: 13px; color: #6b6876; }
+    p { margin: 0 0 12px; font-size: 14px; line-height: 1.55; }
+    figure { margin: 0 0 14px; }
+    /* The photo is a cut-out plate: on a dark table, cropped to its middle. */
+    figure img { display: block; width: 100%; height: 150px; object-fit: cover; object-view-box: inset(30% 14% 36% 14%); background: radial-gradient(circle at 50% 50%, #4a3b33, #2a211d); border-radius: 6px; }
+    figcaption { margin-top: 6px; font-size: 12px; color: #6b6876; }
+    h2 { margin: 16px 0 4px; font-size: 16px; letter-spacing: -.01em; }
+  </style>
+</head>
+<body>
+  <header><b id="site"></b><nav id="nav"></nav></header>
+  <main id="main"></main>
+
+  <script src="store/src/article.js"></script>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const storeLang = params.get('lang') || 'en';
+    const uiLang = { pt_BR: 'pt', pt_PT: 'pt', fil: 'tl', zh_CN: 'zh-CN', zh_TW: 'zh-TW' }[storeLang] || storeLang;
+    const from = storeLang === 'vi' ? 'en' : 'vi';
+    const A = ARTICLE[from];
+    document.documentElement.lang = from;
+
+    const attach = Element.prototype.attachShadow;
+    Element.prototype.attachShadow = function (init) { return attach.call(this, { ...init, mode: 'open' }); };
+
+    const store = { uiLang, theme: params.get('theme') || 'dark', view: 'picture' };
+    let listener = null, gt = null;
+    const said = new Map(); // original block -> Google's translation
+    const target = () => ({ code: uiLang, name: snapLangName(uiLang, uiLang), flag: snapFlag(uiLang) });
+
+    window.chrome = {
+      i18n: { getUILanguage: () => uiLang },
+      storage: {
+        local: {
+          get: async (k) => (typeof k === 'string' ? { [k]: store[k] } : { ...store }),
+          set: async (o) => { Object.assign(store, o); },
+        },
+        onChanged: { addListener() {} },
+      },
+      runtime: {
+        onMessage: { addListener(fn) { listener = fn; } },
+        getURL: (path) => path,
+        sendMessage: async (msg) => {
+          if (msg.type === 'dict') return { ok: true, dict: await (await fetch(`lib/ui/${msg.lang}.json`)).json() };
+          // As background.js: Quick, so one pass with Google Translate.
+          if (msg.type === 'lang') return { ok: true, provider: 'quick', target: uiLang, draft: true, model: '' };
+          if (msg.type === 'texts') {
+            return {
+              ok: true,
+              translations: msg.groups.map((g) => g.map((x) => said.get(x) ?? '')),
+              source: { code: gt.code, name: snapLangName(gt.code, uiLang), flag: snapFlag(gt.code) },
+              target: target(),
+            };
+          }
+          return { ok: false };
+        },
+      },
+    };
+  </script>
+  <script src="lib/i18n.js"></script>
+  <script src="lib/settings.js"></script>
+  <script src="lib/theme.js"></script>
+  <script src="lib/pixels.js"></script>
+  <script src="lib/typeset.js"></script>
+  <script src="overlay.js"></script>
+  <script>
+    const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    (async () => {
+      gt = await (await fetch(`store/src/copy/gt/${storeLang}.json`)).json();
+      articleBlocks(A).forEach((b, i) => said.set(b, gt.article[i]));
+      await SnapI18n.load();
+      document.getElementById('site').textContent = A.site;
+      document.getElementById('nav').innerHTML = A.nav.map((n) => `<span>${esc(n)}</span>`).join('');
+      document.getElementById('main').innerHTML = `
+        <h1>${esc(A.title)}</h1>
+        <p class="meta">${esc(A.meta)}</p>
+        <p>${esc(A.intro)}</p>
+        <figure><img src="store/src/photos/sushi-platter.webp" alt=""><figcaption>${esc(A.caption)}</figcaption></figure>
+        ${A.sections.map(([h, p]) => `<h2>${esc(h)}</h2><p>${esc(p)}</p>`).join('')}`;
+      await document.querySelector('figure img').decode();
+      await document.fonts.ready;
+      window.pageReady = true;
+    })();
+
+    const until = async (test) => { while (!test()) await new Promise((r) => setTimeout(r, 30)); };
+    const ui = () => document.querySelector('snap-translate')?.shadowRoot;
+    // "Translate this page", as background.js sends it; resolves once the bar says it's done.
+    window.translatePage = async () => {
+      await until(() => window.pageReady);
+      await listener({ type: 'page' });
+      await until(() => ui()?.querySelector('.pagebar .done:not([hidden])'));
+      await new Promise((r) => setTimeout(r, 400)); // the bar's fade-in
+    };
+    window.ui = ui;
+  </script>
+</body>
+</html>

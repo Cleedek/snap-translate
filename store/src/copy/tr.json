@@ -16,6 +16,9 @@
   "k5": "Çeviricinizi seçin",
   "h5": "Hemen ücretsiz. <em>Yapay zekâyla daha akıllı.</em>",
   "s5": "Hızlı anahtar istemez: resmi bilgisayarınızda okur, metni Google Çeviri çevirir. Gemini, Claude ya da yerel bir model mizahi görselleri, el yazısını ve her dili de okur.",
+  "k6": "Sayfanın tamamı",
+  "h6": "Sayfaların tamamı <em>kendi dilinizde.</em>",
+  "s6": "Açılır pencereden veya sağ tık menüsünden <q>Bu sayfayı çevir</q> seçeneğini seçin. Google sayfayı anında çevirir, yapay zekâ ile çeviri ardından daha da iyileşir.",
   "promises": [
     [
       "Ücretsiz, reklamsız",

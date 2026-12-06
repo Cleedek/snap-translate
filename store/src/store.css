@@ -51,7 +51,7 @@ body { font-family: var(--font); color: var(--text); -webkit-font-smoothing: ant
 .headline { margin: 0; font-size: 54px; line-height: 1.06; font-weight: 700; letter-spacing: -.028em; text-wrap: balance; }
 .headline em { font-style: normal; color: var(--lavender); }
 .sub { margin: 18px 0 0; font-size: 19px; line-height: 1.5; color: var(--body); text-wrap: pretty; }
-.sub q { quotes: "\"" "\""; color: var(--text); }
+.sub q { quotes: "\"" "\""; color: var(--text); white-space: nowrap; }
 
 .text-left { position: absolute; left: 64px; width: 430px; }
 .text-top { position: absolute; left: 64px; right: 64px; top: 54px; text-align: center; }

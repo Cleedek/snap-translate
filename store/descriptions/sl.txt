@@ -1,9 +1,11 @@
-Prevede besedilo na slikah, prav tam, kjer je na strani.
+Prevede besedilo na slikah ali celo stran, prav tam, kjer je.
 
 Dovolj je "posnetek zaslona, shrani, naloži v AI, preberi, vrni se". Z desnim klikom na sliko ali s potegom čez kateri koli del strani Snap Translate izbriše izvirno besedilo s slike in na njegovo mesto postavi prevod, v isti barvi, velikosti in debelini. Bere se, kot da bi bila slika narejena v tvojem jeziku.
 
 ★ NAJPOMEMBNEJŠE
 ★ Z desnim klikom na sliko izberi "Prevedi sliko" ali povleci čez kateri koli del strani
+★ Novo: prevedi celo stran z enim klikom, AI pa med branjem izboljša Googlov hitri osnutek
+★ Pravo besedilo na strani se prevede kar v strani, zato ohrani postavitev, povezave in krepke besede
 ★ Prevod gre naravnost na sliko, tja, kjer je bilo izvirno besedilo
 ★ Ti je ljubši seznam? Vsaka vrstica ob sliki, klikni vrstico, da jo kopiraš
 ★ Prevaja v 42 jezikov
@@ -20,10 +22,18 @@ DVA NAČINA ZA ZAČETEK
 • Esc prekliče; drugo bližnjico lahko nastaviš v Chromovih nastavitvah bližnjic
 
 NA SLIKI ALI NA SEZNAMU
+• Gumbi, naslovi in odstavki znotraj območja se prevedejo kot pravo besedilo, ne prebarvajo se: daljši prevodi se naravno prelomijo, krepke besede in povezave pa ohranijo svoj slog
 • Na sliki (privzeto): izvirno besedilo se izbriše s slike, na njegovo mesto pa se postavi prevod, z barvo, velikostjo, debelino in poravnavo, izmerjenimi s slike. Vse se zgodi na tvojem računalniku in nič ne stane
 • Prevod, ki je predolg za svoje mesto, dobi ob sebi majhen oblaček s črto do izvirnika
 • Seznam: vsako besedilo s prevodom v kartici ob sliki. Klikni vrstico, da jo kopiraš, ali kopiraj vse naenkrat
 • Imena, cene in besedilo, ki je že v tvojem jeziku, ostanejo, kot so
+
+CELA STRAN
+• Klikni "Prevedi to stran" v pojavnem oknu ali z desnim klikom na stran izberi to možnost tam
+• Lastno besedilo strani se zamenja kar tam, kjer je: najprej to, kar vidiš, ostalo v ozadju
+• Vrstica na dnu kaže napredek, s "Prikaži izvirnik" pa se lahko kadar koli vrneš nazaj
+• Z AI prevajalnikom Google Prevajalnik v trenutku pripravi osnutek strani, AI pa ga nato izboljša vrstico za vrstico. Bi raje počakal le na AI? Izklopi "Najprej hiter osnutek"
+• Besedilo, ki ga stran doda pozneje, ko se pomikaš ali klikaš, se prevede takoj, ko se pojavi
 
 IZBERI PREVAJALNIK
 • Hitro (privzeto): brezplačno, brez ključa. Vietnamsko in angleško besedilo prebere na tvojem računalniku, nato ga prevede Google Prevajalnik. Najboljše za čisto besedilo, kot so jedilniki, objave in posnetki zaslona
@@ -37,7 +47,7 @@ VMESNIK V 42 JEZIKIH
 Pojavno okno in vse, kar Snap Translate pokaže na strani, je na voljo v vseh 42 jezikih, v katere prevaja, tudi v češčini, angleščini in vietnamščini. Sledi tvojemu brskalniku ali pa jezik izberi v "Jezik in videz". Temna ali svetla podoba ali enako kot brskalnik.
 
 ZASEBNOST
-Nič ne zapusti tvojega brskalnika, dokler ne zahtevaš prevoda. S Hitro slika ostane na tvojem računalniku, v Google Prevajalnik pa gre le besedilo, najdeno na njej. Z AI prevajalnikom gre temu ponudniku posnetek le izbranega območja, s tvojim API ključem. Ključi so shranjeni le na tej napravi. Brez analitike, brez računov. Razširitev deluje le v zavihku, kjer začneš prevod, nikoli na vseh straneh. Če mi pišeš prek "Težava ali ideja?", sporočilo dobim po e-pošti, in nič se ne pošlje, dokler ne pritisneš "Pošlji".
+Nič ne zapusti tvojega brskalnika, dokler ne zahtevaš prevoda. S Hitro slika ostane na tvojem računalniku, v Google Prevajalnik pa gre le besedilo, najdeno na njej. Z AI prevajalnikom gre temu ponudniku posnetek le izbranega območja, s tvojim API ključem. Besedilo, ki je na strani pravo besedilo, v izbranem območju ali na celi strani, ko jo prevajaš, gre kot besedilo izbranemu prevajalniku; z AI prevajalnikom in vklopljeno možnostjo "Najprej hiter osnutek" gre cela stran tudi v Google Prevajalnik za hitri osnutek. Ključi so shranjeni le na tej napravi. Brez analitike, brez računov. Razširitev deluje le v zavihku, kjer začneš prevod, nikoli na vseh straneh. Če mi pišeš prek "Težava ali ideja?", sporočilo dobim po e-pošti, in nič se ne pošlje, dokler ne pritisneš "Pošlji". Če razširitev odstraniš, te kratka stran vpraša zakaj; kot odgovore lahko ponudi zadnjih nekaj spletnih strani, kjer si prevajal sliko, in nič se ne pošlje, dokler ne pritisneš "Pošlji".
 
 TEŽAVA ALI IDEJA?
 Klikni "Težava ali ideja?" na dnu pojavnega okna in mi piši. Preberem vsako sporočilo.

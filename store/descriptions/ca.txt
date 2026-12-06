@@ -1,9 +1,11 @@
-Tradueix el text de les imatges just on és a la pàgina.
+Tradueix el text de les imatges, o la pàgina sencera, just on és.
 
 Prou de "captura, desa, puja-ho a una IA, llegeix, torna". Fes clic amb el botó dret sobre una imatge o arrossega per sobre de qualsevol part de la pàgina, i Snap Translate esborra el text original de la imatge i hi col·loca la traducció, amb el mateix color, mida i gruix. Es llegeix com si la imatge s'hagués fet en el teu idioma.
 
 ★ EL MÉS IMPORTANT
 ★ Fes clic amb el botó dret sobre una imatge i tria "Tradueix la imatge", o arrossega per sobre de qualsevol part de la pàgina
+★ Novetat: tradueix una pàgina sencera amb un clic, i la IA millora l'esborrany ràpid de Google mentre llegeixes
+★ El text real de la pàgina es tradueix dins la mateixa pàgina, així conserva el disseny, els enllaços i les paraules en negreta
 ★ La traducció va directament a la imatge, on hi havia el text original
 ★ Prefereixes una llista? Cada línia al costat de la imatge, fes-hi clic per copiar-la
 ★ Tradueix a 42 idiomes
@@ -20,10 +22,18 @@ DUES MANERES DE COMENÇAR
 • Esc cancel·la; pots definir una altra drecera a la configuració de dreceres de Chrome
 
 A LA IMATGE O EN UNA LLISTA
+• Els botons, els títols i els paràgrafs dins l'àrea es tradueixen com a text real, no es pinten a sobre: les traduccions més llargues salten de línia amb naturalitat, i les paraules en negreta i els enllaços mantenen el seu estil
 • A la imatge (per defecte): el text original s'esborra de la imatge i la traducció es col·loca al seu lloc, amb el color, la mida, el gruix i l'alineació mesurats de la imatge. Tot passa al teu ordinador i no costa res
 • Una traducció massa llarga per al seu espai rep una petita bombolla al costat, amb una línia fins a l'original
 • Llista: cada text amb la seva traducció en una targeta al costat de la imatge. Fes clic en una línia per copiar-la, o copia-les totes alhora
 • Els noms, els preus i el text que ja és en el teu idioma es queden igual
+
+TOTA LA PÀGINA
+• Fes clic a "Tradueix aquesta pàgina" a la finestra emergent, o fes clic amb el botó dret sobre la pàgina i tria-ho allà
+• El text de la pàgina es substitueix just on és: primer el que veus, la resta en segon pla
+• Una barra a la part inferior mostra el progrés, amb "Mostra l’original" per tornar-hi en qualsevol moment
+• Amb un traductor d'IA, Google Translate fa un esborrany de la pàgina en un moment i després la IA el millora línia per línia. Prefereixes esperar només la IA? Desactiva "Primer un esborrany ràpid"
+• El text que la pàgina afegeix més tard, quan et desplaces o fas clic, es tradueix tan bon punt apareix
 
 TRIA EL TRADUCTOR
 • Ràpid (per defecte): gratuït, sense clau. Llegeix text en vietnamita i anglès al teu ordinador i després el tradueix Google Translate. Funciona millor amb text net com menús, publicacions i captures de pantalla
@@ -37,7 +47,7 @@ INTERFÍCIE EN 42 IDIOMES
 La finestra emergent i tot el que Snap Translate mostra a la pàgina estan en els 42 idiomes als quals tradueix, inclosos el txec, l'anglès i el vietnamita. Segueix el teu navegador, o tria'n un a "Idioma i aparença". Aspecte fosc o clar, o com el navegador.
 
 PRIVADESA
-No surt res del teu navegador fins que demanes una traducció. Amb Ràpid la imatge es queda al teu ordinador i només el text que s'hi troba va a Google Translate. Amb un traductor d'IA, només una captura de l'àrea que has triat va a aquest proveïdor, amb la teva clau d'API. Les claus només es desen en aquest dispositiu. Sense analítiques, sense comptes. L'extensió només funciona a la pestanya on comences una traducció, mai a tots els llocs. Si m'escrius amb "Problema o idea?", el missatge m'arriba per correu, i no s'envia res fins que prems "Envia".
+No surt res del teu navegador fins que demanes una traducció. Amb Ràpid la imatge es queda al teu ordinador i només el text que s'hi troba va a Google Translate. Amb un traductor d'IA, només una captura de l'àrea que has triat va a aquest proveïdor, amb la teva clau d'API. El text que és text real de la pàgina, a l'àrea que has triat o a tota la pàgina quan la tradueixes, va com a text al traductor que has triat; amb un traductor d'IA i "Primer un esborrany ràpid" activat, una pàgina sencera també va a Google Translate per a l'esborrany ràpid. Les claus només es desen en aquest dispositiu. Sense analítiques, sense comptes. L'extensió només funciona a la pestanya on comences una traducció, mai a tots els llocs. Si m'escrius amb "Problema o idea?", el missatge m'arriba per correu, i no s'envia res fins que prems "Envia". Si elimines l'extensió, una pàgina breu et pregunta per què; pot oferir com a respostes els últims llocs web on has traduït una imatge, i no s'envia res fins que prems "Envia".
 
 PROBLEMA O IDEA?
 Fes clic a "Problema o idea?" a la part inferior de la finestra emergent i escriu-me. Llegeixo tots els missatges.

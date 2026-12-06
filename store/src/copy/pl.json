@@ -16,6 +16,9 @@
   "k5": "Wybierz tłumacza",
   "h5": "Za darmo od razu. <em>Mądrzej z AI.</em>",
   "s5": "Szybki nie potrzebuje klucza: odczytuje obraz na twoim komputerze, a Tłumacz Google tłumaczy tekst. Gemini, Claude albo lokalny model przeczytają też memy, pismo odręczne i każdy język.",
+  "k6": "Cała strona",
+  "h6": "Całe strony <em>w twoim języku.</em>",
+  "s6": "Wybierz <q>Przetłumacz tę stronę</q> w popupie lub w menu prawego przycisku. Google tłumaczy ją w mgnieniu oka, a z AI tłumaczenie staje się potem jeszcze lepsze.",
   "promises": [
     [
       "Za darmo, bez reklam",

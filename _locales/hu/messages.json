@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Lefordítja a képeken lévő szöveget ott, ahol van: kattints jobb gombbal egy képre, vagy húzz az oldal bármely része fölött."
+    "message": "Lefordítja a képek szövegét helyben, vagy az egész oldalt egy kattintással. Kattints jobb gombbal egy képre, vagy húzz bárhol."
   },
   "cmdSelect": {
     "message": "Terület kijelölése fordításhoz"

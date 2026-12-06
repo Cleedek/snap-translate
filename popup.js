@@ -17,7 +17,7 @@ async function init() {
   const target = $('target');
   for (const [code] of SNAP_LANGUAGES) target.append(new Option(`${snapFlag(code)} ${cap(snapLangName(code, SnapI18n.lang))}`, code));
   target.value = s.target;
-  target.addEventListener('change', () => { s.target = target.value; save(); });
+  target.addEventListener('change', () => { s.target = target.value; save(); snapTargetChosen(); });
 
   document.querySelectorAll('[data-provider][role=radio]').forEach((b) => b.addEventListener('click', () => {
     s.provider = b.dataset.provider;

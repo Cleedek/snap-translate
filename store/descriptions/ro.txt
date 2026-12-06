@@ -1,9 +1,11 @@
-Tradu textul din imagini chiar acolo unde sunt pe pagină.
+Tradu textul din imagini, sau toată pagina, chiar acolo unde se află.
 
 Gata cu captura de ecran, salvarea, încărcarea într-un AI, cititul și întoarcerea. Dă clic dreapta pe o imagine sau trage peste orice parte a paginii, iar Snap Translate șterge textul original din imagine și pune traducerea în locul lui, cu aceeași culoare, mărime și grosime. Imaginea se citește ca și cum ar fi fost făcută în limba ta.
 
 ★ PE SCURT
 ★ Dă clic dreapta pe o imagine și alege "Tradu imaginea", sau trage peste orice parte a paginii
+★ Nou: tradu o pagină întreagă cu un clic, iar AI-ul îmbunătățește ciorna rapidă Google în timp ce citești
+★ Textul real de pe pagină e tradus chiar în pagină, așa că își păstrează aspectul, linkurile și cuvintele îngroșate
 ★ Traducerea ajunge direct pe imagine, acolo unde era textul original
 ★ Preferi o listă? Vezi fiecare rând lângă imagine și dă clic ca să-l copiezi
 ★ Traduce în 42 de limbi
@@ -20,10 +22,18 @@ DOUĂ MODURI DE A ÎNCEPE
 • Esc anulează; altă comandă rapidă setezi în setările de comenzi rapide ale Chrome
 
 PE IMAGINE SAU ÎN LISTĂ
+• Butoanele, titlurile și paragrafele din zonă sunt traduse ca text real, nu pictate peste: traducerile mai lungi trec firesc pe rândul următor, iar cuvintele îngroșate și linkurile își păstrează stilul
 • Pe imagine (implicit): textul original e șters din imagine și traducerea pusă în locul lui, cu culoarea, mărimea, grosimea și alinierea măsurate din imagine. Totul se întâmplă pe calculatorul tău și nu costă nimic
 • O traducere prea lungă pentru locul ei primește în schimb un mic balon alături, cu o linie spre original
 • Listă: fiecare text cu traducerea lui, într-un card lângă imagine. Dă clic pe un rând ca să-l copiezi, sau copiază-le pe toate deodată
 • Numele, prețurile și textul care e deja în limba ta rămân cum sunt
+
+TOATĂ PAGINA
+• Dă clic pe "Tradu această pagină" în popup, sau dă clic dreapta pe pagină și alege opțiunea de acolo
+• Textul propriu al paginii e înlocuit chiar acolo unde se află: întâi ce vezi, restul în fundal
+• O bară jos arată progresul, cu "Afișează originalul" ca să revii oricând
+• Cu un traducător AI, Google Traducere face într-o clipă o ciornă a paginii, iar apoi AI-ul o îmbunătățește rând cu rând. Preferi să aștepți doar AI-ul? Dezactivează "Mai întâi o ciornă rapidă"
+• Textul pe care pagina îl adaugă mai târziu, când derulezi sau dai clic, e tradus imediat ce apare
 
 ALEGE TRADUCĂTORUL
 • Rapid (implicit): gratuit, fără cheie. Citește text în vietnameză și engleză pe calculatorul tău, apoi Google Traducere îl traduce. Merge cel mai bine pe text clar, ca meniuri, postări și capturi de ecran
@@ -37,7 +47,7 @@ INTERFAȚĂ ÎN 42 DE LIMBI
 Popupul și tot ce arată Snap Translate pe pagină sunt în toate cele 42 de limbi în care traduce, inclusiv ceha, engleza și vietnameza. Urmează browserul tău, sau alege din "Limbă și aspect". Aspect întunecat sau luminos, ori ca în browser.
 
 CONFIDENȚIALITATE
-Nimic nu iese din browserul tău până nu ceri o traducere. Cu Rapid, imaginea rămâne pe calculatorul tău și doar textul găsit în ea ajunge la Google Traducere. Cu un traducător AI, o captură doar a zonei alese ajunge la acel furnizor, cu cheia ta API. Cheile sunt salvate doar pe acest dispozitiv. Fără analize, fără conturi. Extensia rulează doar în fila în care pornești o traducere, niciodată pe toate site-urile. Dacă îmi scrii prin "Problemă sau idee?", mesajul ajunge la mine pe e-mail și nimic nu se trimite până nu apeși Trimite.
+Nimic nu iese din browserul tău până nu ceri o traducere. Cu Rapid, imaginea rămâne pe calculatorul tău și doar textul găsit în ea ajunge la Google Traducere. Cu un traducător AI, o captură doar a zonei alese ajunge la acel furnizor, cu cheia ta API. Textul care e text real pe pagină, în zona aleasă sau în toată pagina când o traduci, ajunge ca text la traducătorul ales; cu un traducător AI și "Mai întâi o ciornă rapidă" activat, o pagină întreagă ajunge și la Google Traducere pentru ciorna rapidă. Cheile sunt salvate doar pe acest dispozitiv. Fără analize, fără conturi. Extensia rulează doar în fila în care pornești o traducere, niciodată pe toate site-urile. Dacă îmi scrii prin "Problemă sau idee?", mesajul ajunge la mine pe e-mail și nimic nu se trimite până nu apeși Trimite. Dacă elimini extensia, o pagină scurtă te întreabă de ce; îți poate oferi ca răspunsuri ultimele câteva site-uri unde ai tradus o imagine și nimic nu se trimite până nu apeși Trimite.
 
 PROBLEMĂ SAU IDEE?
 Dă clic pe "Problemă sau idee?" jos în popup și scrie-mi. Citesc fiecare mesaj.

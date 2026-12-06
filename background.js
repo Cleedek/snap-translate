@@ -15,8 +15,12 @@ setupGoodbye({
     return `${provider}~${pictures}~${installedAt ? Math.floor(installedAt / 1000) : ''}`;
   },
 });
-chrome.runtime.onInstalled.addListener(({ reason }) => {
-  if (reason === 'install') chrome.storage.local.set({ installedAt: Date.now() });
+// A new install: the welcome page (welcome.html) opens once, to choose the language and try it.
+// Until a language is chosen there or in the popup, the first results ask too (overlay.js).
+chrome.runtime.onInstalled.addListener(async ({ reason }) => {
+  if (reason !== 'install') return;
+  await chrome.storage.local.set({ installedAt: Date.now(), targetAsk: SNAP_TARGET_ASKS });
+  chrome.tabs.create({ url: 'welcome.html' });
 });
 const t = SnapI18n.t;
 
@@ -53,9 +57,16 @@ chrome.commands.onCommand.addListener((command, tab) => {
 });
 
 // The page script is added only when asked for (activeTab), never to every site.
+// The welcome page is the extension's own and can't take a page script: it loads one itself
+// (welcome.html), so there the message alone is enough.
 async function start(tabId, msg) {
   warmReader();
-  await chrome.scripting.executeScript({ target: { tabId }, files: ['lib/i18n.js', 'lib/theme.js', 'lib/pixels.js', 'lib/typeset.js', 'overlay.js'] });
+  try {
+    await chrome.scripting.executeScript({ target: { tabId }, files: ['lib/i18n.js', 'lib/theme.js', 'lib/pixels.js', 'lib/typeset.js', 'overlay.js'] });
+  } catch (e) {
+    await chrome.tabs.sendMessage(tabId, msg).catch(() => { throw e; });
+    return;
+  }
   await chrome.tabs.sendMessage(tabId, msg);
 }
 
@@ -75,7 +86,7 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
     case 'ask':
       // The website, for the page after removal (lib/goodbye.js). Never from a private window.
       if (sender.tab && !sender.tab.incognito) rememberGoodbyeSite(sender.tab.url || sender.url);
-      answer(ask(msg.img).then(countPicture));
+      answer(ask(msg.img).then(countPicture).then(targetQuestion));
       return true;
     case 'texts': // real text on the page: in an area (overlay.js liveText) or all of it (translatePage)
       answer(translateTexts(msg.groups, msg.quick).then(async (res) => {
@@ -84,6 +95,17 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
         const named = (code) => ({ code, name: snapLangName(code, ui), flag: snapFlag(code) });
         return { ...res, source: res.code ? named(res.code) : null, target: named(target) };
       }));
+      return true;
+    case 'target': // the language question on the result card (overlay.js): kept, or another one chosen
+      answer((async () => {
+        if (msg.code && SNAP_LANGUAGES.some((l) => l[0] === msg.code)) {
+          const s = await snapLoadSettings();
+          s.target = msg.code;
+          await snapSaveSettings(s);
+        }
+        await snapTargetChosen();
+        return {};
+      })());
       return true;
     case 'rated': // the review card on the page (overlay.js): rated, supported or shared
       chrome.storage.local.set({ rateAsk: { done: true } });
@@ -222,13 +244,16 @@ async function translateTexts(groups, quick = false) {
     const pairs = (Array.isArray(data) ? data : []).map((d) => (Array.isArray(d) ? d : [d, '']));
     code = (pairs.find((p) => p[1]) || [])[1] || '';
     // A group missing from the answer comes back empty, and its text stays as it was on the page.
+    // Into Arabic, Hebrew or Persian, Google adds style="…direction:rtl" to each <p>.
     out = marked.map(() => '');
-    for (const m of pairs.map((p) => String(p[0])).join('').matchAll(/<p\s+i\s*=\s*"?(\d+)"?\s*>([\s\S]*?)<\/p>/gi)) {
+    for (const m of pairs.map((p) => String(p[0])).join('').matchAll(/<p\s+i\s*=\s*"?(\d+)"?[^>]*>([\s\S]*?)<\/p>/gi)) {
       if (+m[1] < out.length) out[+m[1]] = m[2];
     }
   } else {
     const lang = snapLangName(s.target);
     const cfg = s[s.provider];
+    if (s.provider !== 'local' && !cfg.key) throw new Error(t('Add your API key in the extension settings.'));
+    if (!cfg.model) throw new Error(t('Choose a model in the extension settings.'));
     const job = { system: TEXTS_PROMPT(lang), text: JSON.stringify(marked) };
     let text;
     if (s.provider === 'gemini') text = await askGemini(null, lang, cfg, job);
@@ -239,9 +264,9 @@ async function translateTexts(groups, quick = false) {
     try { j = JSON.parse(text.slice(a, b + 1)); } catch (e) { /* below */ }
     if (!j || !Array.isArray(j.translations)) throw new Error(t('The model did not send back a translation. Try again, or pick another model.'));
     code = String(j.code || '');
-    out = j.translations.map(String);
+    // One translation too few or too many: the missing ones stay as they are on the page.
+    out = groups.map((g, i) => (i < j.translations.length ? String(j.translations[i]) : ''));
   }
-  if (out.length !== groups.length) throw new Error(t('Google Translate sent back something unexpected.'));
   return { code, translations: out.map((m, i) => pieces(m, groups[i].length)) };
 }
 
@@ -254,7 +279,7 @@ function pieces(marked, n) {
   const tidy = (x) => unescapeHtml(x.replace(/<[^>]*>/g, '')).replace(/\s+([,.])(?=\s|$)/g, '$1');
   if (n === 1) return [tidy(marked)];
   const parts = []; // { id, text } in the translation's order
-  for (const m of marked.matchAll(/<a\s+i\s*=\s*"?(\d+)"?\s*>([\s\S]*?)<\/a>|([^<]+)|<[^>]*>/gi)) {
+  for (const m of marked.matchAll(/<a\s+i\s*=\s*"?(\d+)"?[^>]*>([\s\S]*?)<\/a>|([^<]+)|<[^>]*>/gi)) {
     if (m[1] != null && +m[1] < n) parts.push({ id: +m[1], text: m[2] });
     else if (m[3]) {
       if (parts.length) parts[parts.length - 1].text += m[3];
@@ -324,6 +349,23 @@ function countPicture(res) {
   return counting.then((cards) => ({ ...res, ...cards, storeUrl: STORE_URL }));
 }
 
+// ---------- the language question (overlay.js) ----------
+
+// For someone new who hasn't chosen a language (not on the welcome page, not in the popup), the
+// result card asks whether the language is right, with the browser's languages to pick from. At
+// most SNAP_TARGET_ASKS times, and never with the review or Subtitle Overlay card at the same time.
+async function targetQuestion(res) {
+  if (!res.result.blocks.length || res.rate || res.sister) return res;
+  const { targetAsk } = await chrome.storage.local.get('targetAsk');
+  if (!(targetAsk > 0)) return res;
+  if (targetAsk > 1) await chrome.storage.local.set({ targetAsk: targetAsk - 1 });
+  else await chrome.storage.local.remove('targetAsk');
+  const ui = SnapI18n.lang;
+  const codes = [res.target.code, ...(await snapSuggestedTargets()).map((x) => x.code)];
+  const choices = [...new Set(codes)].slice(0, 4).map((code) => ({ code, name: snapLangName(code, ui), flag: snapFlag(code) }));
+  return { ...res, askTarget: choices };
+}
+
 // Names in the interface language, with flags, for the card's title.
 function labelled(result, target, model) {
   const ui = SnapI18n.lang;
@@ -359,8 +401,11 @@ async function askQuick(img, target) {
   // With sl=auto each result is [text, detected language]; a single one can come back bare.
   const pairs = (Array.isArray(data) ? data : []).map((d) => (Array.isArray(d) ? d : [d, '']));
   if (pairs.length !== blocks.length) throw new Error(t('Google Translate sent back something unexpected.'));
+  // The language most of the text is in: a short first line (a brand name like "KUMO SUSHI") can come back as anything.
+  const weight = {};
+  pairs.forEach((p, i) => { if (p[1]) weight[p[1]] = (weight[p[1]] || 0) + blocks[i].text.length; });
   return {
-    code: pairs.map((p) => p[1]).find(Boolean) || '',
+    code: Object.keys(weight).sort((a, b) => weight[b] - weight[a])[0] || '',
     blocks: blocks.map((b, i) => ({ text: b.text, translation: unescapeHtml(pairs[i][0]), box: b.box, lines: b.lines })),
   };
 }
@@ -435,7 +480,7 @@ async function askGemini(img, lang, cfg, job = { system: PROMPT(lang), text: ASK
 async function askClaude(img, lang, cfg, job = { system: PROMPT(lang), text: ASK }) {
   const data = await post('claude', CLAUDE + '/messages', claudeHeaders(cfg), {
     model: cfg.model,
-    max_tokens: 4096,
+    max_tokens: img ? 4096 : 8192, // a page batch in Japanese or Thai can run long
     system: job.system,
     messages: [{
       role: 'user',

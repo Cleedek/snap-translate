@@ -1,9 +1,11 @@
-Käännä kuvien teksti juuri siellä, missä kuvat ovat sivulla.
+Käännä kuvien teksti, tai koko sivu, juuri siellä, missä se on.
 
 Ei enää kuvakaappausta, tallennusta, lataamista tekoälylle, lukemista ja takaisin palaamista. Napsauta kuvaa hiiren oikealla tai vedä sivun minkä tahansa kohdan yli, niin Snap Translate pyyhkii alkuperäisen tekstin kuvasta ja asettaa käännöksen sen paikalle, samalla värillä, koolla ja paksuudella. Kuva näyttää siltä kuin se olisi tehty sinun kielelläsi.
 
 ★ TÄRKEIMMÄT
 ★ Napsauta kuvaa hiiren oikealla ja valitse "Käännä kuva", tai vedä sivun minkä tahansa kohdan yli
+★ Uutta: käännä koko sivu yhdellä napsautuksella, ja tekoäly parantaa Googlen nopeaa luonnosta lukiessasi
+★ Sivun oikea teksti käännetään itse sivulla, joten sen asettelu, linkit ja lihavoidut sanat säilyvät
 ★ Käännös menee suoraan kuvaan, siihen missä alkuperäinen teksti oli
 ★ Mieluummin luettelo? Näet jokaisen rivin kuvan vieressä ja kopioit sen napsautuksella
 ★ Kääntää 42 kielelle
@@ -20,10 +22,18 @@ KAKSI TAPAA ALOITTAA
 • Esc peruuttaa; toisen pikanäppäimen voit asettaa Chromen pikanäppäinasetuksissa
 
 KUVASSA TAI LUETTELONA
+• Alueen painikkeet, otsikot ja kappaleet käännetään oikeana tekstinä, ei maalata päälle: pidemmät käännökset rivittyvät luontevasti, ja lihavoidut sanat ja linkit säilyttävät tyylinsä
 • Kuvassa (oletus): alkuperäinen teksti pyyhitään kuvasta ja käännös asetetaan sen paikalle, kuvasta mitatulla värillä, koolla, paksuudella ja tasauksella. Kaikki tapahtuu tietokoneellasi eikä maksa mitään
 • Käännös, joka on liian pitkä paikalleen, saa sen sijaan pienen puhekuplan viereensä, viivalla alkuperäiseen
 • Luettelo: jokainen teksti käännöksineen kortissa kuvan vieressä. Napsauta riviä kopioidaksesi sen, tai kopioi kaikki kerralla
 • Nimet, hinnat ja jo sinun kielelläsi oleva teksti pysyvät ennallaan
+
+KOKO SIVU
+• Napsauta ponnahdusikkunassa "Käännä tämä sivu", tai napsauta sivua hiiren oikealla ja valitse se sieltä
+• Sivun oma teksti korvataan juuri siellä, missä se on: ensin se, minkä näet, loput taustalla
+• Alareunan palkki näyttää edistymisen, ja "Näytä alkuperäinen" vaihtaa takaisin milloin tahansa
+• Tekoälykääntäjän kanssa Google Kääntäjä tekee sivusta luonnoksen hetkessä, ja tekoäly parantaa sitä sitten rivi riviltä. Odotatko mieluummin pelkkää tekoälyä? Poista "Ensin nopea luonnos" käytöstä
+• Teksti, jonka sivu lisää myöhemmin vierittäessäsi tai napsauttaessasi, käännetään heti kun se ilmestyy
 
 VALITSE KÄÄNTÄJÄ
 • Nopea (oletus): ilmainen, ei avainta. Lukee vietnamin- ja englanninkielisen tekstin tietokoneellasi, minkä jälkeen Google Kääntäjä kääntää sen. Toimii parhaiten selkeällä tekstillä, kuten ruokalistoilla, julkaisuilla ja kuvakaappauksilla
@@ -37,7 +47,7 @@ KÄYTTÖLIITTYMÄ 42 KIELELLÄ
 Ponnahdusikkuna ja kaikki, mitä Snap Translate näyttää sivulla, on saatavilla kaikilla 42 kielellä, joille se kääntää, tšekki, englanti ja vietnam mukaan lukien. Kieli seuraa selaintasi, tai valitse se kohdasta "Kieli ja ulkoasu". Tumma tai vaalea ulkoasu, tai sama kuin selaimessa.
 
 YKSITYISYYS
-Mikään ei lähde selaimestasi ennen kuin pyydät käännöstä. Nopealla kuva pysyy tietokoneellasi ja vain siitä löytynyt teksti menee Google Kääntäjälle. Tekoälykääntäjällä vain valitsemasi alueen kuvakaappaus menee kyseiselle palveluntarjoajalle, API-avaimesi kanssa. Avaimet tallennetaan vain tälle laitteelle. Ei analytiikkaa, ei tilejä. Laajennus toimii vain välilehdellä, jolla aloitat käännöksen, ei koskaan kaikilla sivustoilla. Jos kirjoitat minulle kohdasta "Ongelma tai idea?", viestisi tulee minulle sähköpostina, eikä mitään lähetetä ennen kuin painat Lähetä.
+Mikään ei lähde selaimestasi ennen kuin pyydät käännöstä. Nopealla kuva pysyy tietokoneellasi ja vain siitä löytynyt teksti menee Google Kääntäjälle. Tekoälykääntäjällä vain valitsemasi alueen kuvakaappaus menee kyseiselle palveluntarjoajalle, API-avaimesi kanssa. Teksti, joka on sivulla oikeaa tekstiä, valitsemallasi alueella tai koko sivulla, kun käännät sen, menee tekstinä valitsemallesi kääntäjälle; tekoälykääntäjällä ja kun "Ensin nopea luonnos" on päällä, koko sivu menee myös Google Kääntäjälle nopeaa luonnosta varten. Avaimet tallennetaan vain tälle laitteelle. Ei analytiikkaa, ei tilejä. Laajennus toimii vain välilehdellä, jolla aloitat käännöksen, ei koskaan kaikilla sivustoilla. Jos kirjoitat minulle kohdasta "Ongelma tai idea?", viestisi tulee minulle sähköpostina, eikä mitään lähetetä ennen kuin painat Lähetä. Jos poistat laajennuksen, lyhyt sivu kysyy syytä; se voi tarjota vastausvaihtoehdoiksi muutamia viimeisimpiä sivustoja, joilla käänsit kuvan, eikä mitään lähetetä ennen kuin painat Lähetä.
 
 ONGELMA TAI IDEA?
 Napsauta ponnahdusikkunan alareunassa "Ongelma tai idea?" ja kirjoita minulle. Luen jokaisen viestin.

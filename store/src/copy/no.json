@@ -16,6 +16,9 @@
   "k5": "Velg oversetter",
   "h5": "Gratis fra start. <em>Smartere med KI.</em>",
   "s5": "Rask trenger ingen nøkkel: bildet leses på datamaskinen din, og Google Oversetter oversetter teksten. Gemini, Claude eller en lokal modell leser også memer, håndskrift og alle språk.",
+  "k6": "Hele siden",
+  "h6": "Hele sider <em>på ditt språk.</em>",
+  "s6": "Velg <q>Oversett denne siden</q> i popupen eller høyreklikkmenyen. Google oversetter den på et øyeblikk, og med KI blir den deretter enda bedre.",
   "promises": [
     [
       "Gratis, ingen reklame",

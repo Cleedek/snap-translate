@@ -16,6 +16,9 @@
   "k5": "Vali tõlkija",
   "h5": "Kohe tasuta. <em>Tehisaruga nutikam.</em>",
   "s5": "Kiire ei vaja võtit: see loeb pilti sinu arvutis ja Google Tõlge tõlgib teksti. Gemini, Claude või kohalik mudel loevad meeme, käekirja ja mis tahes keelt.",
+  "k6": "Kogu leht",
+  "h6": "Terved lehed <em>sinu keeles.</em>",
+  "s6": "Vali hüpikaknas või paremklõpsu menüüs <q>Tõlgi see leht</q>. Google tõlgib selle hetkega ja tehisaruga muutub tõlge seejärel veel paremaks.",
   "promises": [
     [
       "Tasuta, reklaamideta",

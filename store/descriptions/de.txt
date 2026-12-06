@@ -1,9 +1,11 @@
-Übersetze den Text in Bildern genau dort, wo sie auf der Seite stehen.
+Übersetze den Text in Bildern, oder die ganze Seite, genau dort, wo er steht.
 
 Kein Screenshot, Speichern, Hochladen in eine KI, Lesen und Zurückkehren mehr. Rechtsklick auf ein Bild oder über einen beliebigen Teil der Seite ziehen, und Snap Translate entfernt den Originaltext aus dem Bild und setzt die Übersetzung an seine Stelle, in derselben Farbe, Größe und Stärke. Das Bild liest sich, als wäre es in deiner Sprache gemacht.
 
 ★ DAS WICHTIGSTE
 ★ Rechtsklick auf ein Bild und "Bild übersetzen" wählen, oder über einen beliebigen Teil der Seite ziehen
+★ Neu: eine ganze Seite mit einem Klick übersetzen, und die KI verbessert den schnellen Entwurf von Google, während du liest
+★ Echter Text auf der Seite wird in der Seite selbst übersetzt, so bleiben Layout, Links und fette Wörter erhalten
 ★ Die Übersetzung landet direkt im Bild, wo der Originaltext stand
 ★ Lieber eine Liste? Sieh jede Zeile neben dem Bild und kopier sie mit einem Klick
 ★ Übersetzt in 42 Sprachen
@@ -20,10 +22,18 @@ ZWEI WEGE ZUM START
 • Esc bricht ab; eine andere Tastenkombination legst du in Chromes Einstellungen für Tastenkombinationen fest
 
 IM BILD ODER ALS LISTE
+• Buttons, Überschriften und Absätze im Bereich werden als echter Text übersetzt, nicht übermalt: längere Übersetzungen brechen natürlich um, und fette Wörter und Links behalten ihren Stil
 • Im Bild (Standard): Der Originaltext wird aus dem Bild entfernt und die Übersetzung an seine Stelle gesetzt, mit Farbe, Größe, Stärke und Ausrichtung, die aus dem Bild gemessen werden. Das alles passiert auf deinem Computer und kostet nichts
 • Eine Übersetzung, die nicht an ihren Platz passt, bekommt stattdessen eine kleine Sprechblase daneben, mit einer Linie zum Original
 • Liste: jeder Text mit seiner Übersetzung in einer Karte neben dem Bild. Ein Klick kopiert eine Zeile, oder kopier alle auf einmal
 • Namen, Preise und Text, der schon in deiner Sprache ist, bleiben, wie sie sind
+
+DIE GANZE SEITE
+• Im Popup auf "Diese Seite übersetzen" klicken, oder Rechtsklick auf die Seite und dort auswählen
+• Der Text der Seite wird genau dort ersetzt, wo er steht: zuerst das, was du siehst, der Rest im Hintergrund
+• Eine Leiste unten zeigt den Fortschritt, mit "Original anzeigen", um jederzeit zurückzuwechseln
+• Mit einem KI-Übersetzer erstellt Google Translate in einem Moment einen Entwurf der Seite, und die KI verbessert ihn dann Zeile für Zeile. Lieber nur auf die KI warten? Schalte "Zuerst ein schneller Entwurf" aus
+• Text, den die Seite später hinzufügt, beim Scrollen oder Klicken, wird übersetzt, sobald er erscheint
 
 WÄHL DEINEN ÜBERSETZER
 • Schnell (Standard): kostenlos, kein Schlüssel nötig. Liest vietnamesischen und englischen Text auf deinem Computer, dann übersetzt Google Translate ihn. Am besten bei klarem Text wie Speisekarten, Posts und Screenshots
@@ -37,7 +47,7 @@ OBERFLÄCHE IN 42 SPRACHEN
 Das Popup und alles, was Snap Translate auf der Seite zeigt, gibt es in allen 42 Sprachen, in die übersetzt werden kann, darunter Tschechisch, Englisch und Vietnamesisch. Es folgt deinem Browser, oder du wählst unter "Sprache und Aussehen". Dunkles oder helles Aussehen, oder wie im Browser.
 
 DATENSCHUTZ
-Nichts verlässt deinen Browser, bevor du um eine Übersetzung bittest. Mit Schnell bleibt das Bild auf deinem Computer und nur der darin gefundene Text geht an Google Translate. Mit einem KI-Übersetzer geht ein Screenshot nur des gewählten Bereichs an diesen Anbieter, mit deinem API-Schlüssel. Schlüssel werden nur auf diesem Gerät gespeichert. Keine Analyse, keine Konten. Die Erweiterung läuft nur in dem Tab, in dem du eine Übersetzung startest, nie auf jeder Website. Wenn du mir über "Problem oder Idee?" schreibst, erreicht mich deine Nachricht per E-Mail, und nichts wird gesendet, bevor du auf Senden drückst.
+Nichts verlässt deinen Browser, bevor du um eine Übersetzung bittest. Mit Schnell bleibt das Bild auf deinem Computer und nur der darin gefundene Text geht an Google Translate. Mit einem KI-Übersetzer geht ein Screenshot nur des gewählten Bereichs an diesen Anbieter, mit deinem API-Schlüssel. Text, der echter Text auf der Seite ist, im gewählten Bereich oder die ganze Seite, wenn du sie übersetzt, geht als Text an den gewählten Übersetzer; mit einem KI-Übersetzer und eingeschaltetem "Zuerst ein schneller Entwurf" geht eine ganze Seite außerdem für den schnellen Entwurf an Google Translate. Schlüssel werden nur auf diesem Gerät gespeichert. Keine Analyse, keine Konten. Die Erweiterung läuft nur in dem Tab, in dem du eine Übersetzung startest, nie auf jeder Website. Wenn du mir über "Problem oder Idee?" schreibst, erreicht mich deine Nachricht per E-Mail, und nichts wird gesendet, bevor du auf Senden drückst. Wenn du die Erweiterung entfernst, fragt eine kurze Seite nach dem Grund; sie kann die letzten Websites, auf denen du ein Bild übersetzt hast, als Antworten anbieten, und nichts wird gesendet, bevor du auf Senden drückst.
 
 PROBLEM ODER IDEE?
 Klick unten im Popup auf "Problem oder Idee?" und schreib mir. Ich lese jede Nachricht.

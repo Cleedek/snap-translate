@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Išverčia tekstą paveikslėliuose ten, kur jis yra: spustelėk paveikslėlį dešiniuoju klavišu arba pažymėk bet kurią puslapio dalį."
+    "message": "Verčia tekstą paveikslėliuose vietoje arba visą puslapį vienu paspaudimu. Spustelėk paveikslėlį dešiniuoju klavišu ar pažymėk dalį."
   },
   "cmdSelect": {
     "message": "Pasirink sritį vertimui"

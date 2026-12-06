@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Tradueix el text de les imatges just on és: clic dret sobre una imatge o arrossega per sobre de qualsevol part de la pàgina."
+    "message": "Tradueix el text de les imatges on és, o tota la pàgina amb un clic. Clic dret sobre una imatge o arrossega sobre qualsevol zona."
   },
   "cmdSelect": {
     "message": "Selecciona una àrea per traduir"

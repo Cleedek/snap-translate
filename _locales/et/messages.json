@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Tõlgib piltidel oleva teksti otse kohapeal: paremklõpsa pildil või lohista üle mis tahes lehe osa."
+    "message": "Tõlgib piltidel oleva teksti otse kohapeal või terve lehe ühe klõpsuga. Paremklõpsa pildil või lohista üle mis tahes osa."
   },
   "cmdSelect": {
     "message": "Vali tõlgitav ala"

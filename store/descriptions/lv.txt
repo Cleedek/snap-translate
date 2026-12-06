@@ -1,9 +1,11 @@
-Pārtulko tekstu attēlos tieši tur, kur tas ir lapā.
+Pārtulko tekstu attēlos vai visu lapu tieši tur, kur tas ir.
 
 Pietiek ar "ekrānuzņēmums, saglabāt, augšupielādēt MI, izlasīt, atgriezties". Noklikšķini ar labo pogu uz attēla vai pavelc pāri jebkurai lapas daļai, un Snap Translate izdzēš oriģinālo tekstu no attēla un tā vietā ievieto tulkojumu, tajā pašā krāsā, izmērā un biezumā. Lasās tā, it kā attēls būtu veidots tavā valodā.
 
 ★ GALVENAIS
 ★ Ar labo pogu noklikšķini uz attēla un izvēlies "Tulkot attēlu" vai pavelc pāri jebkurai lapas daļai
+★ Jaunums: pārtulko visu lapu ar vienu klikšķi, un MI uzlabo Google ātro melnrakstu, kamēr tu lasi
+★ Īsts lapas teksts tiek tulkots pašā lapā, tāpēc saglabājas izkārtojums, saites un treknrakstā izceltie vārdi
 ★ Tulkojums nonāk tieši attēlā, tur, kur bija oriģinālais teksts
 ★ Ērtāk sarakstā? Katra rinda blakus attēlam, noklikšķini uz tās, lai nokopētu
 ★ Tulko 42 valodās
@@ -20,10 +22,18 @@ DIVI VEIDI, KĀ SĀKT
 • Esc atceļ; citu īsinājumtaustiņu var iestatīt Chrome īsinājumtaustiņu iestatījumos
 
 ATTĒLĀ VAI SARAKSTĀ
+• Pogas, virsraksti un rindkopas apgabalā tiek tulkotas kā īsts teksts, nevis pārkrāsotas: garāki tulkojumi dabiski pāriet nākamajā rindā, un treknraksta vārdi un saites saglabā savu stilu
 • Attēlā (noklusējums): oriģinālais teksts tiek izdzēsts no attēla un tā vietā ievietots tulkojums, ar krāsu, izmēru, biezumu un līdzinājumu, kas izmērīti no attēla. Tas viss notiek tavā datorā un neko nemaksā
 • Tulkojums, kas ir par garu savai vietai, saņem nelielu burbuli blakus ar līniju līdz oriģinālam
 • Saraksts: katrs teksts ar tulkojumu kartītē blakus attēlam. Noklikšķini uz rindas, lai to nokopētu, vai kopē visas uzreiz
 • Vārdi, cenas un teksts, kas jau ir tavā valodā, paliek nemainīgi
+
+VISA LAPA
+• Noklikšķini uz "Tulkot šo lapu" uznirstošajā logā vai ar labo pogu noklikšķini uz lapas un izvēlies to tur
+• Pašas lapas teksts tiek aizstāts tieši tur, kur tas ir: vispirms tas, ko redzi, pārējais fonā
+• Josla apakšā rāda progresu, ar "Rādīt oriģinālu", lai jebkurā brīdī pārslēgtos atpakaļ
+• Ar MI tulkotāju Google tulkotājs mirklī sagatavo lapas melnrakstu, un tad MI to uzlabo rindu pa rindai. Gribi gaidīt tikai MI? Izslēdz "Vispirms ātrs melnraksts"
+• Teksts, ko lapa pievieno vēlāk, kad ritini vai klikšķini, tiek pārtulkots, tiklīdz tas parādās
 
 IZVĒLIES TULKOTĀJU
 • Ātrais (noklusējums): bez maksas, atslēga nav vajadzīga. Vjetnamiešu un angļu tekstu nolasa tavā datorā, tad to pārtulko Google tulkotājs. Vislabāk derīgs skaidram tekstam, piemēram, ēdienkartēm, ierakstiem un ekrānuzņēmumiem
@@ -37,7 +47,7 @@ SASKARNE 42 VALODĀS
 Uznirstošais logs un viss, ko Snap Translate rāda lapā, ir pieejams visās 42 valodās, uz kurām tas tulko, ieskaitot čehu, angļu un vjetnamiešu. Tas seko tavam pārlūkam, vai izvēlies valodu sadaļā "Valoda un izskats". Tumšs vai gaišs izskats, vai tāds pats kā pārlūkā.
 
 PRIVĀTUMS
-Nekas neiziet no tava pārlūka, kamēr tu nepalūdz tulkojumu. Ar Ātrais attēls paliek tavā datorā, un uz Google tulkotāju tiek nosūtīts tikai tajā atrastais teksts. Ar MI tulkotāju šim pakalpojumu sniedzējam tiek nosūtīts tikai tevis izvēlētā apgabala ekrānuzņēmums, ar tavu API atslēgu. Atslēgas tiek glabātas tikai šajā ierīcē. Nekādas analītikas, nekādu kontu. Paplašinājums darbojas tikai cilnē, kurā sāc tulkošanu, nekad visās vietnēs. Ja raksti man caur "Problēma vai ideja?", ziņa nonāk pie manis e-pastā, un nekas netiek nosūtīts, kamēr nenospied "Sūtīt".
+Nekas neiziet no tava pārlūka, kamēr tu nepalūdz tulkojumu. Ar Ātrais attēls paliek tavā datorā, un uz Google tulkotāju tiek nosūtīts tikai tajā atrastais teksts. Ar MI tulkotāju šim pakalpojumu sniedzējam tiek nosūtīts tikai tevis izvēlētā apgabala ekrānuzņēmums, ar tavu API atslēgu. Īsts lapas teksts, tevis izvēlētajā apgabalā vai visā lapā, kad to tulko, tiek nosūtīts kā teksts tevis izvēlētajam tulkotājam; ar MI tulkotāju un ieslēgtu "Vispirms ātrs melnraksts" visa lapa tiek nosūtīta arī uz Google tulkotāju ātrajam melnrakstam. Atslēgas tiek glabātas tikai šajā ierīcē. Nekādas analītikas, nekādu kontu. Paplašinājums darbojas tikai cilnē, kurā sāc tulkošanu, nekad visās vietnēs. Ja raksti man caur "Problēma vai ideja?", ziņa nonāk pie manis e-pastā, un nekas netiek nosūtīts, kamēr nenospied "Sūtīt". Ja noņem paplašinājumu, īsa lapa pajautā, kāpēc; kā atbildes tā var piedāvāt pēdējās dažas vietnes, kurās tulkoji attēlu, un nekas netiek nosūtīts, kamēr nenospied "Sūtīt".
 
 PROBLĒMA VAI IDEJA?
 Noklikšķini "Problēma vai ideja?" uznirstošā loga apakšā un uzraksti man. Es izlasu katru ziņu.

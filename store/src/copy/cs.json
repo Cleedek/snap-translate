@@ -16,6 +16,9 @@
   "k5": "Vyber si překladač",
   "h5": "Zdarma hned. <em>Chytřejší s AI.</em>",
   "s5": "Rychlý nepotřebuje klíč: obrázek přečte na tvém počítači a text přeloží Google Translate. Gemini, Claude nebo lokální model přečtou i memy, rukopis a jakýkoli jazyk.",
+  "k6": "Celá stránka",
+  "h6": "Celé stránky <em>ve tvém jazyce.</em>",
+  "s6": "Zvol <q>Přeložit tuto stránku</q> v popupu nebo v nabídce pravého tlačítka. Google ji přeloží za okamžik a s AI se pak překlad ještě zlepší.",
   "promises": [
     [
       "Zdarma, bez reklam",

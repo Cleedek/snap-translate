@@ -1,6 +1,6 @@
 # Snap Translate
 
-A Chrome extension (also Edge, Brave, Arc) that translates the text in pictures right where they are on the page. No more screenshot, save, upload to an AI, read, come back.
+A Chrome extension (also Edge, Brave, Arc) that translates the text in pictures right where they are on the page, or the whole page in one click. No more screenshot, save, upload to an AI, read, come back.
 
 Plain JavaScript, no build step, no dependencies.
 
@@ -10,8 +10,9 @@ Plain JavaScript, no build step, no dependencies.
 
 - **Right-click a picture → Translate picture.**
 - **Or drag over any part of the page:** press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd> (<kbd>⌥</kbd><kbd>⇧</kbd><kbd>T</kbd> on a Mac), right-click → *Translate an area…*, or use the button in the popup. This also works on video frames, backgrounds and canvases.
+- **Translate the whole page:** *Translate this page* in the popup or in the right-click menu. The page's own text is replaced in place, so the layout, links and styles stay; what's on screen goes first, and text the page adds later is translated as it appears. A bar at the bottom shows the progress and switches back with *Show original*. With an AI translator, Google Translate drafts the page in a moment and the AI then improves it (turn off *Quick draft first* to wait for the AI alone).
 
-*On picture* (the default) wipes the original text from the picture and sets the translation in its place, with the colour, size, weight and alignment measured from the picture, so it reads as if made in that language. This all happens on your computer and adds no cost. A translation that can't fit gets a small bubble instead. *List* shows the translations in a card. Click a line to copy it.
+Real text inside the area (buttons, headings, paragraphs) is translated as text right in the page, not painted over. In pictures, *On picture* (the default) wipes the original text from the picture and sets the translation in its place, with the colour, size, weight and alignment measured from the picture, so it reads as if made in that language. This all happens on your computer and adds no cost. A translation that can't fit gets a small bubble instead. *List* shows the translations in a card. Click a line to copy it.
 
 The interface is available in all 42 languages you can translate into, including Czech, English and Vietnamese. The texts are in `lib/ui/<code>.json`, with English as the key.
 
@@ -27,7 +28,12 @@ The interface is available in all 42 languages you can translate into, including
 
 ## Privacy: what leaves your browser
 
-Nothing, until you ask for a translation. With Quick the picture stays on your computer and only the text found in it goes to `translate.googleapis.com`. With an AI translator, a screenshot of only the area you chose goes to that provider, with your API key. Keys are stored in `chrome.storage.local` on this device. No analytics, no accounts.
+Nothing, until you ask for a translation.
+
+- **Pictures:** with Quick the picture stays on your computer and only the text found in it goes to `translate.googleapis.com`. With an AI translator, a screenshot of only the area you chose goes to that provider, with your API key.
+- **Real text on the page** (inside the area you chose, or the whole page when you use *Translate this page*) goes as text to the translator you chose. With an AI translator and *Quick draft first* on, a whole page also goes to `translate.googleapis.com` for the quick draft. Translated text is kept only while the page is open, never saved.
+- **Settings and keys** are stored in `chrome.storage.local` on this device. No analytics, no accounts.
+- **After removal:** Chrome opens a short "why did you leave?" page. It can offer the names of the last three websites (domain only, at most a week old, never from private windows) where you translated a picture, plus the translator you used and how many pictures you translated. That list is kept on your device and nothing is sent until you press Send.
 
 The page script is added only to the tab where you start a translation (`activeTab`), never to every site.
 

@@ -1,9 +1,11 @@
-Fordítsd le a képeken lévő szöveget ott, ahol a képek az oldalon vannak.
+Fordítsd le a képeken lévő szöveget, vagy az egész oldalt, ott, ahol van.
 
 Nincs több képernyőkép, mentés, feltöltés egy MI-be, olvasás és visszatérés. Kattints jobb gombbal egy képre, vagy húzd az egeret az oldal bármely része fölé, és a Snap Translate letörli a képről az eredeti szöveget, a helyére pedig a fordítást teszi, ugyanazzal a színnel, mérettel és vastagsággal. A kép úgy olvasható, mintha a te nyelveden készült volna.
 
 ★ A LÉNYEG
 ★ Kattints jobb gombbal egy képre és válaszd a "Kép fordítása" lehetőséget, vagy húzd az egeret az oldal bármely része fölé
+★ Új: fordíts le egy egész oldalt egy kattintással, és az MI olvasás közben feljavítja a Google gyors vázlatát
+★ Az oldalon lévő valódi szöveg magában az oldalban fordítódik le, így megmarad az elrendezése, a linkjei és a félkövér szavai
 ★ A fordítás egyenesen a képre kerül, oda, ahol az eredeti szöveg volt
 ★ Inkább lista? Lásd minden sort a kép mellett, és egy kattintással másold ki
 ★ 42 nyelvre fordít
@@ -20,10 +22,18 @@ KÉTFÉLE KEZDÉS
 • Az Esc megszakítja; másik billentyűparancsot a Chrome billentyűparancs-beállításaiban adhatsz meg
 
 A KÉPEN VAGY LISTÁBAN
+• A területen belüli gombok, címsorok és bekezdések valódi szövegként fordítódnak le, nem rájuk festve: a hosszabb fordítások természetesen törnek új sorba, a félkövér szavak és a linkek pedig megtartják a stílusukat
 • A képen (alapértelmezett): az eredeti szöveg eltűnik a képről, a helyén a fordítás áll, a képről mért színnel, mérettel, vastagsággal és igazítással. Mindez a gépeden történik, és semmibe sem kerül
 • Az a fordítás, amely nem fér el a helyén, ehelyett egy kis buborékot kap mellette, egy vonallal az eredetihez
 • Lista: minden szöveg a fordításával, egy kártyán a kép mellett. Egy kattintás kimásol egy sort, vagy másold ki mindet egyszerre
 • A nevek, az árak és a már a te nyelveden lévő szöveg változatlan marad
+
+AZ EGÉSZ OLDAL
+• Kattints a felugró ablak "Az oldal lefordítása" gombjára, vagy kattints jobb gombbal az oldalra, és válaszd ott
+• Az oldal saját szövege ott cserélődik le, ahol van: előbb az, amit látsz, a többi a háttérben
+• Alul egy sáv mutatja a haladást, és az "Eredeti megjelenítése" gombbal bármikor visszaválthatsz
+• MI-fordítóval a Google Fordító egy pillanat alatt elkészíti az oldal vázlatát, majd az MI soronként javítja. Inkább csak az MI-re várnál? Kapcsold ki az "Először gyors vázlat" beállítást
+• Az a szöveg, amelyet az oldal később ad hozzá görgetés vagy kattintás közben, azonnal lefordítódik, amint megjelenik
 
 VÁLASSZ FORDÍTÓT
 • Gyors (alapértelmezett): ingyenes, kulcs nélkül. A gépeden olvassa be a vietnámi és angol szöveget, majd a Google Fordító lefordítja. Tiszta szövegen működik a legjobban, például étlapokon, posztokon és képernyőképeken
@@ -37,7 +47,7 @@ FELÜLET 42 NYELVEN
 A felugró ablak és minden, amit a Snap Translate az oldalon mutat, mind a 42 nyelven elérhető, amelyre fordít, a csehet, az angolt és a vietnamit is beleértve. A böngésződet követi, vagy válassz a "Nyelv és megjelenés" alatt. Sötét vagy világos megjelenés, vagy a böngésző szerint.
 
 ADATVÉDELEM
-Semmi sem hagyja el a böngésződet, amíg nem kérsz fordítást. A Gyorssal a kép a gépeden marad, és csak a benne talált szöveg megy a Google Fordítóhoz. MI-fordítóval csak a kiválasztott terület képernyőképe megy az adott szolgáltatóhoz, a te API-kulcsoddal. A kulcsok csak ezen az eszközön tárolódnak. Nincs analitika, nincsenek fiókok. A bővítmény csak abban a lapon fut, ahol fordítást indítasz, sosem minden oldalon. Ha a "Hiba vagy ötlet?" gombbal írsz nekem, az üzenet e-mailben ér el, és semmi sem megy el, amíg meg nem nyomod a Küldés gombot.
+Semmi sem hagyja el a böngésződet, amíg nem kérsz fordítást. A Gyorssal a kép a gépeden marad, és csak a benne talált szöveg megy a Google Fordítóhoz. MI-fordítóval csak a kiválasztott terület képernyőképe megy az adott szolgáltatóhoz, a te API-kulcsoddal. Az oldalon lévő valódi szöveg, a kiválasztott területen vagy az egész oldalon, amikor azt fordítod, szövegként megy a választott fordítóhoz; MI-fordítóval és bekapcsolt "Először gyors vázlat" beállítással egy egész oldal a Google Fordítóhoz is elmegy a gyors vázlathoz. A kulcsok csak ezen az eszközön tárolódnak. Nincs analitika, nincsenek fiókok. A bővítmény csak abban a lapon fut, ahol fordítást indítasz, sosem minden oldalon. Ha a "Hiba vagy ötlet?" gombbal írsz nekem, az üzenet e-mailben ér el, és semmi sem megy el, amíg meg nem nyomod a Küldés gombot. Ha eltávolítod a bővítményt, egy rövid oldal megkérdezi, miért; válaszként felajánlhatja azt a néhány utolsó webhelyet, ahol képet fordítottál, és semmi sem megy el, amíg meg nem nyomod a Küldés gombot.
 
 HIBA VAGY ÖTLET?
 Kattints a felugró ablak alján a "Hiba vagy ötlet?" gombra, és írj nekem. Minden üzenetet elolvasok.

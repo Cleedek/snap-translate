@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Menerjemahkan teks dalam gambar langsung di tempatnya: klik kanan gambar atau seret di bagian mana pun pada halaman."
+    "message": "Menerjemahkan teks dalam gambar langsung di tempatnya, atau seluruh halaman sekali klik. Klik kanan gambar atau seret di mana saja."
   },
   "cmdSelect": {
     "message": "Pilih area untuk diterjemahkan"

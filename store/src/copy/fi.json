@@ -16,6 +16,9 @@
   "k5": "Valitse kääntäjä",
   "h5": "Heti ilmaiseksi. <em>Fiksumpi tekoälyllä.</em>",
   "s5": "Nopea ei tarvitse avainta: kuva luetaan tietokoneellasi ja Google Kääntäjä kääntää tekstin. Gemini, Claude tai paikallinen malli lukevat myös meemit, käsialan ja minkä tahansa kielen.",
+  "k6": "Koko sivu",
+  "h6": "Kokonaiset sivut <em>omalla kielelläsi.</em>",
+  "s6": "Valitse <q>Käännä tämä sivu</q> ponnahdusikkunasta tai oikean painikkeen valikosta. Google kääntää sen hetkessä, ja tekoälyllä käännös paranee vielä sen jälkeen.",
   "promises": [
     [
       "Ilmainen, ei mainoksia",

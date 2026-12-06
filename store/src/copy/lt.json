@@ -16,6 +16,9 @@
   "k5": "Pasirink vertėją",
   "h5": "Nemokamai iš karto. <em>Protingiau su DI.</em>",
   "s5": "Greitam nereikia rakto: paveikslėlį jis perskaito tavo kompiuteryje, o tekstą išverčia Google vertėjas. Gemini, Claude ar vietinis modelis perskaito memus, rašyseną ir bet kurią kalbą.",
+  "k6": "Visas puslapis",
+  "h6": "Visi puslapiai <em>tavo kalba.</em>",
+  "s6": "Iškylančiajame lange arba dešiniojo pelės mygtuko meniu pasirink <q>Versti šį puslapį</q>. Google išverčia akimirksniu, o su DI vertimas paskui tampa dar geresnis.",
   "promises": [
     [
       "Nemokamai, be reklamų",

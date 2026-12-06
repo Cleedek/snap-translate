@@ -16,6 +16,9 @@
   "k5": "Tria el traductor",
   "h5": "Gratuït des del principi. <em>Més llest amb IA.</em>",
   "s5": "Ràpid no necessita clau: llegeix la imatge al teu ordinador i Google Translate en tradueix el text. Gemini, Claude o un model local llegeixen mems, lletra manuscrita i qualsevol idioma.",
+  "k6": "Tota la pàgina",
+  "h6": "Pàgines senceres, <em>en el teu idioma.</em>",
+  "s6": "Tria <q>Tradueix aquesta pàgina</q> a la finestra emergent o al menú del botó dret. Google la tradueix en un moment, i amb IA després encara millora.",
   "promises": [
     [
       "Gratuït, sense anuncis",
