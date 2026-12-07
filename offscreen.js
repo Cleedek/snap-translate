@@ -3,7 +3,8 @@
 
 let readers = null; // started once, then reused: loading the language data takes a moment
 
-// Two readers, so the picture can be read at two sizes at once (see read).
+// Three readers, so the picture's three readings run at once (see read). The third costs about 90 MB
+// while the reader is open and saves half a second on every picture.
 function startReaders() {
   const url = (p) => chrome.runtime.getURL('vendor/tesseract/' + p);
   const start = () => Tesseract.createWorker(['vie', 'eng'], 1, {
@@ -21,7 +22,7 @@ function startReaders() {
     await worker.setParameters({ tessedit_pageseg_mode: Tesseract.PSM.AUTO });
     return worker;
   });
-  readers = Promise.all([start(), start()]).catch((e) => { readers = null; throw e; });
+  readers = Promise.all([start(), start(), start()]).catch((e) => { readers = null; throw e; });
   return readers;
 }
 
@@ -36,22 +37,28 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
 // One block per paragraph, each line with its own place in the picture (0 to 1000,
 // like the AI translators), so a translation can be painted line by line.
 async function read(img) {
-  const [one, two] = await (readers || startReaders());
+  const [one, two, three] = await (readers || startReaders());
   // The picture's bytes, handed to the reader as they are (a data URL would be decoded again, slowly).
   const bytes = Uint8Array.from(atob(img.data), (c) => c.charCodeAt(0));
   const bmp = await createImageBitmap(new Blob([bytes], { type: img.mime }));
   const at = (k) => ({ w: Math.round(bmp.width * k), h: Math.round(bmp.height * k) });
   const pass = async (worker, pic, size) => paragraphs(await worker.recognize(pic, {}, { blocks: true }), size);
-  // Two readings at once. The picture as it is, at its own size, reads big lettering best. The
+  // Readings at once. The picture as it is, at its own size, reads big lettering best. The
   // other is a copy at twice the size with the background taken out (see cleanCopy): it reads
   // small lettering with its accents ("THÙNG NƯỚC" where the first had "THUNG NUGC"), light text
   // on dark, and white text on a colour, which the first misses. The first starts right away,
   // while the copy is still being made.
   const first = pass(one, bytes, at(1));
+  // A third reading, on its own reader: the picture at twice the size with light and dark swapped.
+  // Light lettering on a dark button next to a photo ("Đặt bàn ngay" on a poster) was missed by both
+  // others at most sizes: the reader took the button for part of the photo. Swapped, it is dark on
+  // light, and was found at every size tried (see missed for what is taken from it).
+  const copy = swappedCopy(bmp, at(2));
+  const swapped = pass(three, copy.pgm, at(2));
   const clean = await cleanCopy(bmp, at(2));
-  const [found, small] = await Promise.all([first, pass(two, clean, at(2))]);
+  const [found, small, light] = await Promise.all([first, pass(two, clean, at(2)), swapped]);
   const ratio = bmp.height / bmp.width;
-  return regroup(merge(found, small), ratio)
+  return regroup(missed(merge(found, small), light, copy), ratio)
     .flatMap((lines) => flows(lines.map(({ text, box }) => ({ text, box })), ratio).map(blockOf))
     .sort((a, b) => a.box[0] - b.box[0] || a.box[1] - b.box[1]);
 }
@@ -130,6 +137,65 @@ function merge(found, again) {
     return true;
   }) }));
   return [...found.map((p) => ({ lines: p.lines.filter((l) => !worse.has(l)) })), ...better].filter((p) => p.lines.length);
+}
+
+// From the swapped reading, only light lettering on a darker ground (what it is there for), and of that
+// mostly the lines nothing else found: on dark lettering it reads worse ("moi ngay" where the others had
+// "mỗi ngày"), and on writing the reader doesn't know (Japanese, Arabic) it makes up words ("go yas JS").
+// It also takes the place of a line it read clearly better (see below), in that line's own place, so
+// its paragraph stays whole.
+function missed(paragraphs, swapped, copy) {
+  const seen = paragraphs.flatMap((p) => p.lines), instead = new Map();
+  const weakest = (l) => Math.min(...l.words.map((w) => w.confidence));
+  const letters = (l) => (l.text.match(/\p{L}/gu) || []).length;
+  const more = swapped.map((p) => ({ lines: p.lines.filter((l) => {
+    if (!lightOnDark(copy, l.box)) return false;
+    const same = seen.filter((f) => overlap(f.box, l.box) > 0);
+    // Found by it alone: surer than the usual cut, and a word, not a couple of signs ("H8", "Co").
+    if (!same.length) return l.confidence >= 80 && letters(l) >= 3;
+    const [f] = same;
+    if (same.length !== 1 || instead.has(f) || weakest(l) < 75) return false;
+    // Surer, with as many letters ("Đặt ban ngay" for "Đặt bònn"), or as sure and reaching further with
+    // clearly more ("Đặt ban ngay" for "ban ngay", the first word lost on the button's dark edge).
+    const surer = weakest(f) < 75 && l.confidence > f.confidence + 5 && letters(l) >= letters(f) * 0.9;
+    const longer = l.confidence >= f.confidence - 5 && letters(l) > letters(f) * 1.2 && l.box[1] <= f.box[1] + 5 && l.box[3] >= f.box[3] - 5;
+    if (surer || longer) instead.set(f, l);
+    return false;
+  }) }));
+  const kept = paragraphs.map((p) => ({ lines: p.lines.map((l) => instead.get(l) || l) }));
+  return [...kept, ...more].filter((p) => p.lines.length);
+}
+
+// Whether the text in a box of the swapped copy is light on a darker ground in the picture: its usual
+// brightness lies nearer the dark end than the light end (as in cleanCopy, so white on orange counts too).
+function lightOnDark({ grey, W, H }, box) {
+  const y0 = Math.floor(box[0] * H / 1000), x0 = Math.floor(box[1] * W / 1000);
+  const y1 = Math.ceil(box[2] * H / 1000), x1 = Math.ceil(box[3] * W / 1000);
+  const counts = new Uint32Array(256);
+  let n = 0;
+  for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { counts[255 - grey[y * W + x]]++; n++; }
+  if (!n) return false;
+  let lo = 0, hi = 255, usual = 0, need = (n >> 1) + 1;
+  while (!counts[lo]) lo++;
+  while (!counts[hi]) hi--;
+  while ((need -= counts[usual]) > 0) usual++;
+  return usual - lo < hi - usual;
+}
+
+// The picture at the given size in grey, light and dark swapped, as grey pixels (PGM, as cleanCopy),
+// and those pixels on their own, for lightOnDark.
+function swappedCopy(bmp, { w: W, h: H }) {
+  const g = new OffscreenCanvas(W, H).getContext('2d', { willReadFrequently: true });
+  g.filter = 'grayscale(1)';
+  g.imageSmoothingQuality = 'high';
+  g.drawImage(bmp, 0, 0, W, H);
+  const d = g.getImageData(0, 0, W, H).data;
+  const head = new TextEncoder().encode(`P5\n${W} ${H}\n255\n`);
+  const pgm = new Uint8Array(head.length + W * H);
+  pgm.set(head);
+  const grey = pgm.subarray(head.length);
+  for (let i = 0; i < W * H; i++) grey[i] = 255 - d[i * 4];
+  return { pgm, grey, W, H };
 }
 
 // The words of a line as one text, without the stray marks frames leave at its ends.

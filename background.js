@@ -196,11 +196,56 @@ async function ask(img) {
   const cfg = s[s.provider];
   if (s.provider !== 'local' && !cfg.key) throw new Error(t('Add your API key in the extension settings.'));
   if (!cfg.model) throw new Error(t('Choose a model in the extension settings.'));
+  if (s.provider === 'local') {
+    // Local vision models read and translate well but only guess where the text is. The reader
+    // Quick uses (also on this computer) finds each line exactly, at the same time.
+    const [text, read] = await Promise.all([askOpenAI(img, lang, 'local', cfg), readText(img).catch(() => [])]);
+    return labelled(placeAt(parse(text), read), s.target, cfg.model);
+  }
   let text;
   if (s.provider === 'gemini') text = await askGemini(img, lang, cfg);
   else if (s.provider === 'claude') text = await askClaude(img, lang, cfg);
   else text = await askOpenAI(img, lang, s.provider, cfg);
   return labelled(parse(text), s.target, cfg.model);
+}
+
+// Each block the model read takes the place of the same text as the reader read it: compared by
+// pairs of letters without accents, as the reader may miss a mark ("môi" for "mỗi"). The reader
+// reads only some languages (SNAP_QUICK_READS): when it found none of the model's text, the
+// model's guesses stay, and the picture shows the list with a word on why. A block the reader
+// didn't find gets no place, so it shows in the list only, never in a wrong spot.
+function placeAt(result, read) {
+  const pairs = (text) => {
+    const s = text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+    const out = new Map();
+    for (let i = 0; i < s.length - 1; i++) out.set(s.slice(i, i + 2), (out.get(s.slice(i, i + 2)) || 0) + 1);
+    return { out, n: Math.max(1, s.length - 1) };
+  };
+  const alike = (a, b) => {
+    let same = 0;
+    for (const [k, v] of a.out) same += Math.min(v, b.out.get(k) || 0);
+    return (2 * same) / (a.n + b.n);
+  };
+  const found = read.map((r) => ({ r, p: pairs(r.text) }));
+  const matches = [];
+  result.blocks.forEach((b, i) => {
+    const p = pairs(b.text);
+    found.forEach((f, j) => { const score = alike(p, f.p); if (score >= 0.6) matches.push({ i, j, score }); });
+  });
+  if (!matches.length) return result;
+  const placed = new Map(), used = new Set();
+  for (const m of matches.sort((a, b) => b.score - a.score)) {
+    if (placed.has(m.i) || used.has(m.j)) continue;
+    placed.set(m.i, found[m.j].r);
+    used.add(m.j);
+  }
+  return {
+    ...result,
+    blocks: result.blocks.map((b, i) => {
+      const r = placed.get(i);
+      return r ? { ...b, box: r.box, lines: r.lines } : { ...b, box: null };
+    }),
+  };
 }
 
 // ---------- real text on the page ----------
@@ -425,10 +470,10 @@ async function openReader() {
   }
 }
 
-// For Quick, the reader starts while you're still choosing the area, so it's ready when you let go.
+// For Quick and Local, the reader starts while you're still choosing the area, so it's ready when you let go.
 async function warmReader() {
   try {
-    if ((await snapLoadSettings()).provider !== 'quick') return;
+    if (!['quick', 'local'].includes((await snapLoadSettings()).provider)) return;
     await openReader();
     clearTimeout(closeTimer);
     closeTimer = setTimeout(() => chrome.offscreen.closeDocument().catch(() => {}), 5 * 60 * 1000);
