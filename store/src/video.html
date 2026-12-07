@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- The promo video's scene: render(t) draws the picture at t seconds, on the timeline shared with the music and
+       the voice (store/video/timeline.js). Laid out at 1280 × 720 and saved at 1.5× (1920 × 1080) by store/video/render.mjs.
+       ?t=4.5 draws that moment and sets shotReady (for stills); ?lang=cs the language.
+       As on the store screenshots, every translation is done by Snap Translate's real page script (page.html, article.html)
+       with Google Translate's saved answers, and the popup is the real one. The video only decides when each part shows:
+       the pages are translated once while loading, then render(t) reveals what's already there. -->
+  <title>Snap Translate promo video</title>
+  <link rel="stylesheet" href="store.css">
+  <style>
+    .layer { position: absolute; inset: 0; }
+    .frame-head { position: absolute; left: 0; right: 0; top: 40px; text-align: center; z-index: 10; }
+    .frame-head .headline { font-size: 50px; }
+    .frame-head .sub { margin-top: 12px; font-size: 19px; min-height: 1px; }
+    .over { position: absolute; left: 0; top: 40px; right: 0; bottom: 0; pointer-events: none; }
+    .browser iframe { display: block; position: absolute; left: 0; top: 40px; width: 100%; border: 0; background: #f7f6f3; }
+    /* 1: the old way, five steps. */
+    .steps { position: absolute; left: 0; right: 0; top: 250px; display: flex; justify-content: center; align-items: center; gap: 14px; }
+    .step { width: 178px; height: 150px; border-radius: 18px; background: rgb(255 255 255 / .045); border: 1px solid var(--frame-line);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; font-size: 21px; font-weight: 600; }
+    .step svg { color: var(--kicker); }
+    .step small { font-size: 12px; font-weight: 700; letter-spacing: .14em; color: var(--faint); }
+    .chev { color: #4a4757; font-size: 22px; }
+    .strike { position: absolute; left: 150px; top: 323px; height: 5px; width: 980px; border-radius: 3px; background: var(--kicker); transform-origin: 0 50%;
+      box-shadow: 0 0 24px rgb(167 139 250 / .7); }
+    .faster { position: absolute; left: 0; right: 0; top: 470px; text-align: center; font-size: 34px; font-weight: 700; letter-spacing: -.02em; color: var(--lavender); }
+    /* 2, 4: the pointer's work on the page. */
+    .scan { position: absolute; overflow: hidden; border-radius: 6px; }
+    .scan i { position: absolute; top: 0; bottom: 0; width: 120px; background: linear-gradient(90deg, transparent, rgb(167 139 250 / .55), rgb(255 255 255 / .7), rgb(167 139 250 / .55), transparent); }
+    .wipe-line { position: absolute; width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 0 14px 4px rgb(167 139 250 / .9); }
+    .divider { position: absolute; width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 0 10px rgb(0 0 0 / .35); }
+    .divider b { position: absolute; left: 50%; top: 50%; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; background: #fff;
+      box-shadow: 0 4px 14px rgb(0 0 0 / .35); display: grid; place-items: center; color: #1c1b22; font: 700 13px Inter; letter-spacing: -.1em; }
+    .side { position: absolute; padding: 4px 9px; border-radius: 6px; background: rgb(20 18 28 / .78); color: #fff; font: 700 11px Inter; letter-spacing: .12em; text-transform: uppercase; }
+    .side.after { background: var(--violet); }
+    .select { position: absolute; border: 1.5px solid #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / .25); }
+    .keys { display: inline-flex; gap: 8px; }
+    .keys kbd { display: inline-block; min-width: 1.6em; padding: 2px 10px; border-radius: 7px; text-align: center;
+      font: 600 19px/1.5 var(--font); color: var(--text); background: rgb(255 255 255 / .08); border: 1px solid var(--frame-line); box-shadow: 0 2px 0 #2b2934; }
+    /* 8: the posters, each in another language. */
+    .poster { position: absolute; width: 200px; }
+    .poster .pic { position: relative; width: 200px; height: 200px; overflow: hidden; border-radius: 10px; box-shadow: 0 18px 50px rgb(0 0 0 / .5); }
+    .poster .pic iframe { position: absolute; border: 0; transform-origin: 0 0; }
+    .poster .name { margin-top: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 17px; font-weight: 600; white-space: nowrap; }
+    .poster .flag { font-family: "Apple Color Emoji", sans-serif; font-size: 20px; }
+    .cta { position: absolute; padding: 17px 41px; border-radius: 999px; background: #fff; color: #16141d; font-size: 28px; font-weight: 700; white-space: nowrap; }
+    .cursor { position: absolute; left: 0; top: 0; z-index: 30; transform-origin: 2px 2px; }
+    .cursor svg { display: block; }
+    .ripple { position: absolute; left: -22px; top: -22px; z-index: 29; width: 44px; height: 44px; border-radius: 50%; border: 2px solid rgb(255 255 255 / .9); }
+  </style>
+</head>
+<body>
+  <div id="canvas" class="canvas frame"></div>
+
+  <script src="common.js"></script>
+  <script src="../video/timeline.js"></script>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const lang = params.get('lang') || 'en';
+    const ui = uiCode(lang);
+    document.documentElement.lang = lang;
+    const { K, CLICKS, DRAG, span, clamp, seg, lerp, easeOut, easeInOut, arrive, bounce } = Timeline;
+
+    // Everything the video says. A language without a line falls back to English.
+    const TEXT = {
+      en: {
+        h1: 'Text in a picture <em>you can’t read?</em>',
+        steps: ['Screenshot', 'Save', 'Upload', 'Read', 'Come back'], faster: 'There’s a faster way.',
+        h2: 'Right-click. <em>Translated.</em>',
+        h3: 'As if it was made <em>in English.</em>', original: 'Original', translated: 'Snap Translate',
+        h4: 'Or drag over <em>any part of the page.</em>',
+        h5: 'Every line, <em>ready to copy.</em>',
+        h6: 'Or the whole page, <em>in one click.</em>',
+        h7: 'Free to start. <em>Smarter with AI.</em>',
+        h8: 'In <em>42 languages.</em>',
+        free: '100% free', oss: 'Open source on GitHub', cta: 'Add to Chrome', store: 'Chrome Web Store',
+      },
+      cs: {
+        h1: 'Text v obrázku, <em>kterému nerozumíš?</em>',
+        steps: ['Screenshot', 'Uložit', 'Nahrát', 'Přečíst', 'Vrátit se'], faster: 'Jde to rychleji.',
+        h2: 'Pravé tlačítko. <em>Přeloženo.</em>',
+        h3: 'Jako by vznikl <em>v češtině.</em>', original: 'Originál', translated: 'Snap Translate',
+        h4: 'Nebo táhni přes <em>jakoukoli část stránky.</em>',
+        h5: 'Každý řádek <em>připravený ke zkopírování.</em>',
+        h6: 'Nebo celou stránku <em>jedním kliknutím.</em>',
+        h7: 'Zdarma na začátek. <em>Chytřejší s AI.</em>',
+        h8: 'Ve <em>42 jazycích.</em>',
+        free: '100% zdarma', oss: 'Open source na GitHubu', cta: 'Přidat do Chromu', store: 'Internetový obchod Chrome',
+      },
+    };
+    const tx = (key) => tieShortWords((TEXT[lang] || {})[key] ?? TEXT.en[key], lang);
+
+    const canvas = document.getElementById('canvas');
+    const layer = () => put(el('div', 'layer'));
+    function show(e, o, transform = '') {
+      e.style.opacity = o;
+      e.style.visibility = o > 0.001 ? 'visible' : 'hidden';
+      e.style.transform = transform;
+    }
+    // A layer that's on screen from a to b (cuts, no fades: they land on the music).
+    // display, not visibility: a child shown with visibility: visible would still show through a hidden layer.
+    function stage(L, t, a, b) { const on = t >= a && t < b; L.style.display = on ? '' : 'none'; return on; }
+    const place = (e, b) => Object.assign(e.style, { left: `${b.x}px`, top: `${b.y}px`, width: `${b.w}px`, height: `${b.h}px` });
+    const frames = (w, n = 2) => new Promise((r) => { const step = () => (n-- > 0 ? w.requestAnimationFrame(step) : r()); step(); });
+    // The video plays every change itself, so the page script's and popup's own transitions are switched off.
+    const NO_MOTION = '*, *::before, *::after { transition: none !important; animation: none !important; caret-color: transparent !important; }';
+    function noMotion(w) {
+      w.document.head.append(Object.assign(w.document.createElement('style'), { textContent: NO_MOTION }));
+      const root = w.ui && w.ui();
+      if (root) root.append(Object.assign(w.document.createElement('style'), { textContent: NO_MOTION }));
+    }
+
+    // ---------- the pointer ----------
+    // Each shot that uses it adds its path: [t, x, y] points in canvas px, eased from one to the next.
+    const PATH = [];
+    let cursor, ripple;
+    function pointerAt(t) {
+      const pts = PATH.filter((p) => t >= p.from && t < p.to)[0];
+      if (!pts) return null;
+      const k = pts.points;
+      if (t <= k[0][0]) return k[0].slice(1);
+      for (let i = 1; i < k.length; i++) {
+        if (t <= k[i][0]) { const u = easeInOut(seg(t, k[i - 1][0], k[i][0])); return [lerp(k[i - 1][1], k[i][1], u), lerp(k[i - 1][2], k[i][2], u)]; }
+      }
+      return k[k.length - 1].slice(1);
+    }
+    function drawCursor(t) {
+      const p = pointerAt(t);
+      if (!p) { show(cursor, 0); show(ripple, 0); return; }
+      const down = CLICKS.some((c) => t >= c && t < c + 0.12) || (t >= DRAG[0] && t < DRAG[1]);
+      show(cursor, 1, `translate(${p[0]}px, ${p[1]}px) scale(${down ? 0.86 : 1})`);
+      const c = CLICKS.filter((c) => t >= c && t < c + 0.4).pop();
+      if (c == null) { show(ripple, 0); return; }
+      const u = (t - c) / 0.4;
+      show(ripple, 0.9 * (1 - u), `translate(${p[0]}px, ${p[1]}px) scale(${0.3 + 0.9 * easeOut(u)})`);
+    }
+
+    // ---------- the headline at the top ----------
+    let head;
+    function drawHead(t) {
+      const n = Timeline.SHOT.filter((s) => t >= s).length;
+      const key = `h${n}`;
+      const has = TEXT.en[key] != null;
+      if (head.key !== key) { head.key = key; head.firstChild.innerHTML = has ? tx(key) : ''; }
+      const a = span(n)[0] + 0.02, s = arrive(t, a, 0.45);
+      show(head, has ? clamp(seg(t, a, a + 0.2)) : 0, `translateY(${(1 - s) * 18}px)`);
+    }
+    const setSub = (html) => { if (head.lastChild.innerHTML !== html) head.lastChild.innerHTML = html; };
+
+    // ---------- the pages ----------
+    // A browser window with one or more frames of the test page in it (page.html or article.html), all the same size.
+    // Returns the box, the "over" layer (in the page's own coordinates) and the frames' windows.
+    async function browser({ x, y, w, h, url, pages, parent }) {
+      const box = put(el('div', 'browser', null, `left:${x}px;top:${y}px;width:${w}px;height:${h}px`), parent);
+      box.append(el('div', 'browser-bar', `<span class="dots"><i></i><i></i><i></i></span><span class="url">${url}</span><img class="ext-icon" src="../../icons/icon128.png" alt="">`));
+      const wins = [];
+      for (const src of pages) {
+        const frame = el('iframe', null, null, `height:${h - 40}px`);
+        frame.src = src;
+        box.append(frame);
+        await new Promise((r) => { frame.onload = r; });
+        await until(() => frame.contentWindow.pageReady);
+        wins.push(frame.contentWindow);
+      }
+      const over = put(el('div', 'over'), box);
+      return { box, over, wins, frames: [...box.querySelectorAll('iframe')] };
+    }
+    const picRect = (w) => w.document.getElementById('pic').getBoundingClientRect();
+    // A point in a page's frame, in canvas px (the browser box not transformed).
+    const onCanvas = (box, x, y) => [box.offsetLeft + x, box.offsetTop + 40 + y];
+    const pageSrc = (q) => `page.html?lang=${lang}&${q}`;
+
+    // Chrome's right-click menu with Snap Translate's item, laid out in a page's coordinates.
+    let MENU = null, TR_PICTURE = 'Translate picture';
+    function rightClickMenu(parent, x, y) {
+      const m = MENU[lang] || MENU.en;
+      return put(el('div', 'menu', `<div>${m[0]}</div><div>${m[1]}</div><div>${m[2]}</div><div>${m[3]}</div><hr><div>${m[4]}</div><hr>
+        <div class="ours"><img src="../../icons/icon32.png" alt="">${TR_PICTURE}</div><hr><div>${m[5]}</div>`, `left:${x}px;top:${y}px`), parent);
+    }
+
+    // The overlay's parts in a translated page: the rewritten picture (.frame) and the card.
+    const parts = (w) => ({ frame: w.ui().querySelector('.frame'), card: w.ui().querySelector('.card') });
+    function popCard(card, t, a) {
+      const s = bounce(t, a, 0.4, 1.4);
+      card.style.opacity = clamp(seg(t, a, a + 0.1));
+      card.style.visibility = t >= a ? 'visible' : 'hidden';
+      card.style.scale = `${0.85 + 0.15 * s}`;
+      card.style.transformOrigin = '0 0';
+    }
+    // Rewritten from the left: the picture as it was, then the translation coming in behind a bright line.
+    function wipeIn(frame, line, rect, t, [a, b]) {
+      const u = easeInOut(seg(t, a, b));
+      frame.style.clipPath = `inset(-50px ${(1 - u) * 100}% -50px -50px)`;
+      place(line, { x: rect.left + rect.width * u, y: rect.top, w: 3, h: rect.height });
+      show(line, t > a && t < b + 0.1 ? 1 - seg(t, b, b + 0.1) : 0);
+    }
+
+    // ---------- 1: the old way ----------
+    function shotOldWay() {
+      const L = layer();
+      const icon = (p) => `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+      const icons = [
+        '<path d="M7 3v4M3 7h4m10 0h4M17 3v4m0 10v4m4-4h-4M3 17h4m0 0v4"/><rect x="9" y="9" width="6" height="6" rx="1"/>',
+        '<path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/>',
+        '<path d="M12 16V4m-5 5 5-5 5 5M4 20h16"/>',
+        '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+        '<path d="M9 14 4 9l5-5M4 9h11a5 5 0 0 1 0 10h-3"/>',
+      ];
+      const row = put(el('div', 'steps'), L);
+      const steps = tx('steps').map((s, i) => {
+        if (i) row.append(el('span', 'chev', '›'));
+        return put(el('div', 'step', `<small>${i + 1}</small>${icon(icons[i])}<span>${s}</span>`), row);
+      });
+      const chevs = [...row.querySelectorAll('.chev')];
+      const strike = put(el('div', 'strike'), L);
+      const faster = put(el('div', 'faster', tx('faster')), L);
+      return (t) => {
+        if (!stage(L, t, ...span(1))) return;
+        const gone = seg(t, K.strike, K.strike + 0.3);
+        steps.forEach((e, i) => {
+          const a = K.steps[i], s = bounce(t, a, 0.4, 1.4);
+          show(e, clamp(seg(t, a, a + 0.1)) * (1 - 0.6 * gone), `translateY(${(1 - s) * 18}px) scale(${0.9 + 0.1 * s})`);
+          if (i) show(chevs[i - 1], clamp(seg(t, a - 0.05, a + 0.1)) * (1 - 0.6 * gone));
+        });
+        strike.style.transform = `scaleX(${easeOut(seg(t, K.strike, K.strike + 0.3))})`;
+        strike.style.opacity = t >= K.strike ? 1 : 0;
+        show(faster, clamp(seg(t, K.faster, K.faster + 0.2)), `translateY(${(1 - arrive(t, K.faster)) * 16}px)`);
+      };
+    }
+
+    // ---------- 2, 3: right-click the poster, then the same look up close ----------
+    async function shotsPoster() {
+      const L = layer();
+      L.style.clipPath = 'inset(126px 0 0 0)'; // zoomed in (3), the window stays under the headline
+      const B = await browser({ x: 240, y: 150, w: 800, h: 540, url: 'saigoneats.example/sushi-district-1', parent: L,
+        pages: [pageSrc('pic=poster&size=360&compact=1')] });
+      const w = B.wins[0];
+      await w.translatePicture();
+      noMotion(w);
+      const { frame, card } = parts(w);
+      const r = picRect(w);
+      const scan = put(el('div', 'scan', '<i></i>'), B.over); place(scan, { x: r.left, y: r.top, w: r.width, h: r.height });
+      const line = put(el('div', 'wipe-line'), B.over);
+      const menu = rightClickMenu(B.over, r.left + 200, r.top + 120);
+      const ours = menu.querySelector('.ours');
+      // 3: the divider, with "Original" on its left and Snap Translate on its right.
+      const divider = put(el('div', 'divider', '<b>‹ ›</b>'), B.over);
+      const left = put(el('div', 'side', tx('original')), B.over), right = put(el('div', 'side after', tx('translated')), B.over);
+      const [rx, ry] = onCanvas(B.box, r.left + 200, r.top + 120);
+      const item = () => onCanvas(B.box, r.left + 200 + 60, r.top + 120 + ours.offsetTop + 11);
+      PATH.push({ from: span(2)[0], to: span(3)[0], points: [[K.point[0], 1150, 640], [K.point[1], rx, ry], [K.hover - 0.05, rx, ry], [K.hover + 0.2, ...item()], [K.wipe[1], ...item()], [K.card + 0.5, 1180, 700]] });
+      // Zoomed in on the poster's middle.
+      const Z = 1.4, cx = r.left + r.width / 2, cy = 40 + r.top + r.height / 2, CY = 150 + r.height * Z / 2 + 8; // under the headline
+      return (t) => {
+        if (!stage(L, t, span(2)[0], span(3)[1])) return;
+        const s3 = t >= span(3)[0];
+        // 2
+        show(menu, t >= K.rclick && t < K.pick + 0.08 ? 1 : 0, `scale(${0.96 + 0.04 * arrive(t, K.rclick, 0.15)})`);
+        menu.style.transformOrigin = '0 0';
+        ours.classList.toggle('on', t >= K.hover);
+        const sc = seg(t, ...K.scan);
+        show(scan, t >= K.scan[0] && t < K.wipe[1] ? 1 - seg(t, K.wipe[0], K.wipe[1]) : 0);
+        scan.firstChild.style.left = `${-120 + (r.width + 240) * easeInOut(sc)}px`;
+        if (!s3) {
+          wipeIn(frame, line, r, t, K.wipe);
+          popCard(card, t, K.card);
+          card.style.opacity = t >= K.card ? clamp(seg(t, K.card, K.card + 0.1)) : 0;
+          B.box.style.transform = '';
+          for (const e of [divider, left, right]) show(e, 0);
+          return;
+        }
+        // 3: the card steps aside, the window zooms in, the divider shows the original on its left.
+        card.style.opacity = 0; card.style.visibility = 'hidden';
+        show(line, 0);
+        const z = easeInOut(seg(t, ...K.zoom));
+        B.box.style.transformOrigin = `${cx}px ${cy}px`;
+        B.box.style.transform = `translate(${(640 - (B.box.offsetLeft + cx)) * z}px, ${(CY - (B.box.offsetTop + cy)) * z}px) scale(${lerp(1, Z, z)})`;
+        const D = K.divider;
+        let p = 0;
+        if (t >= D[0][0]) {
+          p = lerp(0, D[0][1], easeOut(seg(t, D[0][0], D[0][0] + 0.45)));
+          for (let i = 1; i < D.length; i++) if (t >= D[i - 1][0]) p = lerp(i === 1 ? p : D[i - 1][1], D[i][1], easeInOut(seg(t, D[i - 1][0] + (i === 1 ? 0.45 : 0), D[i][0])));
+        }
+        frame.style.clipPath = `inset(-50px -50px -50px ${p * r.width}px)`;
+        place(divider, { x: r.left + p * r.width, y: r.top, w: 3, h: r.height });
+        show(divider, t >= D[0][0] ? 1 : 0);
+        Object.assign(left.style, { left: `${r.left + 10}px`, top: `${r.top + r.height - 30}px` });
+        Object.assign(right.style, { left: `${r.left + r.width - right.offsetWidth - 10}px`, top: `${r.top + r.height - 30}px` });
+        const lab = clamp(seg(t, D[0][0] + 0.3, D[0][0] + 0.5));
+        show(left, lab * clamp((p * r.width - left.offsetWidth - 20) / 20)); show(right, lab);
+      };
+    }
+
+    // ---------- 4, 5: drag over the menu, then the list ----------
+    async function shotsMenu() {
+      const L = layer();
+      // Three of the same page: picking (the page dims), translated on the picture, translated as a list.
+      const B = await browser({ x: 240, y: 150, w: 800, h: 540, url: 'saigoneats.example/old-quarter-breakfast', parent: L,
+        pages: [pageSrc('pic=menu&size=340'), pageSrc('pic=menu&size=340'), pageSrc('pic=menu&size=340&view=list')] });
+      const [pick, onPic, list] = B.wins;
+      await pick.startPick();
+      await onPic.translatePicture();
+      await list.translatePicture();
+      for (const w of B.wins) noMotion(w);
+      const pickUi = pick.ui().querySelector('.pick') || pick.ui().firstElementChild;
+      const { frame, card } = parts(onPic);
+      const listCard = parts(list).card, row = list.ui().querySelectorAll('.block')[1];
+      const r = picRect(pick);
+      const sel = put(el('div', 'select'), B.over);
+      const line = put(el('div', 'wipe-line'), B.over);
+      const from = [r.left - 6, r.top - 6], to = [r.right + 6, r.bottom + 6];
+      const segBtn = (w, i) => w.ui().querySelectorAll('.card .segmented button')[i].getBoundingClientRect();
+      const listBtn = segBtn(onPic, 0), rowR = row.getBoundingClientRect();
+      PATH.push({ from: span(4)[0], to: span(6)[0], points: [
+        [K.toStart[0], 1100, 660], [K.toStart[1], ...onCanvas(B.box, ...from)], [K.drag[0], ...onCanvas(B.box, ...from)],
+        [K.drag[1], ...onCanvas(B.box, ...to)], [K.release + 0.6, ...onCanvas(B.box, ...to)],
+        [K.toList[1], ...onCanvas(B.box, listBtn.left + listBtn.width / 2, listBtn.top + listBtn.height / 2)],
+        [K.toRow[0], ...onCanvas(B.box, listBtn.left + listBtn.width / 2, listBtn.top + listBtn.height / 2)],
+        [K.toRow[1], ...onCanvas(B.box, rowR.left + 90, rowR.top + rowR.height / 2)]] });
+      const keys = '<span class="keys"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>T</kbd></span>';
+      return (t) => {
+        if (!stage(L, t, span(4)[0], span(5)[1])) return;
+        const inList = t >= K.list;
+        B.frames[0].style.visibility = t < K.release ? 'visible' : 'hidden';
+        B.frames[1].style.visibility = t >= K.release && !inList ? 'visible' : 'hidden';
+        B.frames[2].style.visibility = inList ? 'visible' : 'hidden';
+        // 4: the keys under the headline, one at a time.
+        if (t < span(5)[0]) {
+          setSub(keys);
+          head.querySelectorAll('kbd').forEach((k, i) => show(k, clamp(seg(t, K.keys[i], K.keys[i] + 0.08)), `scale(${0.7 + 0.3 * bounce(t, K.keys[i], 0.3)})`));
+        } else setSub('');
+        show(pickUi, t >= K.dim ? clamp(seg(t, K.dim, K.dim + 0.15)) : 0);
+        const d = easeInOut(seg(t, ...K.drag));
+        const x2 = lerp(from[0], to[0], d), y2 = lerp(from[1], to[1], d);
+        place(sel, { x: from[0], y: from[1], w: x2 - from[0], h: y2 - from[1] });
+        show(sel, t >= K.drag[0] && t < K.release ? 1 : 0);
+        wipeIn(frame, line, r, t, K.wipe2);
+        popCard(card, t, K.card2);
+        // 5: one line copied.
+        row.classList.toggle('copied', t >= K.copy);
+        listCard.style.scale = '';
+      };
+    }
+
+    // ---------- 6: the whole page ----------
+    async function shotPage() {
+      const L = layer();
+      const art = `article.html?lang=${lang}`;
+      const B = await browser({ x: 240, y: 150, w: 800, h: 540, url: 'saigoneats.example/sushi-saigon', parent: L, pages: [art, art] });
+      const [orig, done] = B.wins;
+      await done.translatePage();
+      noMotion(done);
+      const bar = done.ui().querySelector('.pagebar');
+      const line = put(el('div', 'wipe-line', null, 'height:3px;width:auto;margin:0;left:0;right:0'), B.over);
+      // The real popup, hanging from the toolbar icon, scrolled to Translate this page.
+      const pop = await popup({ x: 0, y: 0, zoom: 1, h: 210, scrollTo: '#page', offset: 70, parent: L });
+      const pw = pop.querySelector('iframe').contentWindow, popY = pw.scrollY;
+      noMotion(pw);
+      pop.style.left = `${B.box.offsetLeft + B.box.offsetWidth - pop.offsetWidth - 6}px`;
+      pop.style.top = `${B.box.offsetTop + 44}px`;
+      const btn = pw.document.getElementById('page').getBoundingClientRect();
+      const iconAt = [B.box.offsetLeft + B.box.offsetWidth - 23, B.box.offsetTop + 20];
+      const btnAt = [pop.offsetLeft + btn.left + btn.width / 2, pop.offsetTop + btn.top + btn.height / 2];
+      PATH.push({ from: span(6)[0], to: span(7)[0], points: [[K.toIcon[0], 1180, 640], [K.toIcon[1], ...iconAt], [K.toPage[0], ...iconAt], [K.toPage[1], ...btnAt], [K.page + 0.3, ...btnAt], [K.sweep[1], 1180, 690]] });
+      const H = B.frames[1].offsetHeight;
+      return (t) => {
+        if (!stage(L, t, ...span(6))) return;
+        if (pw.scrollY !== popY) pw.scrollTo(0, popY); // lost while the layer was hidden
+        show(pop, t >= K.icon && t < K.page + 0.12 ? 1 : 0, `scale(${0.96 + 0.04 * arrive(t, K.icon, 0.2)})`);
+        pop.style.transformOrigin = '100% 0';
+        const u = easeInOut(seg(t, ...K.sweep));
+        B.frames[1].style.clipPath = `inset(0 0 ${(1 - u) * 100}% 0)`;
+        line.style.top = `${u * H}px`;
+        show(line, t > K.sweep[0] && t < K.sweep[1] + 0.1 ? 1 - seg(t, K.sweep[1], K.sweep[1] + 0.1) : 0);
+        const s = bounce(t, K.bar, 0.4, 1.4);
+        bar.style.opacity = clamp(seg(t, K.bar, K.bar + 0.1));
+        bar.style.visibility = t >= K.bar ? 'visible' : 'hidden';
+        bar.style.translate = `0 ${(1 - s) * 30}px`;
+      };
+    }
+
+    // ---------- 7: the translators ----------
+    async function shotTranslators() {
+      const L = layer();
+      const box = await popup({ x: 0, y: 0, zoom: 1.3, crop: 'section:has(.translator)', pad: -1, padEnd: -1, parent: L });
+      const w = box.querySelector('iframe').contentWindow, Y = w.scrollY;
+      noMotion(w);
+      box.style.left = `${640 - box.offsetWidth / 2}px`;
+      box.style.top = `${Math.max(160, 160 + (540 - box.offsetHeight) / 2)}px`;
+      const buttons = [...w.document.querySelectorAll('.translator button')];
+      const at = (i) => { const r = buttons[i].getBoundingClientRect(); return [box.offsetLeft + r.left + r.width / 2, box.offsetTop + r.top + r.height / 2]; };
+      const pts = [[span(7)[0] + 0.2, 1150, 660]];
+      for (const [i, t] of K.providers) pts.push([t - 0.1, ...at(i)], [t + 0.25, ...at(i)]);
+      PATH.push({ from: span(7)[0], to: span(8)[0], points: pts });
+      let shown = -1;
+      return async (t) => {
+        if (!stage(L, t, ...span(7))) return;
+        if (w.scrollY !== Y) w.scrollTo(0, Y); // lost while the layer was hidden
+        let want = 0;
+        for (const [i, a] of K.providers) if (t >= a) want = i;
+        if (want !== shown) { buttons[want].click(); shown = want; await frames(w); }
+      };
+    }
+
+    // ---------- 8: the poster in eight more languages ----------
+    async function shotLanguages() {
+      const L = layer();
+      const codes = [lang === 'cs' ? 'en' : 'cs', 'de', 'ja', 'es', 'ko', 'fr', 'hi', 'zh_CN'];
+      const S = 200, GAP = 36, X0 = 640 - (4 * S + 3 * GAP) / 2;
+      const posters = [];
+      for (const [i, code] of codes.entries()) {
+        const p = put(el('div', 'poster', '<div class="pic"></div><div class="name"></div>', `left:${X0 + (i % 4) * (S + GAP)}px;top:${170 + Math.floor(i / 4) * 262}px`), L);
+        const frame = el('iframe', null, null, 'width:460px;height:500px');
+        frame.src = `page.html?lang=${code}&pic=poster&size=360&compact=1`;
+        p.firstChild.append(frame);
+        await new Promise((r) => { frame.onload = r; });
+        const w = frame.contentWindow;
+        await w.translatePicture();
+        noMotion(w);
+        parts(w).card.style.display = 'none';
+        const r = picRect(w), k = S / r.width;
+        Object.assign(frame.style, { left: `${-r.left * k}px`, top: `${-r.top * k}px`, transform: `scale(${k})` });
+        const c = uiCode(code);
+        p.lastChild.innerHTML = `<span class="flag">${w.snapFlag(c)}</span><span>${w.snapLangName(c, c)}</span>`;
+        posters.push(p);
+      }
+      return (t) => {
+        if (!stage(L, t, ...span(8))) return;
+        posters.forEach((p, i) => {
+          const a = K.posters[i], s = bounce(t, a, 0.45, 1.3);
+          show(p, clamp(seg(t, a, a + 0.1)), `translateY(${(1 - s) * 30}px) scale(${0.85 + 0.15 * s})`);
+        });
+      };
+    }
+
+    // ---------- 9: the end card ----------
+    async function shotEnd() {
+      const L = layer();
+      const glow = put(el('div', null, null, 'position:absolute;left:440px;top:-60px;width:400px;height:400px;border-radius:50%;background:radial-gradient(closest-side, rgb(139 92 246 / .45), transparent)'), L);
+      const icon = put(el('img', null, null, 'position:absolute;left:602px;top:98px;width:76px;height:76px;border-radius:22%;box-shadow:0 13px 40px rgb(0 0 0 / .5)'), L);
+      icon.src = '../../icons/icon.svg';
+      await icon.decode();
+      const title = put(el('h1', 'headline', 'Snap Translate', 'position:absolute;left:0;right:0;top:190px;margin:0;text-align:center;font-size:38px;line-height:1;font-weight:700'), L);
+      const FREE_Y = 244;
+      const flash = put(el('div', null, null, `position:absolute;left:190px;top:${FREE_Y + 75 - 210}px;width:900px;height:420px;border-radius:50%;background:radial-gradient(closest-side, rgb(167 139 250 / .55), transparent)`), L);
+      const free = put(el('p', null, tx('free'), `position:absolute;left:0;right:0;top:${FREE_Y}px;margin:0;text-align:center;font-size:149px;line-height:1;font-weight:800;letter-spacing:-.045em;white-space:nowrap;text-shadow:0 2px 12px rgb(0 0 0 / .5)`), L);
+      const oss = put(el('p', null, tx('oss'), `position:absolute;left:0;right:0;top:${FREE_Y + 174}px;margin:0;text-align:center;font-size:31px;line-height:1;font-weight:500;color:var(--body)`), L);
+      const cta = put(el('div', 'cta', tx('cta')), L);
+      cta.style.left = `${640 - cta.offsetWidth / 2}px`; cta.style.top = '500px';
+      const store = put(el('p', 'sub', tx('store'), 'position:absolute;left:0;right:0;top:595px;margin:0;text-align:center;font-size:19px;color:var(--faint)'), L);
+      return (t) => {
+        if (!stage(L, t, ...span(9))) return;
+        const x = t - K.free, shake = x > 0 ? Math.exp(-x * 12) * (1 - seg(x, 0.15, 0.3)) : 0;
+        L.style.transform = `translate(${6 * shake * Math.sin(x * 90)}px, ${4 * shake * Math.cos(x * 77)}px)`;
+        show(glow, clamp(seg(t, K.logo, K.logo + 0.3)) * (0.85 + 0.15 * Math.sin(t * 2)));
+        show(icon, clamp(seg(t, K.logo, K.logo + 0.08)), `scale(${0.6 + 0.4 * bounce(t, K.logo)})`);
+        show(title, clamp(seg(t, K.title, K.title + 0.2)), `translateY(${(1 - arrive(t, K.title, 0.45)) * 24}px)`);
+        show(free, clamp(seg(t, K.free, K.free + 0.05)), `scale(${1.5 - 0.5 * bounce(t, K.free, 0.4)})`);
+        show(flash, x > 0 ? 0.95 * Math.exp(-x * 2.2) : 0, `scale(${0.7 + 0.5 * easeOut(clamp(x / 1.2))})`);
+        show(oss, clamp(seg(t, K.open, K.open + 0.25)), `translateY(${(1 - arrive(t, K.open)) * 16}px)`);
+        show(cta, clamp(seg(t, K.button, K.button + 0.08)), `scale(${0.6 + 0.4 * bounce(t, K.button)})`);
+        show(store, clamp(seg(t, K.store, K.store + 0.3)));
+      };
+    }
+
+    // ---------- the whole video ----------
+    const DRAWS = [];
+    async function render(t) {
+      drawHead(t);
+      for (const draw of DRAWS) await draw(t);
+      drawCursor(t);
+    }
+
+    window.ready = (async () => {
+      const get = async (url) => { try { const r = await fetch(url); return r.ok ? r.json() : {}; } catch (e) { return {}; } };
+      const [menus, dict] = await Promise.all([get('copy/chrome-menu.json'), ui === 'en' ? {} : get(`../../lib/ui/${ui}.json`), fontsLoaded(lang)]);
+      MENU = menus; TR_PICTURE = dict['Translate picture'] || TR_PICTURE;
+      head = put(el('div', 'frame-head', '<h1 class="headline"></h1><p class="sub"></p>'));
+      for (const build of [shotOldWay, shotsPoster, shotsMenu, shotPage, shotTranslators, shotLanguages, shotEnd]) DRAWS.push(await build());
+      cursor = put(el('div', 'cursor', CURSOR));
+      ripple = put(el('div', 'ripple'));
+      await document.fonts.ready;
+      await render(Number(params.get('t') || 0));
+      await wait(200);
+      window.shotReady = true;
+      return true;
+    })().catch((e) => { window.shotError = e.stack || String(e); });
+  </script>
+</body>
+</html>
