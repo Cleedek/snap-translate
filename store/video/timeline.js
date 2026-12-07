@@ -69,6 +69,20 @@
 {"id":"v08","at":34.75,"room":4.0,"say":"In forty-two languages."},
 {"id":"v09","at":39.08,"room":4.4,"say":"SnapTranslate. Free, and open source."}];
 
+  // The Czech voice-over (8 Dec): the same narrator, at the VO times unless "at" gives a Czech one. Chatterbox can't
+  // speak Czech, so Pocket TTS Czech reads "speak" (English names spelled as they sound, "AI" as "ej áj"; "+" marks two
+  // takes joined) and Chatterbox's voice conversion turns it into the narrator: see voice-cs/README.md (Edge Trim's recipe).
+  // "say" is what is meant, for checking. v09 starts later, so "Stoprocentně" lands on the "100% zdarma" impact.
+  const VO_CS = [{"id":"v01","say":"Screenshot. Uložit. Nahrát. Přečíst. Vrátit se. Pokaždé znovu.","speak":"Skrínšot. Uložit. Nahrát. Přečíst. Vrátit se. + Pokaždé znovu."},
+{"id":"v02","say":"A teď stačí kliknout pravým a obrázek mluví tvým jazykem.","speak":"A teď stačí kliknout pravým, a obrázek mluví tvým jazykem."},
+{"id":"v03","say":"Vypadá stejně. Jako by vznikl v češtině.","speak":"Vypadá stejně. Jako by vznikl v češtině."},
+{"id":"v04","say":"Nebo táhni přes libovolnou část stránky. I přes video.","speak":"Nebo táhni přes libovolnou část stránky. I přes video."},
+{"id":"v05","say":"A každý řádek jde hned zkopírovat.","speak":"A každý řádek jde hned zkopírovat."},
+{"id":"v06","say":"Přelož celou stránku jedním kliknutím. Rozvržení zůstane.","speak":"Přelož celou stránku jedním kliknutím. Rozvržení zůstane."},
+{"id":"v07","say":"Zdarma na začátek. Lepší s AI.","speak":"Zdarma na začátek. Lepší s ej áj."},
+{"id":"v08","say":"Ve dvaačtyřiceti jazycích.","speak":"Ve dvaačtyřiceti jazycích."},
+{"id":"v09","at":39.32,"say":"Snap Translate. Stoprocentně zdarma a open source.","speak":"Snep Trensléjt. Stoprocentně zdarma, a oupn sórs."}];
+
   // ---- sound events (s), shared with audio.mjs ----
   // No whooshes between the shots: the cuts land on the music (Filip, 3 Nov, for Edge Trim).
   function events() {
@@ -91,5 +105,5 @@
     return ev.sort((a, b) => a.t - b.t);
   }
 
-  root.Timeline = { FPS, DURATION, BPM, BEAT, LEN, SHOT, span, at, K, CLICKS, DRAG, STILLS, VO, events, clamp, seg, lerp, easeOut, easeInOut, arrive, bounce };
+  root.Timeline = { FPS, DURATION, BPM, BEAT, LEN, SHOT, span, at, K, CLICKS, DRAG, STILLS, VO, VO_CS, events, clamp, seg, lerp, easeOut, easeInOut, arrive, bounce };
 })(typeof window !== 'undefined' ? window : globalThis);

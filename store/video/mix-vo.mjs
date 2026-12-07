@@ -23,7 +23,9 @@ const args = ["-y", "-loglevel", "error", "-i", bed];
 let f = "";
 lines.forEach((v, i) => {
   args.push("-i", path.join(here, "out", "vo", lang, v.id + ".wav"));
-  const ms = Math.round(v.at * 1000);
+  // A Czech line may start at its own time (VO_CS "at").
+  const own = lang.startsWith("cs") && T.VO_CS ? T.VO_CS.find((c) => c.id === v.id)?.at : undefined;
+  const ms = Math.round((own ?? v.at) * 1000);
   // Trim the silence at both ends of the take and cap the pauses inside it at 0.3 s, then place it; mono voice into both channels.
   f += `[${i + 1}:a]aresample=48000,silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.3:stop_threshold=-42dB:stop_silence=0.3,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,` +
     `${v.tempo ? `atempo=${v.tempo},` : ""}pan=stereo|c0=c0|c1=c0,adelay=${ms}|${ms}[v${i}];`;

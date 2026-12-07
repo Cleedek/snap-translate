@@ -56,11 +56,11 @@ Háček z **A**, prohlídka z **B** (navazuje na screenshoty), a před koncem kr
 | 8 | 0:34,5 | Plakát se přepisuje do dalších jazyků | "In forty-two languages." |
 | 9 | 0:39 | Ikona, "Snap Translate", "100% free", "Open source on GitHub", Add to Chrome | "Snap Translate. Free, and open source." |
 
-Česká verze vznikne ze stejné scény s českými texty, bez hlasu (Chatterbox česky neumí), jako u Subtitle Overlay.
+Česká verze vznikne ze stejné scény s českými texty a s českým hlasem stejného vypravěče (Pocket TTS česky, pak převod na hlas vypravěče, stejně jako u Edge Trim; postup v `voice-cs/README.md`, věty ve `VO_CS` v `timeline.js`).
 
 ## Jak je video vyrobené
 
 - Scéna: `store/src/video.html`, časová osa: `store/video/timeline.js` (obraz, hudba i hlas z ní čtou časy).
 - Hudba: `store/video/audio.mjs`, styl "drive" převzatý ze Subtitle Overlay.
 - Hlas: `store/video/voice.py` (Chatterbox, stejný vzorek hlasu jako Subtitle Overlay, používá jeho Python prostředí), kontrola slov a délek `vo-check.py`, mix `mix-vo.mjs` (stejné hlasitosti jako Subtitle Overlay). Vybrané varianty jsou v `PICK` ve `voice.py`.
-- Celé video: `store/video/render-all.sh` (anglicky), `render-all.sh en cs` (i česky, bez hlasu). Výsledek `store/video/out/snap-translate-promo-<jazyk>-1080p.mp4`.
+- Celé video: `store/video/render-all.sh` (anglicky), `render-all.sh en cs` (i česky, s českým hlasem). Výsledek `store/video/out/snap-translate-promo-<jazyk>-1080p.mp4`.

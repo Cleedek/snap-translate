@@ -1,0 +1,177 @@
+[
+{
+"id": "v01",
+"var": "a",
+"say": "Screenshot. Uložit. Nahrát. Přečíst. Vrátit se. Pokaždé znovu.",
+"speak": "Skrínšot. Uložit. Nahrát. Přečíst. Vrátit se. Pokaždé znovu.",
+"room": 5.2
+},
+{
+"id": "v02",
+"var": "a",
+"say": "Teď stačí kliknout pravým a obrázek mluví tvým jazykem.",
+"speak": "Teď stačí kliknout pravým, a obrázek mluví tvým jazykem.",
+"room": 5.7
+},
+{
+"id": "v03",
+"var": "a",
+"say": "Stejný vzhled. Jako by vznikl v češtině.",
+"speak": "Stejný vzhled. Jako by vznikl v češtině.",
+"room": 3.5
+},
+{
+"id": "v04",
+"var": "a",
+"say": "Nebo táhni přes jakoukoli část stránky. I přes video.",
+"speak": "Nebo táhni přes jakoukoli část stránky. I přes video.",
+"room": 4.7
+},
+{
+"id": "v05",
+"var": "q",
+"say": "Chceš text?",
+"speak": "Chceš text?",
+"room": 1.2
+},
+{
+"id": "v05",
+"var": "a",
+"say": "Každý řádek jde hned zkopírovat.",
+"speak": "Každý řádek jde hned zkopírovat.",
+"room": 2.5
+},
+{
+"id": "v06",
+"var": "a",
+"say": "Přelož celou stránku jedním kliknutím. Rozvržení zůstane.",
+"speak": "Přelož celou stránku jedním kliknutím. Rozvržení zůstane.",
+"room": 5.7
+},
+{
+"id": "v07",
+"var": "a",
+"say": "Zdarma na začátek. Chytřejší s AI.",
+"speak": "Zdarma na začátek. Chytřejší s ej áj.",
+"room": 3.7
+},
+{
+"id": "v08",
+"var": "a",
+"say": "Ve dvaačtyřiceti jazycích.",
+"speak": "Ve dvaačtyřiceti jazycích.",
+"room": 4.0
+},
+{
+"id": "v09",
+"var": "a",
+"say": "Snap Translate. Stoprocentně zdarma a open source.",
+"speak": "Snep Trensléjt. Stoprocentně zdarma, a oupn sórs.",
+"room": 4.4
+},
+{
+"id": "v09",
+"var": "b",
+"say": "Snap Translate. Stoprocentně zdarma a open source.",
+"speak": "Snep Translejt. Stoprocentně zdarma, a oupn sórs.",
+"room": 4.4
+},
+{
+"id": "v01",
+"var": "t",
+"say": "Pokaždé znovu.",
+"speak": "Pokaždé znovu.",
+"room": 1.0
+},
+{
+"id": "v01",
+"var": "u",
+"say": "Pokaždé.",
+"speak": "Pokaždé.",
+"room": 1.0
+},
+{
+"id": "v02",
+"var": "b",
+"say": "A teď stačí kliknout pravým a obrázek mluví tvým jazykem.",
+"speak": "A teď stačí kliknout pravým, a obrázek mluví tvým jazykem.",
+"room": 5.7
+},
+{
+"id": "v03",
+"var": "b",
+"say": "Vypadá stejně. Jako by vznikl v češtině.",
+"speak": "Vypadá stejně. Jako by vznikl v češtině.",
+"room": 3.5
+},
+{
+"id": "v03",
+"var": "c",
+"say": "Stejné barvy i písmo. Jako by vznikl v češtině.",
+"speak": "Stejné barvy, i písmo. Jako by vznikl v češtině.",
+"room": 3.5
+},
+{
+"id": "v04",
+"var": "b",
+"say": "Nebo táhni přes libovolnou část stránky. I přes video.",
+"speak": "Nebo táhni přes libovolnou část stránky. I přes video.",
+"room": 4.7
+},
+{
+"id": "v05",
+"var": "r",
+"say": "Potřebuješ text?",
+"speak": "Potřebuješ text?",
+"room": 1.2
+},
+{
+"id": "v05",
+"var": "s",
+"say": "Chceš ten text?",
+"speak": "Chceš ten text?",
+"room": 1.2
+},
+{
+"id": "v05",
+"var": "u",
+"say": "A co text?",
+"speak": "A co text?",
+"room": 1.2
+},
+{
+"id": "v07",
+"var": "b",
+"say": "Zdarma na začátek. S AI ještě chytřejší.",
+"speak": "Zdarma na začátek. S ej áj ještě chytřejší.",
+"room": 3.7
+},
+{
+"id": "v07",
+"var": "c",
+"say": "Zdarma na začátek. Lepší s AI.",
+"speak": "Zdarma na začátek. Lepší s ej áj.",
+"room": 3.7
+},
+{
+"id": "v05",
+"var": "b",
+"say": "A každý řádek jde hned zkopírovat.",
+"speak": "A každý řádek jde hned zkopírovat.",
+"room": 3.75
+},
+{
+"id": "v05",
+"var": "c",
+"say": "Text si zkopíruješ po řádcích.",
+"speak": "Text si zkopíruješ po řádcích.",
+"room": 3.75
+},
+{
+"id": "v05",
+"var": "d",
+"say": "Chceš jen ten text? Každý řádek jde zkopírovat.",
+"speak": "Chceš jen ten text? Každý řádek jde zkopírovat.",
+"room": 3.75
+}
+]
