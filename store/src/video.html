@@ -439,7 +439,6 @@
     // ---------- 9: the end card ----------
     async function shotEnd() {
       const L = layer();
-      const glow = put(el('div', null, null, 'position:absolute;left:440px;top:-60px;width:400px;height:400px;border-radius:50%;background:radial-gradient(closest-side, rgb(139 92 246 / .45), transparent)'), L);
       const icon = put(el('img', null, null, 'position:absolute;left:602px;top:98px;width:76px;height:76px;border-radius:22%;box-shadow:0 13px 40px rgb(0 0 0 / .5)'), L);
       icon.src = '../../icons/icon.svg';
       await icon.decode();
@@ -455,7 +454,6 @@
         if (!stage(L, t, ...span(9))) return;
         const x = t - K.free, shake = x > 0 ? Math.exp(-x * 12) * (1 - seg(x, 0.15, 0.3)) : 0;
         L.style.transform = `translate(${6 * shake * Math.sin(x * 90)}px, ${4 * shake * Math.cos(x * 77)}px)`;
-        show(glow, clamp(seg(t, K.logo, K.logo + 0.3)) * (0.85 + 0.15 * Math.sin(t * 2)));
         show(icon, clamp(seg(t, K.logo, K.logo + 0.08)), `scale(${0.6 + 0.4 * bounce(t, K.logo)})`);
         show(title, clamp(seg(t, K.title, K.title + 0.2)), `translateY(${(1 - arrive(t, K.title, 0.45)) * 24}px)`);
         show(free, clamp(seg(t, K.free, K.free + 0.05)), `scale(${1.5 - 0.5 * bounce(t, K.free, 0.4)})`);

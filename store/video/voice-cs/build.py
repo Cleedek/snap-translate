@@ -1,5 +1,5 @@
-# Builds the Czech voice-over from the chosen takes: drops a lone click before the speech, trims, joins v01 from two
-# takes (the five steps + "Pokaždé znovu.") and writes store/video/out/vo/cs/<id>.wav. Run in the working folder (README).
+# Builds the Czech voice-over from the chosen takes: drops a lone click before the speech, trims, joins v02 from two
+# takes ("Jde to rychleji." + "Teď stačí…") and writes store/video/out/vo/cs/<id>.wav. Run in the working folder (README).
 import os, numpy as np, librosa, soundfile as sf
 V = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "out", "vo", "cs")
 SR = 24000
@@ -14,8 +14,9 @@ def clean(p): return trim(declick(load(p)))
 def join(a, b, gap=0.15): return np.concatenate([a, np.zeros(int(gap * SR)), b])
 # Chosen 8 Dec, checked with score.py (Whisper hears the right words; "skopírovat" = "zkopírovat" by ear).
 PICK = {
-    "v01": ("out/vc/zenisek-t6-v01a_s4.wav", "r2/vc/zenisek-t6-v01t_s4.wav"),
-    "v02": "r2/vc/zenisek-t6-v02b_s4.wav",
+    # 8 Dec, Filip: the opening no longer reads the five steps; "Jde to rychleji." as the screen says it, then line 2.
+    "v01": "r4/vc/zenisek-t6-v01n_s2.wav",
+    "v02": ("r4/vc/zenisek-t6-v02f_s4.wav", "r4/vc/zenisek-t6-v02t_s2.wav"),
     "v03": "r2/vc/zenisek-t3-v03b_s4.wav",
     "v04": "r2/vc/zenisek-t3-v04b_s4.wav",
     "v05": "r3/vc/zenisek-t3-v05b_s4.wav",

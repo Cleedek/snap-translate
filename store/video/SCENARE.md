@@ -46,8 +46,8 @@ Háček z **A**, prohlídka z **B** (navazuje na screenshoty), a před koncem kr
 
 | # | Čas | Co je vidět | Voice-over (EN) |
 |---|---|---|---|
-| 1 | 0:00 | Šest kroků starého postupu naskakuje do řady, pak se přeškrtnou | "Screenshot. Save. Upload. Read. Come back. Every time." |
-| 2 | 0:05,5 | Saigon Eats s vietnamským plakátem, pravé tlačítko, Translate picture, plakát se přepíše do angličtiny | "Now just right-click. The picture speaks your language." |
+| 1 | 0:00 | Kroky starého postupu naskakují do řady (hlas je nečte, jen obrazovka), pak se přeškrtnou a naskočí "There's a faster way." | "Here's how you've been doing it." … (pauza) … "There's a faster way." |
+| 2 | 0:05,5 | Saigon Eats s vietnamským plakátem, pravé tlačítko, Translate picture, plakát se přepíše do angličtiny | "Now just right-click, and the picture speaks your language." |
 | 3 | 0:11,5 | Přiblížení plakátu, přepínání originál / překlad | "Same colours, same size. As if it was made in English." |
 | 4 | 0:15,5 | Alt Shift T, stránka ztmavne, tažení přes jídelní lístek, přeloženo na místě | "Or drag over any part of the page." |
 | 5 | 0:20,5 | Zobrazení Seznam, klik na řádek, "Copied" | "Every line is ready to copy." |

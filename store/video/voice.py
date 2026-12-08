@@ -27,7 +27,8 @@ want = args or [v["id"] for v in VO]
 EMOTION, PACE = 0.6, 0.7
 # line id -> seed of the take used (the first seed if not listed)
 # Checked with vo-check.py on 2026-12-07: right words, fits its shot (v01 with shot 1 made 5.5 s), "Snap Translate" without a pause.
-PICK = {"v01": 3, "v02": 3, "v03": 1, "v04": 3, "v05": 3, "v06": 3, "v07": 1, "v08": 3, "v09": 3}
+# 8 Dec: new opening (v01 "Here's how you've been doing it.", v02 starts with "There's a faster way."), seeds 1-6, checked.
+PICK = {"v01": 4, "v02": 3, "v03": 1, "v04": 3, "v05": 3, "v06": 3, "v07": 1, "v08": 3, "v09": 3}
 
 device = "mps" if torch.backends.mps.is_available() else "cpu"
 model = ChatterboxTTS.from_pretrained(device=device)

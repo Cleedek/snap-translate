@@ -26,7 +26,8 @@
 
   // ---- the moments (s) ----
   const K = {
-    // 1: five steps of the old way, each on its word in the voice (v01, take 3), struck through on "every time".
+    // 1: five steps of the old way pop up in the pause after "Here's how you've been doing it" (8 Dec: the voice no
+    // longer reads them, the screen does), struck through, then "There's a faster way" as the voice says it (v02).
     steps: [0.2, 1.24, 2.18, 3.1, 3.74].map((d) => at(1, d)), strike: at(1, 4.26), faster: at(1, 4.75),
     // 2: the pointer comes to the poster, right-click, down to Translate picture, the text is read, then rewritten.
     point: [at(2, 0.2), at(2, 0.85)], rclick: at(2, 0.95), hover: at(2, 1.3), pick: at(2, 1.7),
@@ -59,8 +60,8 @@
   // ---- the voice-over (English; voice.py reads this list, mix-vo.mjs places each line at "at") ----
   // room: seconds until the next line or the shot's end, the most a take may last. Plain JSON, so voice.py can read it.
   // The name is spelled "SnapTranslate" on purpose: written as two words, Subtitle Overlay's voice paused between them.
-  const VO = [{"id":"v01","at":0.2,"room":5.2,"say":"Screenshot. Save. Upload. Read. Come back. Every time."},
-{"id":"v02","at":5.65,"room":5.7,"say":"Now just right-click, and the picture speaks your language."},
+  const VO = [{"id":"v01","at":0.2,"room":4.4,"say":"Here's how you've been doing it."},
+{"id":"v02","at":4.75,"room":6.6,"say":"There's a faster way. Now just right-click, and the picture speaks your language."},
 {"id":"v03","at":11.9,"room":3.5,"say":"Same look. As if it was made in English."},
 {"id":"v04","at":15.65,"room":4.7,"say":"Or drag over any part of the page. Video frames too."},
 {"id":"v05","at":20.65,"room":3.75,"say":"Want the text? Every line is ready to copy."},
@@ -73,8 +74,8 @@
   // speak Czech, so Pocket TTS Czech reads "speak" (English names spelled as they sound, "AI" as "ej áj"; "+" marks two
   // takes joined) and Chatterbox's voice conversion turns it into the narrator: see voice-cs/README.md (Edge Trim's recipe).
   // "say" is what is meant, for checking. v09 starts later, so "Stoprocentně" lands on the "100% zdarma" impact.
-  const VO_CS = [{"id":"v01","say":"Screenshot. Uložit. Nahrát. Přečíst. Vrátit se. Pokaždé znovu.","speak":"Skrínšot. Uložit. Nahrát. Přečíst. Vrátit se. + Pokaždé znovu."},
-{"id":"v02","say":"A teď stačí kliknout pravým a obrázek mluví tvým jazykem.","speak":"A teď stačí kliknout pravým, a obrázek mluví tvým jazykem."},
+  const VO_CS = [{"id":"v01","say":"Doteď to nejspíš vypadalo takhle.","speak":"Doteď to nejspíš vypadalo takhle."},
+{"id":"v02","say":"Jde to rychleji. Teď stačí kliknout pravým a obrázek mluví tvým jazykem.","speak":"Jde to rychleji. + Teď stačí kliknout pravým, a obrázek mluví tvým jazykem."},
 {"id":"v03","say":"Vypadá stejně. Jako by vznikl v češtině.","speak":"Vypadá stejně. Jako by vznikl v češtině."},
 {"id":"v04","say":"Nebo táhni přes libovolnou část stránky. I přes video.","speak":"Nebo táhni přes libovolnou část stránky. I přes video."},
 {"id":"v05","say":"A každý řádek jde hned zkopírovat.","speak":"A každý řádek jde hned zkopírovat."},

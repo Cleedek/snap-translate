@@ -173,5 +173,40 @@
 "say": "Chceš jen ten text? Každý řádek jde zkopírovat.",
 "speak": "Chceš jen ten text? Každý řádek jde zkopírovat.",
 "room": 3.75
+},
+{
+"id": "v01",
+"var": "n",
+"say": "Doteď to nejspíš vypadalo takhle.",
+"speak": "Doteď to nejspíš vypadalo takhle.",
+"room": 4.2
+},
+{
+"id": "v02",
+"var": "f",
+"say": "Jde to rychleji.",
+"speak": "Jde to rychleji.",
+"room": 1.2
+},
+{
+"id": "v02",
+"var": "g",
+"say": "Ale jde to rychleji.",
+"speak": "Ale jde to rychleji.",
+"room": 1.4
+},
+{
+"id": "v02",
+"var": "h",
+"say": "Jde to ale rychleji.",
+"speak": "Jde to ale rychleji.",
+"room": 1.4
+},
+{
+"id": "v02",
+"var": "t",
+"say": "Teď stačí kliknout pravým a obrázek mluví tvým jazykem.",
+"speak": "Teď stačí kliknout pravým, a obrázek mluví tvým jazykem.",
+"room": 4.6
 }
 ]
