@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "পুরো পৃষ্ঠা অনুবাদ করুন: লেখা পৃষ্ঠার ভেতরেই বদলে যায়।",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "AI অনুবাদকের সঙ্গে আগে Google-এর একটি দ্রুত খসড়া আসে, তারপর AI সেটি উন্নত করে।",
  "\"On picture\" translates real page text right in the page.": "\"ছবিতে\" পৃষ্ঠার আসল লেখা পৃষ্ঠার ভেতরেই অনুবাদ করে।",
+ "\"On picture\" now finds light text on dark buttons.": "\"ছবিতে\" এখন গাঢ় বোতামের উপর হালকা লেখাও খুঁজে পায়।",
+ "Big headings in screenshots come out the right size.": "স্ক্রিনশটের বড় শিরোনাম এখন সঠিক আকারে আসে।",
+ "\"On picture\" works with a local model too.": "\"ছবিতে\" লোকাল মডেলেও কাজ করে।",
  "A sushi restaurant poster with text in another language": "অন্য ভাষার লেখাসহ একটি সুশি রেস্তোরাঁর পোস্টার"
 }

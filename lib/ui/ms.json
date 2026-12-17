@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Terjemah seluruh halaman: teks berubah terus di dalam halaman.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "Dengan penterjemah AI, draf pantas daripada Google muncul dahulu, kemudian AI memperbaikinya.",
  "\"On picture\" translates real page text right in the page.": "\"Pada gambar\" menterjemah teks sebenar halaman terus di dalam halaman.",
+ "\"On picture\" now finds light text on dark buttons.": "\"Pada gambar\" kini menemui teks cerah pada butang gelap.",
+ "Big headings in screenshots come out the right size.": "Tajuk besar dalam tangkapan skrin kini bersaiz tepat.",
+ "\"On picture\" works with a local model too.": "\"Pada gambar\" juga berfungsi dengan model tempatan.",
  "A sushi restaurant poster with text in another language": "Poster restoran sushi dengan teks dalam bahasa lain"
 }

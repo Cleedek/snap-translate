@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Išverskite visą puslapį: tekstas pasikeičia tiesiai puslapyje.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "Su DI vertėju pirmiausia atsiranda greitas Google juodraštis, o DI jį patobulina.",
  "\"On picture\" translates real page text right in the page.": "\"Paveikslėlyje\" išverčia tikrąjį puslapio tekstą tiesiai puslapyje.",
+ "\"On picture\" now finds light text on dark buttons.": "\"Paveikslėlyje\" dabar randa šviesų tekstą ant tamsių mygtukų.",
+ "Big headings in screenshots come out the right size.": "Didelės antraštės ekrano kopijose būna tinkamo dydžio.",
+ "\"On picture\" works with a local model too.": "\"Paveikslėlyje\" veikia ir su vietiniu modeliu.",
  "A sushi restaurant poster with text in another language": "Suši restorano plakatas su tekstu kita kalba"
 }

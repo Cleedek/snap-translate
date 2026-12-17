@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "페이지 전체 번역: 글자가 페이지 안에서 바로 바뀝니다.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "AI 번역기를 쓰면 먼저 Google의 빠른 초안이 나오고, AI가 이를 다듬습니다.",
  "\"On picture\" translates real page text right in the page.": "\"이미지 위\"는 페이지의 실제 글자를 페이지 안에서 바로 번역합니다.",
+ "\"On picture\" now finds light text on dark buttons.": "\"이미지 위\"가 이제 어두운 버튼 위의 밝은 글자도 찾아냅니다.",
+ "Big headings in screenshots come out the right size.": "스크린샷의 큰 제목이 알맞은 크기로 나옵니다.",
+ "\"On picture\" works with a local model too.": "\"이미지 위\"는 로컬 모델에서도 작동합니다.",
  "A sushi restaurant poster with text in another language": "다른 언어로 된 글자가 있는 초밥집 포스터"
 }

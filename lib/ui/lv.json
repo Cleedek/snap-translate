@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Tulkojiet visu lapu: teksts mainās tieši lapā.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "Ar MI tulkotāju vispirms nāk ātrs Google melnraksts, un pēc tam MI to uzlabo.",
  "\"On picture\" translates real page text right in the page.": "\"Attēlā\" tulko lapas īsto tekstu tieši lapā.",
+ "\"On picture\" now finds light text on dark buttons.": "\"Attēlā\" tagad atrod gaišu tekstu uz tumšām pogām.",
+ "Big headings in screenshots come out the right size.": "Lielie virsraksti ekrānuzņēmumos ir pareizā izmērā.",
+ "\"On picture\" works with a local model too.": "\"Attēlā\" darbojas arī ar lokālu modeli.",
  "A sushi restaurant poster with text in another language": "Suši restorāna plakāts ar tekstu citā valodā"
 }

@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Μεταφράστε ολόκληρη σελίδα: το κείμενο αλλάζει μέσα στην ίδια τη σελίδα.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "Με μεταφραστή AI, έρχεται πρώτα ένα γρήγορο προσχέδιο από το Google και μετά το AI το βελτιώνει.",
  "\"On picture\" translates real page text right in the page.": "Το \"Στην εικόνα\" μεταφράζει το πραγματικό κείμενο της σελίδας μέσα στη σελίδα.",
+ "\"On picture\" now finds light text on dark buttons.": "Το \"Στην εικόνα\" βρίσκει πλέον ανοιχτόχρωμο κείμενο σε σκούρα κουμπιά.",
+ "Big headings in screenshots come out the right size.": "Οι μεγάλοι τίτλοι στα στιγμιότυπα οθόνης βγαίνουν στο σωστό μέγεθος.",
+ "\"On picture\" works with a local model too.": "Το \"Στην εικόνα\" λειτουργεί και με τοπικό μοντέλο.",
  "A sushi restaurant poster with text in another language": "Αφίσα εστιατορίου σούσι με κείμενο σε άλλη γλώσσα"
 }

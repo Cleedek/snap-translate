@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Isalin ang buong page: nagbabago ang teksto mismo sa page.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "Sa AI na tagasalin, nauuna ang mabilis na draft mula sa Google, saka ito pinapaganda ng AI.",
  "\"On picture\" translates real page text right in the page.": "Isinasalin ng \"Sa larawan\" ang totoong teksto ng page mismo sa page.",
+ "\"On picture\" now finds light text on dark buttons.": "Nahahanap na ng \"Sa larawan\" ang mapusyaw na teksto sa madidilim na button.",
+ "Big headings in screenshots come out the right size.": "Tama na ang laki ng malalaking heading sa mga screenshot.",
+ "\"On picture\" works with a local model too.": "Gumagana rin ang \"Sa larawan\" sa isang lokal na model.",
  "A sushi restaurant poster with text in another language": "Poster ng isang sushi restaurant na may tekstong nasa ibang wika"
 }

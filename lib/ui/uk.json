@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Перекладайте цілу сторінку: текст змінюється просто на сторінці.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "З ШІ-перекладачем спершу з’являється швидка чернетка від Google, а потім ШІ її покращує.",
  "\"On picture\" translates real page text right in the page.": "\"На зображенні\" перекладає справжній текст сторінки просто на сторінці.",
+ "\"On picture\" now finds light text on dark buttons.": "\"На зображенні\" тепер знаходить світлий текст на темних кнопках.",
+ "Big headings in screenshots come out the right size.": "Великі заголовки на знімках екрана мають правильний розмір.",
+ "\"On picture\" works with a local model too.": "\"На зображенні\" працює і з локальною моделлю.",
  "A sushi restaurant poster with text in another language": "Плакат суші-ресторану з текстом іншою мовою"
 }

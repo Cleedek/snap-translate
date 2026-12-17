@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Prevedite cijelu stranicu: tekst se mijenja izravno na stranici.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "S AI prevoditeljem prvo stiže brzi nacrt od Googlea, a zatim ga AI poboljša.",
  "\"On picture\" translates real page text right in the page.": "\"Na slici\" prevodi pravi tekst stranice izravno na stranici.",
+ "\"On picture\" now finds light text on dark buttons.": "\"Na slici\" sada pronalazi svijetli tekst na tamnim gumbima.",
+ "Big headings in screenshots come out the right size.": "Veliki naslovi na snimkama zaslona dobivaju pravu veličinu.",
+ "\"On picture\" works with a local model too.": "\"Na slici\" radi i s lokalnim modelom.",
  "A sushi restaurant poster with text in another language": "Plakat sushi restorana s tekstom na drugom jeziku"
 }

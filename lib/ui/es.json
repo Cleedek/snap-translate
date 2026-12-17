@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Traduce una página entera: el texto cambia dentro de la propia página.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "Con un traductor de IA, primero llega un borrador rápido de Google y luego la IA lo mejora.",
  "\"On picture\" translates real page text right in the page.": "\"En la imagen\" traduce el texto real de la página dentro de la propia página.",
+ "\"On picture\" now finds light text on dark buttons.": "\"En la imagen\" ahora encuentra texto claro sobre botones oscuros.",
+ "Big headings in screenshots come out the right size.": "Los títulos grandes de las capturas salen del tamaño correcto.",
+ "\"On picture\" works with a local model too.": "\"En la imagen\" también funciona con un modelo local.",
  "A sushi restaurant poster with text in another language": "Un cartel de un restaurante de sushi con texto en otro idioma"
 }

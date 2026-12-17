@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "ページ全体を翻訳：文字がページの中でそのまま置き換わります。",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "AI翻訳では、まず Google のすばやい下訳が表示され、そのあと AI が仕上げます。",
  "\"On picture\" translates real page text right in the page.": "\"画像上\" は、ページ本来の文字をページの中でそのまま翻訳します。",
+ "\"On picture\" now finds light text on dark buttons.": "\"画像上\" が暗いボタンの上の明るい文字も見つけるようになりました。",
+ "Big headings in screenshots come out the right size.": "スクリーンショットの大きな見出しが正しいサイズで表示されます。",
+ "\"On picture\" works with a local model too.": "\"画像上\" はローカルモデルでも使えます。",
  "A sushi restaurant poster with text in another language": "別の言語の文字が書かれた寿司店のポスター"
 }

@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Fordítson le egy teljes oldalt: a szöveg közvetlenül az oldalon változik meg.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "AI-fordítóval először egy gyors Google-vázlat érkezik, majd az AI feljavítja.",
  "\"On picture\" translates real page text right in the page.": "\"A képen\" az oldal valódi szövegét közvetlenül az oldalon fordítja le.",
+ "\"On picture\" now finds light text on dark buttons.": "\"A képen\" most már a sötét gombokon lévő világos szöveget is megtalálja.",
+ "Big headings in screenshots come out the right size.": "A képernyőképek nagy címsorai a megfelelő méretben jelennek meg.",
+ "\"On picture\" works with a local model too.": "\"A képen\" helyi modellel is működik.",
  "A sushi restaurant poster with text in another language": "Egy sushiétterem plakátja más nyelvű szöveggel"
 }

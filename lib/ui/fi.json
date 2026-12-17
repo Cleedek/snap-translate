@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Käännä koko sivu: teksti vaihtuu suoraan sivulla.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "Tekoälykääntäjän kanssa tulee ensin nopea luonnos Googlelta, ja tekoäly parantaa sitä.",
  "\"On picture\" translates real page text right in the page.": "\"Kuvassa\" kääntää sivun oikean tekstin suoraan sivulla.",
+ "\"On picture\" now finds light text on dark buttons.": "\"Kuvassa\" löytää nyt vaalean tekstin tummista painikkeista.",
+ "Big headings in screenshots come out the right size.": "Kuvakaappausten isot otsikot tulevat oikean kokoisina.",
+ "\"On picture\" works with a local model too.": "\"Kuvassa\" toimii myös paikallisella mallilla.",
  "A sushi restaurant poster with text in another language": "Sushiravintolan juliste, jossa on tekstiä toisella kielellä"
 }

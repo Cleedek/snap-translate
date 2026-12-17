@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Oversæt en hel side: teksten skifter direkte på siden.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "Med en AI-oversætter kommer der først et hurtigt udkast fra Google, som AI'en derefter forbedrer.",
  "\"On picture\" translates real page text right in the page.": "\"På billedet\" oversætter sidens rigtige tekst direkte på siden.",
+ "\"On picture\" now finds light text on dark buttons.": "\"På billedet\" finder nu lys tekst på mørke knapper.",
+ "Big headings in screenshots come out the right size.": "Store overskrifter i skærmbilleder får den rigtige størrelse.",
+ "\"On picture\" works with a local model too.": "\"På billedet\" virker også med en lokal model.",
  "A sushi restaurant poster with text in another language": "En plakat for en sushirestaurant med tekst på et andet sprog"
 }

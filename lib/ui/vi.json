@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Dịch cả trang: chữ thay đổi ngay trong trang.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "Với trình dịch AI, bản nháp nhanh của Google hiện ra trước, rồi AI sửa cho hay hơn.",
  "\"On picture\" translates real page text right in the page.": "\"Trên ảnh\" dịch chữ thật của trang ngay trong trang.",
+ "\"On picture\" now finds light text on dark buttons.": "\"Trên ảnh\" giờ tìm được cả chữ sáng trên nút tối.",
+ "Big headings in screenshots come out the right size.": "Tiêu đề lớn trong ảnh chụp màn hình có đúng cỡ chữ.",
+ "\"On picture\" works with a local model too.": "\"Trên ảnh\" cũng chạy được với mô hình cục bộ.",
  "A sushi restaurant poster with text in another language": "Áp phích nhà hàng sushi có chữ bằng ngôn ngữ khác"
 }

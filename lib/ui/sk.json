@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Preložte celú stránku: text sa mení priamo na stránke.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "S AI prekladačom príde najprv rýchly koncept od Googlu a AI ho potom vylepší.",
  "\"On picture\" translates real page text right in the page.": "\"V obrázku\" prekladá skutočný text stránky priamo na stránke.",
+ "\"On picture\" now finds light text on dark buttons.": "\"V obrázku\" teraz nájde aj svetlý text na tmavých tlačidlách.",
+ "Big headings in screenshots come out the right size.": "Veľké nadpisy na snímkach obrazovky majú správnu veľkosť.",
+ "\"On picture\" works with a local model too.": "\"V obrázku\" funguje aj s lokálnym modelom.",
  "A sushi restaurant poster with text in another language": "Plagát sushi reštaurácie s textom v inom jazyku"
 }

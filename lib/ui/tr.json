@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "Bütün bir sayfayı çevirin: metin doğrudan sayfanın içinde değişir.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "Yapay zekâ çevirmeniyle önce Google'dan hızlı bir taslak gelir, sonra yapay zekâ onu iyileştirir.",
  "\"On picture\" translates real page text right in the page.": "\"Resimde\", sayfanın gerçek metnini doğrudan sayfanın içinde çevirir.",
+ "\"On picture\" now finds light text on dark buttons.": "\"Resimde\" artık koyu düğmelerdeki açık renkli metni de buluyor.",
+ "Big headings in screenshots come out the right size.": "Ekran görüntülerindeki büyük başlıklar doğru boyutta çıkıyor.",
+ "\"On picture\" works with a local model too.": "\"Resimde\" yerel bir modelle de çalışır.",
  "A sushi restaurant poster with text in another language": "Başka bir dilde metin bulunan bir suşi restoranı afişi"
 }

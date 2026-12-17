@@ -191,5 +191,8 @@
  "Translate a whole page: the text changes right in the page.": "کل صفحه را ترجمه کنید: متن درست در خود صفحه عوض می‌شود.",
  "With an AI translator, a quick Google draft comes first and the AI improves it.": "با مترجم هوش مصنوعی، اول یک پیش‌نویس سریع از Google می‌آید و بعد هوش مصنوعی آن را بهتر می‌کند.",
  "\"On picture\" translates real page text right in the page.": "\"روی تصویر\" متن واقعی صفحه را درست در خود صفحه ترجمه می‌کند.",
+ "\"On picture\" now finds light text on dark buttons.": "\"روی تصویر\" حالا متن روشن روی دکمه‌های تیره را هم پیدا می‌کند.",
+ "Big headings in screenshots come out the right size.": "تیترهای بزرگ در اسکرین‌شات‌ها با اندازهٔ درست نمایش داده می‌شوند.",
+ "\"On picture\" works with a local model too.": "\"روی تصویر\" با مدل محلی هم کار می‌کند.",
  "A sushi restaurant poster with text in another language": "پوستر یک رستوران سوشی با متنی به زبانی دیگر"
 }

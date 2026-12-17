@@ -1,0 +1,1 @@
+(() => { if(!location.href.includes("webstore/devconsole")) return "WRONG TAB"; const b=[...document.querySelectorAll("button")].find(b=>b.textContent.trim()==="Save draft"); for (const t of ["pointerdown","mousedown","pointerup","mouseup","click"]) b.dispatchEvent(new MouseEvent(t,{bubbles:true,cancelable:true,view:window})); return "pressed"; })()

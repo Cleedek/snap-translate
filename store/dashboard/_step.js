@@ -1,0 +1,1 @@
+document.querySelector('[data-image-upload-type="4"]:not([data-is-global])').querySelectorAll('[data-image-key]').length
