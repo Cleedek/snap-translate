@@ -1,5 +1,11 @@
-// Snap Translate: reads the text in a picture on this computer (Tesseract.js),
-// for the free Quick translator. Nothing here goes to the network.
+// Snap Translate: reads the text in a picture on this computer, for the free Quick translator.
+// Nothing here goes to the network. Two readers, each for what it reads best: the fast one
+// (lib/fast-reader.js) finds the lines and reads about thirty languages, and Tesseract.js reads the
+// Vietnamese lines, whose tones the fast one has no letters for. If the fast one can't start,
+// Tesseract reads the whole picture on its own (readSlowly).
+
+const fast = import('./lib/fast-reader.js');
+fast.catch(() => {}); // read falls back
 
 let readers = null; // started once, then reused: loading the language data takes a moment
 
@@ -19,7 +25,7 @@ function startReaders() {
     // Left to itself the reader takes the whole picture as one block of text, like a scanned
     // page. Web pages and photos have text in many separate places (titles, buttons, labels on
     // a pack): the automatic layout finds each of them, and reads more of it right.
-    await worker.setParameters({ tessedit_pageseg_mode: Tesseract.PSM.AUTO });
+    // Set before each picture (layout), as single lines are read with the same workers.
     return worker;
   });
   readers = Promise.all([start(), start(), start()]).catch((e) => { readers = null; throw e; });
@@ -28,7 +34,12 @@ function startReaders() {
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   if (msg.target !== 'offscreen') return false;
-  if (msg.type === 'warm') { (readers || startReaders()).catch(() => {}); reply({ ok: true }); return false; }
+  // One after the other: started together, they slow each other down, and the fast one is needed first.
+  if (msg.type === 'warm') {
+    fast.then((f) => f.warm()).catch(() => {}).then(() => readers || startReaders()).catch(() => {});
+    reply({ ok: true });
+    return false;
+  }
   if (msg.type !== 'ocr') return false;
   read(msg.img).then((blocks) => reply({ ok: true, blocks }), (e) => reply({ ok: false, error: String(e && e.message || e) }));
   return true;
@@ -37,30 +48,118 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
 // One block per paragraph, each line with its own place in the picture (0 to 1000,
 // like the AI translators), so a translation can be painted line by line.
 async function read(img) {
-  const [one, two, three] = await (readers || startReaders());
   // The picture's bytes, handed to the reader as they are (a data URL would be decoded again, slowly).
   const bytes = Uint8Array.from(atob(img.data), (c) => c.charCodeAt(0));
   const bmp = await createImageBitmap(new Blob([bytes], { type: img.mime }));
+  let lines;
+  try {
+    lines = await (await fast).lines(bmp);
+  } catch (e) { return readSlowly(img, bytes, bmp); }
+  lines = await withTones(lines, bmp);
+  // Czech and Slovak ť, ď and ľ look like a letter and an apostrophe, and are read so ("zistit' viac").
+  if (/[čřšžěůňĺŕ]/i.test(lines.map((l) => l.text).join(' '))) {
+    const soft = { t: 'ť', d: 'ď', l: 'ľ', L: 'Ľ' };
+    lines = lines.map((l) => ({ ...l, text: l.text.replace(/([tdlL])['’]/g, (m, c) => soft[c]) }));
+  }
+  const box = ({ x0, y0, x1, y1 }) => [y0 / bmp.height, x0 / bmp.width, y1 / bmp.height, x1 / bmp.width].map((n) => Math.round(n * 1000));
+  return inBlocks(lines.filter((l) => /\p{L}/u.test(l.text) && (l.text.match(/[\p{L}\d]/gu) || []).length >= (/[\p{Script=Han}]/u.test(l.text) ? 1 : 2))
+    // A tilted line also says how tall it really is (its box is taller) and its slope (lib/typeset.js).
+    .map((l) => ({ lines: [{ text: l.text, box: box(l.px), ...(l.px.tilt && { tilt: { angle: l.px.tilt.angle, high: l.px.tilt.h / bmp.height } }) }] })), bmp.height / bmp.width);
+}
+
+// Paragraphs of lines, as the readers give them, into blocks to translate, top to bottom.
+function inBlocks(paragraphs, ratio) {
+  return regroup(paragraphs, ratio)
+    .flatMap((lines) => flows(lines.map(({ text, box, tilt }) => ({ text, box, ...(tilt && { tilt }) })), ratio).map(blockOf))
+    .sort((a, b) => a.box[0] - b.box[0] || a.box[1] - b.box[1]);
+}
+
+// ---------- Vietnamese ----------
+
+// Letters only Vietnamese has and the fast reader knows, and those it has no letter for at all.
+const VIET_KNOWN = /[ơưƠƯ]/, VIET_TONED = /[ạảẹẻẽịỉọỏụủỳỵỷỹấầẩẫậắằẳẵặếềểễệốồổỗộớờởỡợứừửữự]/i;
+// How much of a text could be Vietnamese read without its tones. Vietnamese words are single
+// syllables of a few set shapes, even with a letter missing ("mt" for "một"); "coffee" or "den" with
+// Czech marks isn't one. 0 to 1.
+const SYLLABLE = /^(ngh|ng|nh|ch|gh|gi|kh|ph|qu|th|tr|[bcdđghklmnpqrstvx])?[aàáâãăeèéêiìíoòóôõơuùúưyý]{0,3}(ch|ng|nh|[cmnpt])?$/i;
+function vietnamese(text) {
+  const words = text.match(/\p{L}+/gu) || [];
+  return words.length ? words.filter((w) => SYLLABLE.test(w)).length / words.length : 0;
+}
+
+// The lines that may be Vietnamese, read once more by Tesseract, one line at a time: the fast reader
+// already found them, so it needn't search the whole picture three times.
+async function withTones(lines, bmp) {
+  const all = lines.map((l) => l.text).join(' ');
+  const likely = VIET_KNOWN.test(all) || (vietnamese(all) > 0.75 && all.split(/\s+/).length >= 4);
+  const again = lines.filter((l) => !/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(l.text) && /\p{L}/u.test(l.text)
+    && (VIET_KNOWN.test(l.text) || vietnamese(l.text) >= (likely ? 0.3 : 0.6)));
+  if (!again.length) return lines;
+  const { cut, sizeOf } = await fast, workers = await (readers || startReaders());
+  await Promise.all(workers.map((w) => w.setParameters({ tessedit_pageseg_mode: Tesseract.PSM.SINGLE_LINE })));
+  const read = new Map(), todo = [...again].sort((a, b) => (b.px.x1 - b.px.x0) - (a.px.x1 - a.px.x0)); // the longest first, so the workers finish together
+  await Promise.all(workers.map(async (worker) => {
+    for (let l; (l = todo.shift());) {
+      const { data } = await worker.recognize(lineCopy((g, w, h) => cut(g, bmp, l.px, w, h), sizeOf(l.px)));
+      read.set(l, { text: data.text.replace(/\s+/g, ' ').trim(), confidence: data.confidence });
+    }
+  }));
+  return lines.map((l) => {
+    const r = read.get(l);
+    if (!r || !r.text) return l;
+    // In a Vietnamese picture Tesseract's reading, unless it is unsure. Elsewhere only with letters that prove it.
+    return (likely && r.confidence >= 60) || (VIET_TONED.test(r.text) && r.confidence >= 80) ? { ...l, text: r.text } : l;
+  });
+}
+
+// One line on its own as Tesseract likes it: dark on light, in grey, with a margin. As grey pixels (PGM).
+function lineCopy(draw, { w: long, h: high }) {
+  const k = Math.min(2, Math.max(0.5, 56 / high)), edge = 10;
+  const w = Math.max(1, Math.round(long * k)), h = Math.max(1, Math.round(high * k));
+  const g = new OffscreenCanvas(w, h).getContext('2d', { willReadFrequently: true });
+  g.filter = 'grayscale(1)';
+  g.imageSmoothingQuality = 'high';
+  draw(g, w, h);
+  const d = g.getImageData(0, 0, w, h).data, counts = new Uint32Array(256);
+  for (let i = 0; i < w * h; i++) counts[d[i * 4]]++;
+  // The usual brightness is the background; the letters are on its further side.
+  const at = (share) => { let n = share * w * h, v = 0; while (v < 255 && (n -= counts[v]) > 0) v++; return v; };
+  const lo = at(0.01), hi = at(0.99), light = at(0.5) - lo < hi - at(0.5), range = Math.max(1, hi - lo);
+  const W = w + 2 * edge, H = h + 2 * edge, head = new TextEncoder().encode(`P5\n${W} ${H}\n255\n`);
+  const pgm = new Uint8Array(head.length + W * H).fill(255);
+  pgm.set(head);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const v = Math.min(255, Math.max(0, ((d[(y * w + x) * 4] - lo) * 255) / range));
+    pgm[head.length + (y + edge) * W + x + edge] = light ? 255 - v : v;
+  }
+  return pgm;
+}
+
+// ---------- Tesseract alone, when the fast reader can't start ----------
+
+async function readSlowly(img, bytes, bmp) {
+  const workers = await (readers || startReaders()), [one, two, three] = workers;
+  await Promise.all(workers.map((w) => w.setParameters({ tessedit_pageseg_mode: Tesseract.PSM.AUTO })));
   const at = (k) => ({ w: Math.round(bmp.width * k), h: Math.round(bmp.height * k) });
   const pass = async (worker, pic, size) => paragraphs(await worker.recognize(pic, {}, { blocks: true }), size);
+  // The copies' size. On a sharp (Retina) screen the letters are big enough as they are: twice the
+  // size took twice as long and read no better, small print included. On others, half as big again.
+  const k = img.density >= 1.3 ? 1 : 1.5;
   // Readings at once. The picture as it is, at its own size, reads big lettering best. The
-  // other is a copy at twice the size with the background taken out (see cleanCopy): it reads
+  // other is a copy (see k) with the background taken out (see cleanCopy): it reads
   // small lettering with its accents ("THÙNG NƯỚC" where the first had "THUNG NUGC"), light text
   // on dark, and white text on a colour, which the first misses. The first starts right away,
   // while the copy is still being made.
   const first = pass(one, bytes, at(1));
-  // A third reading, on its own reader: the picture at twice the size with light and dark swapped.
+  // A third reading, on its own reader: the copy with light and dark swapped.
   // Light lettering on a dark button next to a photo ("Đặt bàn ngay" on a poster) was missed by both
   // others at most sizes: the reader took the button for part of the photo. Swapped, it is dark on
   // light, and was found at every size tried (see missed for what is taken from it).
-  const copy = swappedCopy(bmp, at(2));
-  const swapped = pass(three, copy.pgm, at(2));
-  const clean = await cleanCopy(bmp, at(2));
-  const [found, small, light] = await Promise.all([first, pass(two, clean, at(2)), swapped]);
-  const ratio = bmp.height / bmp.width;
-  return regroup(missed(merge(found, small), light, copy), ratio)
-    .flatMap((lines) => flows(lines.map(({ text, box }) => ({ text, box })), ratio).map(blockOf))
-    .sort((a, b) => a.box[0] - b.box[0] || a.box[1] - b.box[1]);
+  const copy = swappedCopy(bmp, at(k));
+  const swapped = pass(three, copy.pgm, at(k));
+  const clean = await cleanCopy(bmp, at(k));
+  const [found, small, light] = await Promise.all([first, pass(two, clean, at(k)), swapped]);
+  return inBlocks(missed(merge(found, small), light, copy), bmp.height / bmp.width);
 }
 
 // The two readings cut one text into paragraphs differently, so a headline's two lines can
@@ -95,12 +194,23 @@ function flows(lines, ratio) {
   for (let i = 1; i < lines.length; i++) {
     const up = lines[i - 1], l = lines[i], tall = Math.max(high(up), high(l));
     const close = Math.abs(high(up) - high(l)) < 0.35 * tall && (l.box[0] - up.box[2]) * ratio < 0.9 * tall;
-    const firstWord = (wide(l) * (l.text.split(' ')[0].length + 1)) / Math.max(1, l.text.length);
+    // Chinese and Japanese have no spaces: a line can break after any sign.
+    const signs = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(l.text);
+    const firstWord = (wide(l) * (signs ? 2 : l.text.split(' ')[0].length + 1)) / Math.max(1, l.text.length);
     const fellOff = wide(up) + firstWord > column * 0.97;
-    const finished = /[.!?:;…]$/.test(up.text);
-    const startsNew = /^\p{Lu}/u.test(l.text) && !caps(l.text);
+    const finished = /[.!?:;…。！？]$/.test(up.text);
+    // A capital usually starts a new item, but in running text it can be a name that happened to
+    // wrap: "… VinFast Sơn / Đồng." is one place, and alone "Đồng." was translated as "Copper.".
+    // Running text: a long line above, or three lines already joined. After those, a short line
+    // closes the paragraph even when it would have fitted above (people break lines by hand).
+    const long = out.at(-1).length >= 3, running = long || signs || up.text.split(' ').length >= 8;
+    const startsNew = /^\p{Lu}/u.test(l.text) && !caps(l.text) && !running;
+    const closes = long && i === lines.length - 1 && Math.abs(up.box[1] - l.box[1]) < 0.5 * tall;
+    // Prices or numbers under one another are a column, each its own ("65.000đ", "55.000đ").
+    const number = (x) => /^\d\S*( \p{L}{1,3}|\s?\p{Sc})?$/u.test(x.text);
+    if (number(up) && number(l)) { out.push([l]); continue; }
     const centred = Math.abs(up.box[1] + up.box[3] - l.box[1] - l.box[3]) / 2 < 0.5 * tall && Math.abs(up.box[1] - l.box[1]) > 0.5 * tall;
-    if (close && ((fellOff && !finished && !startsNew) || (centred && lines.length <= 3 && !finished))) out.at(-1).push(l);
+    if (close && (((fellOff || closes) && !finished && !startsNew) || (centred && lines.length <= 3 && !finished))) out.at(-1).push(l);
     else out.push([l]);
   }
   return out;
@@ -241,7 +351,10 @@ function paragraphs({ data }, img) {
             cut = false;
           }
           return pieces.map((words) => {
-            while (words.length && junk(words[0])) words.shift();
+            // "( đi được hơn 100km)": a bracket that closes later in the line is no stray mark.
+            // Dropped, it stayed on the picture under the translation.
+            const opens = (w) => w.text === '(' && words.some((x) => x.text.includes(')'));
+            while (words.length && junk(words[0]) && !opens(words[0])) words.shift();
             while (words.length && junk(words.at(-1))) words.pop();
             if (!words.length) return null;
             // Up and down, the line's height, but no further than its own words reach (and a

@@ -20,7 +20,7 @@ The interface is available in all 42 languages you can translate into, including
 
 | Choice | Cost | Notes |
 | --- | --- | --- |
-| Quick (default) | Free, no key | Reads Vietnamese and English text on your computer (Tesseract.js), then Google Translate's free web endpoint translates it. Best on clean text; weak on memes, handwriting and stylised fonts. |
+| Quick (default) | Free, no key | Reads text in 30 languages on your computer (PP-OCRv6, and Tesseract.js for Vietnamese), then Google Translate's free web endpoint translates it. Best on clean text; weak on memes, handwriting and stylised fonts. |
 | Gemini | Free key from Google AI Studio, with daily limits | On the free tier Google may use what you send to improve its models. |
 | Claude | Paid per use from API credits | Needs a Claude Console API key. A Claude Pro or Max subscription doesn't cover API use. |
 | Local | Free, offline | Ollama or LM Studio with a vision model. |
@@ -47,6 +47,8 @@ The page script is added only to the tab where you start a translation (`activeT
 
 `vendor/tesseract/` holds [Tesseract.js](https://github.com/naptha/tesseract.js) 7.0.0 and its engine and Vietnamese and English language data, unmodified from npm, under the Apache 2.0 licence. See `vendor/tesseract/VERSIONS.txt`.
 
+`vendor/paddleocr/` holds the small [PP-OCRv6](https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx) text models (Apache 2.0) and `vendor/onnxruntime/` the [ONNX Runtime](https://github.com/microsoft/onnxruntime) that runs them on the graphics chip (MIT), both unmodified. PP-OCRv6 finds and reads the lines; it has no letters for most Vietnamese tones, so Tesseract reads the Vietnamese lines it found.
+
 ## License
 
-[GNU General Public License v3.0](LICENSE). You may use, study, change and share this code; if you publish a changed version, it has to stay open under the same license. The bundled Tesseract.js files keep their own Apache 2.0 licence.
+[GNU General Public License v3.0](LICENSE). You may use, study, change and share this code; if you publish a changed version, it has to stay open under the same license. The bundled Tesseract.js and PP-OCRv6 files keep their own Apache 2.0 licence, and ONNX Runtime its MIT licence.

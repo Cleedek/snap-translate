@@ -161,7 +161,8 @@ async function capture(windowId, rect, vw) {
   const { provider } = await snapLoadSettings();
   const type = provider === 'quick' ? 'image/png' : 'image/jpeg';
   const blob = await canvas.convertToBlob({ type, quality: 0.9 });
-  return { img: { mime: type, data: toBase64(await blob.arrayBuffer()), w, h } };
+  // density: picture pixels per CSS pixel, so the reader knows how big the letters are (offscreen.js).
+  return { img: { mime: type, data: toBase64(await blob.arrayBuffer()), w, h, density: w / rect.w } };
 }
 
 function toBase64(buf) {
@@ -442,7 +443,8 @@ async function askQuick(img, target) {
   // Each block is one running text (see flows in offscreen.js): its lines joined, a word broken
   // at a line's end put back together, so Google Translate sees whole sentences.
   const body = new URLSearchParams();
-  for (const b of blocks) body.append('q', escapeHtml(b.text.replace(/(\p{L})-\n(?=\p{Ll})/gu, '$1').replace(/\n/g, ' ')));
+  for (const b of blocks) body.append('q', escapeHtml(b.text.replace(/(\p{L})-\n(?=\p{Ll})/gu, '$1')
+    .replace(/(?<=[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}、。，])\n(?=[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}])/gu, '').replace(/\n/g, ' ')));
   let r;
   try {
     r = await fetch(GOOGLE_URL + encodeURIComponent(target), { method: 'POST', body, signal: AbortSignal.timeout(30000) });
@@ -470,11 +472,16 @@ const unescapeHtml = (t) => String(t).replace(/\s*<br\s*\/?>\s*/gi, '\n').replac
 // idle minutes, so the text reader doesn't hold memory all day.
 let closeTimer = null;
 
-async function openReader() {
-  if (!(await chrome.offscreen.hasDocument())) {
-    await chrome.offscreen.createDocument({ url: 'offscreen.html', reasons: ['WORKERS'], justification: 'Reads text in pictures on this computer.' })
-      .catch((e) => { if (!/single offscreen/i.test(e.message)) throw e; }); // two clicks at once
-  }
+// One opening at a time, and everyone waits for it: the page already counts as there while its
+// scripts still load, and a picture sent to it then got no answer.
+let opening = null;
+function openReader() {
+  opening = opening || (async () => {
+    if (!(await chrome.offscreen.hasDocument())) {
+      await chrome.offscreen.createDocument({ url: 'offscreen.html', reasons: ['WORKERS'], justification: 'Reads text in pictures on this computer.' });
+    }
+  })().finally(() => { opening = null; });
+  return opening;
 }
 
 // For Quick and Local, the reader starts while you're still choosing the area, so it's ready when you let go.

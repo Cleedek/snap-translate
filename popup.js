@@ -190,10 +190,16 @@ function showProvider() {
   document.querySelectorAll('[data-provider][role=radio]').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.provider === s.provider)));
   document.querySelectorAll('.ai-fields[data-for]').forEach((f) => { f.hidden = f.dataset.for !== s.provider; });
   $('draftField').hidden = s.provider === 'quick';
-  // Quick reads only the languages whose data is bundled; the AI models read nearly anything.
-  $('reads').textContent = s.provider === 'quick'
-    ? SNAP_QUICK_READS.map((c) => `${snapFlag(c)} ${cap(snapLangName(c, SnapI18n.lang))}`).join('  ·  ')
-    : t('Almost any language');
+  // Quick reads only some languages; the AI models read nearly anything. Thirty names would fill
+  // the popup: flags, with each name on hover and for screen readers.
+  $('reads').replaceChildren(...(s.provider === 'quick' ? SNAP_QUICK_READS.map((c) => {
+    const flag = document.createElement('span');
+    flag.textContent = snapFlag(c);
+    flag.title = cap(snapLangName(c, SnapI18n.lang));
+    flag.setAttribute('role', 'img');
+    flag.setAttribute('aria-label', flag.title);
+    return flag;
+  }) : [t('Almost any language')]));
 }
 
 function modelMsg(text, isError) {

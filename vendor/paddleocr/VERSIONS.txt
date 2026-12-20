@@ -1,0 +1,4 @@
+PP-OCRv6 small, by PaddlePaddle (Baidu), Apache-2.0, unmodified, from Hugging Face:
+det.onnx: PaddlePaddle/PP-OCRv6_small_det_onnx, revision 28fe5895c24fd108c19eb3e8479f4ab385fbfc62 (inference.onnx)
+rec.onnx: PaddlePaddle/PP-OCRv6_small_rec_onnx, revision b8f84f0b80c529de40b4fbb3544b84fa7233a513 (inference.onnx)
+dict.txt: the character_dict of that revision's inference.yml, one character per line.
