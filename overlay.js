@@ -917,8 +917,10 @@
         if (!g) continue;
         g.seen = e.isIntersecting;
         if (g.seen) want(g);
+        else lanes.forEach((L) => leave(L, g));
         pulse(g, g.seen && waiting(g.st[0]));
       }
+      for (const L of lanes) L.sorted = -1; // scrolled (the window or a box in the page): sort again
       // Once what is on screen is known, the rest of the page queues up behind it.
       if (!filled) {
         filled = true;
@@ -940,13 +942,41 @@
       }
       if (g.st[i] !== 'new') return;
       if (!g.seen && !filled) return; // the background waits for the first look at the screen
+      if (!g.seen && near(L)) return;
       if (i === 0 && lanes[1] && g.st[1] === 'done') { g.st[0] = 'done'; return; } // improved already
       g.st[i] = 'queued';
       g.back[i] = !g.seen;
       L.total++;
       (g.back[i] ? L.rest : L.urgent).push(g);
+      if (g.back[i]) L.sorted = -1;
       if (i === 0) pulse(g, g.seen);
       schedule();
+    }
+    // The AI improving Google's draft works only near the screen: it is slow (a model on this
+    // computer) or paid, and the draft already covers the rest of the page.
+    const near = (L) => L.i === 1;
+    // Scrolled away before its turn came: out of the front of the queue. Near-screen work is
+    // dropped (it queues again when it comes back), the rest waits behind.
+    function leave(L, g) {
+      const i = L.i;
+      if (g.st[i] !== 'queued' || g.back[i]) return;
+      L.urgent.splice(L.urgent.indexOf(g), 1);
+      if (near(L)) { g.st[i] = 'new'; L.total--; return; }
+      g.back[i] = true;
+      L.rest.push(g);
+      L.sorted = -1;
+    }
+    // The back of the queue nearest the screen first, not from the top of the page: what you
+    // scrolled past waits longest (it counts three times its distance, as reading goes down).
+    function sortRest(L) {
+      const y = scrollY, h = innerHeight;
+      if (L.sorted === y || L.rest.length < 2) return;
+      L.sorted = y;
+      const d = new Map(L.rest.map((g) => {
+        const r = g.el.getBoundingClientRect();
+        return [g, r.top > h ? r.top - h : r.bottom < 0 ? -r.bottom * 3 : 0];
+      }));
+      L.rest.sort((a, b) => d.get(a) - d.get(b));
     }
     const schedule = () => { if (!timer) timer = setTimeout(() => { timer = 0; flush(); }, 80); };
     const again = (g) => { g.st = g.st.map(() => 'new'); want(g); };
@@ -1007,6 +1037,7 @@
     function flushLane(L) {
       while (L.running < L.parallel && (L.urgent.length || L.rest.length)) {
         const front = L.urgent.length > 0, queue = front ? L.urgent : L.rest;
+        if (!front) sortRest(L);
         const max = front ? { n: 30, chars: 3000 } : L.quick ? { n: 80, chars: 10000 } : { n: 40, chars: 5000 };
         const batch = [];
         let chars = 0;
@@ -1166,7 +1197,7 @@
     if (!page || page.id !== id) return;
     const provider = lang.ok ? lang.provider : 'quick', target = lang.ok ? lang.target : '';
     model = lang.model || provider;
-    const lane = (i, quick, parallel) => ({ i, quick, parallel, key: `${quick ? 'quick' : provider}:${target}`, urgent: [], rest: [], running: 0, done: 0, total: 0, failed: 0, lastError: '' });
+    const lane = (i, quick, parallel) => ({ i, quick, parallel, key: `${quick ? 'quick' : provider}:${target}`, urgent: [], rest: [], sorted: -1, running: 0, done: 0, total: 0, failed: 0, lastError: '' });
     lanes = provider === 'quick' ? [lane(0, true, 3)]
       : lang.draft ? [lane(0, true, 3), lane(1, false, 2)]
       : [lane(0, false, 2)];

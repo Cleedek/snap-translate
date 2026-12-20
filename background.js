@@ -259,8 +259,9 @@ function placeAt(result, read) {
 // pieces per group.
 const TEXTS_PROMPT = (lang) => [
   'You translate short texts from a web page into ' + lang + '.',
-  'You get a JSON array of strings. Each string is HTML: keep entities like &amp; as they are, and keep every <a i=N>…</a> tag pair, around the words of the translation that match the words it marks.',
-  'Answer with JSON only, in this shape: {"code": "<the original language as a Google Translate code, like vi, en, zh-CN>", "translations": ["<one translation per string, in the same order>"]}',
+  'You get a JSON object of numbered strings. Each string is HTML: keep entities like &amp; as they are, and keep every <a i=N>…</a> tag pair, around the words of the translation that match the words it marks.',
+  'Answer with JSON only, in this shape: {"code": "<the original language as a Google Translate code, like vi, en, zh-CN>", "translations": {"<number>": "<its translation>"}}',
+  'Translate every string on its own, under its own number: never join two strings into one or skip one, even a single word or a name.',
   'Keep names, numbers and the tone. A string already in ' + lang + ' comes back as it is.',
 ].join('\n');
 
@@ -299,7 +300,9 @@ async function translateTexts(groups, quick = false) {
     const cfg = s[s.provider];
     if (s.provider !== 'local' && !cfg.key) throw new Error(t('Add your API key in the extension settings.'));
     if (!cfg.model) throw new Error(t('Choose a model in the extension settings.'));
-    const job = { system: TEXTS_PROMPT(lang), text: JSON.stringify(marked) };
+    // Numbered, not a list: a model that drops or joins one string (gemma3 does, in a long batch)
+    // would otherwise shift every translation after it onto the wrong text ("Reply" became a name).
+    const job = { system: TEXTS_PROMPT(lang), text: JSON.stringify(Object.fromEntries(marked.map((m, i) => [i + 1, m]))) };
     let text;
     if (s.provider === 'gemini') text = await askGemini(null, lang, cfg, job);
     else if (s.provider === 'claude') text = await askClaude(null, lang, cfg, job);
@@ -307,10 +310,14 @@ async function translateTexts(groups, quick = false) {
     const a = text.indexOf('{'), b = text.lastIndexOf('}');
     let j = null;
     try { j = JSON.parse(text.slice(a, b + 1)); } catch (e) { /* below */ }
-    if (!j || !Array.isArray(j.translations)) throw new Error(t('The model did not send back a translation. Try again, or pick another model.'));
+    const tr = j && j.translations;
+    if (!tr || typeof tr !== 'object') throw new Error(t('The model did not send back a translation. Try again, or pick another model.'));
     code = String(j.code || '');
-    // One translation too few or too many: the missing ones stay as they are on the page.
-    out = groups.map((g, i) => (i < j.translations.length ? String(j.translations[i]) : ''));
+    // By number. A plain list is trusted only when it has exactly one per string: with one too few
+    // or too many there is no telling which went missing, so the page keeps what it shows.
+    // A missing one stays as it is on the page.
+    const at = Array.isArray(tr) ? (i) => (tr.length === groups.length ? tr[i] : null) : (i) => tr[i + 1] ?? tr[String(i + 1)];
+    out = groups.map((g, i) => (at(i) == null ? '' : String(at(i))));
   }
   return { code, translations: out.map((m, i) => pieces(m, groups[i].length)) };
 }
