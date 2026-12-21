@@ -1,1 +1,6 @@
-tesseract.js 7.0.0, tesseract.js-core 7.0.0 (simd-lstm build), language data from @tesseract.js-data/vie and /eng 1.0.0 (4.0.0_best_int). All from npm, unmodified. Apache-2.0.
+tesseract.js 7.0.0, tesseract.js-core 7.0.0 (simd-lstm build), language data from @tesseract.js-data/vie and /eng 1.0.0 (4.0.0_best_int). All from npm. Apache-2.0.
+
+Patched for the Chrome Web Store's Manifest V3 rule against remotely hosted code: the three fallback addresses
+that pointed at cdn.jsdelivr.net (workerPath in tesseract.min.js; core and language data in worker.min.js)
+now point at the copies bundled here. offscreen.js passes these paths anyway, so behaviour is unchanged.
+Re-apply this if the files are ever updated: grep -c jsdelivr vendor/tesseract/*.js must print 0.
