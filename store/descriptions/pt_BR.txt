@@ -8,7 +8,7 @@ Chega de tirar print, salvar, enviar para uma IA, ler e voltar. Clique com o bot
 ★ O texto real da página é traduzido na própria página, mantendo o layout, os links e as palavras em negrito
 ★ A tradução vai direto para a imagem, onde estava o texto original
 ★ Prefere uma lista? Veja cada linha ao lado da imagem e clique para copiar
-★ Traduz para 42 idiomas
+★ Traduz para 50 idiomas
 ★ Grátis desde o primeiro clique: sem chave, sem conta, a imagem fica no seu computador
 ★ Mais esperto com IA, se você quiser: Gemini, Claude, um modelo local ou qualquer API compatível com OpenAI
 ★ Também quadros de vídeo, fundos e canvas: tudo o que você vê na página
@@ -41,10 +41,10 @@ ESCOLHA SEU TRADUTOR
 • Claude: pago por uso, com sua própria chave de API
 • Local: grátis e offline com Ollama ou LM Studio e um modelo que enxerga imagens
 • Outro: qualquer API compatível com OpenAI, por exemplo o OpenRouter
-• Traduz para: alemão, árabe, bengali, búlgaro, catalão, chinês (simplificado e tradicional), coreano, croata, dinamarquês, eslovaco, esloveno, espanhol, estoniano, filipino, finlandês, francês, grego, hebraico, hindi, holandês, húngaro, indonésio, inglês, italiano, japonês, letão, lituano, malaio, norueguês, persa, polonês, português, romeno, russo, sérvio, sueco, tailandês, tcheco, turco, ucraniano, vietnamita
+• Traduz para: alemão, amárico, árabe, bengali, búlgaro, canarim, catalão, chinês (simplificado e tradicional), coreano, croata, dinamarquês, eslovaco, esloveno, espanhol, estoniano, filipino, finlandês, francês, grego, guzerate, hebraico, hindi, holandês, húngaro, indonésio, inglês, italiano, japonês, letão, lituano, malaiala, malaio, marati, norueguês, persa, polonês, português, romeno, russo, sérvio, suaíli, sueco, tailandês, tâmil, tcheco, télugo, turco, ucraniano, vietnamita
 
-INTERFACE EM 42 IDIOMAS
-O popup e tudo o que o Snap Translate mostra na página estão nos 42 idiomas para os quais ele traduz, incluindo tcheco, inglês e vietnamita. Ele segue o seu navegador, ou escolha em "Idioma e aparência". Aparência escura ou clara, ou igual ao navegador.
+INTERFACE EM 50 IDIOMAS
+O popup e tudo o que o Snap Translate mostra na página estão nos 50 idiomas para os quais ele traduz, incluindo tcheco, inglês e vietnamita. Ele segue o seu navegador, ou escolha em "Idioma e aparência". Aparência escura ou clara, ou igual ao navegador.
 
 PRIVACIDADE
 Nada sai do seu navegador até você pedir uma tradução. Com o Rápido, a imagem fica no seu computador e só o texto encontrado nela vai para o Google Tradutor. Com um tradutor de IA, um print só da área que você escolheu vai para esse provedor, com sua chave de API. O texto que é texto real da página, na área que você escolheu ou na página inteira quando você a traduz, vai como texto para o tradutor que você escolheu; com um tradutor de IA e "Primeiro um rascunho rápido" ativado, a página inteira também vai para o Google Tradutor para o rascunho rápido. As chaves ficam salvas só neste dispositivo. Sem análises, sem contas. A extensão só roda na aba em que você inicia uma tradução, nunca em todos os sites. Se você me escrever em "Problema ou ideia?", sua mensagem chega a mim por e-mail, e nada é enviado até você clicar em Enviar. Se você remover a extensão, uma página curta pergunta o motivo; ela pode oferecer como respostas os últimos sites em que você traduziu uma imagem, e nada é enviado até você clicar em Enviar.

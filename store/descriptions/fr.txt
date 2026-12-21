@@ -8,7 +8,7 @@ Fini la capture d’écran, l’enregistrement, l’envoi à une IA, la lecture 
 ★ Le vrai texte de la page est traduit dans la page elle-même, et garde sa mise en page, ses liens et ses mots en gras
 ★ La traduction va directement sur l’image, là où était le texte d’origine
 ★ Tu préfères une liste ? Vois chaque ligne à côté de l’image et clique pour la copier
-★ Traduit dans 42 langues
+★ Traduit dans 50 langues
 ★ Gratuit dès le premier clic : pas de clé, pas de compte, l’image reste sur ton ordinateur
 ★ Plus malin avec l’IA si tu veux : Gemini, Claude, un modèle local ou n’importe quelle API compatible OpenAI
 ★ Aussi les images de vidéo, les arrière-plans et les canvas : tout ce que tu vois sur la page
@@ -41,10 +41,10 @@ CHOISIS TON TRADUCTEUR
 • Claude : payant à l’usage, avec ta propre clé API
 • Local : gratuit et hors ligne avec Ollama ou LM Studio et un modèle qui voit les images
 • Autre : n’importe quelle API compatible OpenAI, par exemple OpenRouter
-• Traduit en : allemand, anglais, arabe, bengali, bulgare, catalan, chinois (simplifié et traditionnel), coréen, croate, danois, espagnol, estonien, filipino, finnois, français, grec, hébreu, hindi, hongrois, indonésien, italien, japonais, letton, lituanien, malais, néerlandais, norvégien, persan, polonais, portugais, roumain, russe, serbe, slovaque, slovène, suédois, tchèque, thaï, turc, ukrainien, vietnamien
+• Traduit en : allemand, amharique, anglais, arabe, bengali, bulgare, catalan, chinois (simplifié et traditionnel), coréen, croate, danois, espagnol, estonien, filipino, finnois, français, goudjarati, grec, hébreu, hindi, hongrois, indonésien, italien, japonais, kannada, letton, lituanien, malais, malayalam, marathi, néerlandais, norvégien, persan, polonais, portugais, roumain, russe, serbe, slovaque, slovène, suédois, swahili, tamoul, tchèque, télougou, thaï, turc, ukrainien, vietnamien
 
-INTERFACE EN 42 LANGUES
-Le popup et tout ce que Snap Translate affiche sur la page existent dans les 42 langues vers lesquelles il traduit, dont le tchèque, l'anglais et le vietnamien. Il suit ton navigateur, ou choisis dans "Langue et apparence". Apparence sombre ou claire, ou comme le navigateur.
+INTERFACE EN 50 LANGUES
+Le popup et tout ce que Snap Translate affiche sur la page existent dans les 50 langues vers lesquelles il traduit, dont le tchèque, l'anglais et le vietnamien. Il suit ton navigateur, ou choisis dans "Langue et apparence". Apparence sombre ou claire, ou comme le navigateur.
 
 CONFIDENTIALITÉ
 Rien ne quitte ton navigateur tant que tu ne demandes pas de traduction. Avec Rapide, l’image reste sur ton ordinateur et seul le texte trouvé dedans part vers Google Traduction. Avec un traducteur IA, une capture de la seule zone choisie part vers ce fournisseur, avec ta clé API. Le vrai texte de la page, dans la zone choisie ou sur toute la page quand tu la traduis, part sous forme de texte vers le traducteur choisi ; avec un traducteur IA et "D’abord un brouillon rapide" activé, une page entière part aussi vers Google Traduction pour le brouillon rapide. Les clés sont enregistrées uniquement sur cet appareil. Pas d’analytics, pas de comptes. L’extension ne tourne que dans l’onglet où tu lances une traduction, jamais sur tous les sites. Si tu m’écris via "Problème ou idée ?", ton message m’arrive par e-mail, et rien n’est envoyé avant que tu appuies sur Envoyer. Si tu supprimes l’extension, une courte page te demande pourquoi ; elle peut proposer comme réponses les derniers sites où tu as traduit une image, et rien n’est envoyé avant que tu appuies sur Envoyer.

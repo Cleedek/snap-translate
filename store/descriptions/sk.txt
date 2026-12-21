@@ -8,7 +8,7 @@ Už žiadne screenshoty, ukladanie, nahrávanie do AI, čítanie a návrat spä�
 ★ Skutočný text na stránke sa preloží priamo v stránke, takže si zachová rozloženie, odkazy aj tučné slová
 ★ Preklad ide priamo do obrázka, tam, kde bol pôvodný text
 ★ Radšej zoznam? Uvidíš každý riadok vedľa obrázka a kliknutím ho skopíruješ
-★ Prekladá do 42 jazykov
+★ Prekladá do 50 jazykov
 ★ Zadarmo od prvého kliknutia: bez kľúča, bez účtu, obrázok zostane na tvojom počítači
 ★ Múdrejší s AI, keď chceš: Gemini, Claude, lokálny model alebo akékoľvek API kompatibilné s OpenAI
 ★ Aj snímky z videa, pozadia a plátna: čokoľvek, čo na stránke vidíš
@@ -41,10 +41,10 @@ VYBER SI PREKLADAČ
 • Claude: platený podľa použitia, s tvojím vlastným API kľúčom
 • Lokálny: zadarmo a offline s Ollamou alebo LM Studiom a modelom, ktorý vidí obrázky
 • Iné: akékoľvek API kompatibilné s OpenAI, napríklad OpenRouter
-• Prekladá do: angličtiny, arabčiny, bengálčiny, bulharčiny, češtiny, čínštiny (zjednodušenej aj tradičnej), dánčiny, estónčiny, filipínčiny, fínčiny, francúzštiny, gréčtiny, hebrejčiny, hindčiny, holandčiny, chorvátčiny, indonézštiny, japončiny, katalánčiny, kórejčiny, litovčiny, lotyštiny, maďarčiny, malajčiny, nemčiny, nórčiny, perzštiny, poľštiny, portugalčiny, rumunčiny, ruštiny, slovenčiny, slovinčiny, srbčiny, španielčiny, švédčiny, taliančiny, thajčiny, turečtiny, ukrajinčiny a vietnamčiny
+• Prekladá do: amharčina, angličtiny, arabčiny, bengálčiny, bulharčiny, češtiny, čínštiny (zjednodušenej aj tradičnej), dánčiny, estónčiny, filipínčiny, fínčiny, francúzštiny, gréčtiny, gudžarátčina, hebrejčiny, hindčiny, holandčiny, chorvátčiny, indonézštiny, japončiny, kannadčina, katalánčiny, kórejčiny, litovčiny, lotyštiny, maďarčiny, malajálamčina, malajčiny, maráthčina, nemčiny, nórčiny, perzštiny, poľštiny, portugalčiny, rumunčiny, ruštiny, slovenčiny, slovinčiny, srbčiny, swahilčina, španielčiny, švédčiny, taliančiny, tamilčina, telugčina, thajčiny, turečtiny, ukrajinčiny a vietnamčiny
 
-ROZHRANIE V 42 JAZYKOCH
-Popup aj všetko, čo Snap Translate ukáže na stránke, je vo všetkých 42 jazykoch, do ktorých sa dá prekladať, vrátane češtiny, angličtiny a vietnamčiny. Riadi sa prehliadačom, alebo si jazyk vyber v "Jazyk a vzhľad". Tmavý alebo svetlý vzhľad, prípadne podľa prehliadača.
+ROZHRANIE V 50 JAZYKOCH
+Popup aj všetko, čo Snap Translate ukáže na stránke, je vo všetkých 50 jazykoch, do ktorých sa dá prekladať, vrátane češtiny, angličtiny a vietnamčiny. Riadi sa prehliadačom, alebo si jazyk vyber v "Jazyk a vzhľad". Tmavý alebo svetlý vzhľad, prípadne podľa prehliadača.
 
 SÚKROMIE
 Kým nepožiadaš o preklad, nič neopustí tvoj prehliadač. S Rýchlym zostane obrázok na tvojom počítači a do Google Translate ide len text, ktorý sa v ňom nájde. S AI prekladačom ide tomu poskytovateľovi screenshot len tej oblasti, ktorú si vybral, s tvojím API kľúčom. Text, ktorý je na stránke skutočným textom, v oblasti, ktorú si vybral, alebo na celej stránke, keď ju prekladáš, ide ako text prekladaču, ktorý si zvolil; s AI prekladačom a so zapnutým "Najprv rýchly koncept" ide celá stránka aj do Google Translate kvôli rýchlemu konceptu. Kľúče sa ukladajú len v tomto zariadení. Žiadna analytika, žiadne účty. Rozšírenie beží len v karte, kde preklad spustíš, nikdy na všetkých weboch. Keď mi napíšeš cez "Problém alebo nápad?", správa mi príde e-mailom a nič sa neodošle, kým nestlačíš Odoslať. Keď rozšírenie odstrániš, krátka stránka sa opýta prečo; ako odpovede môže ponúknuť posledných pár webov, kde si prekladal obrázok, a nič sa neodošle, kým nestlačíš Odoslať.

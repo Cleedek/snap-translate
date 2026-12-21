@@ -1,0 +1,63 @@
+Tafsiri maandishi yaliyo kwenye picha, au ukurasa mzima, papo hapo yalipo.
+
+Hakuna tena kupiga picha ya skrini, kuhifadhi, kupakia kwenye AI, kusoma, kisha kurudi. Bofya picha kwa kitufe cha kulia, au uburute juu ya sehemu yoyote ya ukurasa, na Snap Translate hufuta maandishi asili kwenye picha na kuweka tafsiri mahali pake, kwa rangi, ukubwa na unene ule ule. Husomeka kana kwamba picha ilitengenezwa kwa lugha yako.
+
+★ MAMBO MUHIMU
+★ Bofya picha kwa kitufe cha kulia na uchague "Tafsiri picha", au uburute juu ya sehemu yoyote ya ukurasa
+★ Mpya: tafsiri ukurasa mzima kwa mbofyo mmoja, na AI huboresha rasimu ya haraka ya Google unapoendelea kusoma
+★ Maandishi halisi ya ukurasa hutafsiriwa ndani ya ukurasa wenyewe, kwa hivyo hubakiza mpangilio, viungo na maneno yake yenye herufi nzito
+★ Tafsiri huwekwa moja kwa moja kwenye picha, mahali maandishi asili yalipokuwa
+★ Unapendelea orodha? Ona kila mstari karibu na picha na ubofye mmoja ili uunakili
+★ Hutafsiri kwa lugha 50
+★ Bila malipo tangu mbofyo wa kwanza: hakuna ufunguo, hakuna akaunti, picha hubaki kwenye kompyuta yako
+★ Yenye akili zaidi kwa AI ukitaka: Gemini, Claude, modeli ya kwenye kompyuta au API yoyote inayooana na OpenAI
+★ Pia fremu za video, mandharinyuma na turubai: chochote unachoweza kuona kwenye ukurasa
+★ Bila malipo na programu huria: hakuna matangazo, hakuna akaunti, hakuna ufuatiliaji
+
+━━━━━━━━━━━━━━━━━━━━
+
+NJIA MBILI ZA KUANZA
+• Bofya picha kwa kitufe cha kulia na uchague "Tafsiri picha"
+• Au bonyeza Alt + Shift + T (⌥ ⇧ T kwenye Mac), bofya ukurasa kwa kitufe cha kulia na uchague "Tafsiri eneo…", au utumie kitufe kilicho kwenye dirisha la kiendelezi, kisha uburute juu ya maandishi unayotaka yatafsiriwe. Hii pia hufanya kazi kwenye fremu za video, mandharinyuma na turubai
+• Esc hughairi; mkato mwingine unaweza kuwekwa kwenye mipangilio ya mikato ya Chrome
+
+KWENYE PICHA AU KWENYE ORODHA
+• Vitufe, vichwa na aya zilizo ndani ya eneo hutafsiriwa kama maandishi halisi, si kwa kupakwa rangi juu yake: tafsiri ndefu huendelea vizuri kwenye mstari unaofuata, na maneno yenye herufi nzito na viungo hubakiza mtindo wake
+• Kwenye picha (chaguomsingi): maandishi asili hufutwa kwenye picha na tafsiri huwekwa mahali pake, kwa rangi, ukubwa, unene na mpangilio uliopimwa kutoka kwenye picha. Haya yote hufanyika kwenye kompyuta yako na hayaongezi gharama
+• Tafsiri iliyo ndefu mno kwa nafasi yake hupata kiputo kidogo karibu nayo badala yake, chenye mstari unaoelekea kwenye maandishi asili
+• Orodha: kila kipande cha maandishi pamoja na tafsiri yake kwenye kadi karibu na picha. Bofya mstari ili uunakili, au unakili yote kwa pamoja
+• Majina, bei na maandishi ambayo tayari yako kwa lugha yako hubaki yalivyo
+
+UKURASA MZIMA
+• Bofya "Tafsiri ukurasa huu" kwenye dirisha la kiendelezi, au ubofye ukurasa kwa kitufe cha kulia na uchague hapo
+• Maandishi ya ukurasa wenyewe hubadilishwa papo hapo yalipo: unachokiona kwanza, kisha mengine chinichini
+• Upau ulio chini huonyesha maendeleo, ukiwa na "Onyesha asili" ili kurudi wakati wowote
+• Ukitumia mtafsiri wa AI, Google Translate huandaa rasimu ya ukurasa baada ya muda mfupi, kisha AI huiboresha mstari kwa mstari. Ungependa kusubiri AI pekee? Zima "Rasimu ya haraka kwanza"
+• Maandishi ambayo ukurasa huongeza baadaye, unaposogeza au kubofya, hutafsiriwa mara tu yanapoonekana
+
+CHAGUA MTAFSIRI WAKO
+• Haraka (chaguomsingi): bila malipo, haihitaji ufunguo. Husoma maandishi ya lugha 30 kwenye kompyuta yako, kisha Google Translate huyatafsiri. Inafaa zaidi kwa maandishi yanayosomeka wazi kama menyu, machapisho na picha za skrini
+• Gemini: ufunguo usiolipishwa kutoka Google AI Studio, wenye vikomo vya kila siku. Husoma meme, mwandiko na fonti za mapambo za lugha yoyote vizuri zaidi kwa kiasi kikubwa
+• Claude: unalipia unachotumia kwa ufunguo wako mwenyewe wa API
+• Kwenye kompyuta: bila malipo na nje ya mtandao kupitia Ollama au LM Studio na modeli ya kuona
+• Nyingine: API yoyote inayooana na OpenAI, kwa mfano OpenRouter
+• Hutafsiri kwa: Kiajemi, Kiamhari, Kiarabu, Kibengali, Kibulgaria, Kicheki, Kichina (Kilichorahisishwa na cha Jadi), Kideni, Kiebrania, Kiestonia, Kifaransa, Kifilipino, Kifini, Kigiriki, Kigujarati, Kihindi, Kihispania, Kiholanzi, Kihungaria, Kiindonesia, Kiingereza, Kiitaliano, Kijapani, Kijerumani, Kikannada, Kikatalani, Kikorasia, Kikorea, Kilatvia, Kilithuania, Kimalayalam, Kimalei, Kimarathi, Kinorwe, Kipolandi, Kireno, Kiromania, Kirusi, Kiserbia, Kislovakia, Kislovenia, Kiswahili, Kiswidi, Kitamil, Kitelugu, Kithai, Kituruki, Kiukraine, Kivietinamu
+
+KIOLESURA KWA LUGHA 50
+Dirisha la kiendelezi na kila kitu ambacho Snap Translate huonyesha kwenye ukurasa vinapatikana kwa lugha zote 50 unazoweza kutafsiria, ikiwemo Kicheki, Kiingereza na Kivietinamu. Hufuata kivinjari chako, au uchague moja chini ya "Lugha na mwonekano". Mwonekano wa giza au wa mwangaza, au sawa na kivinjari chako.
+
+FARAGHA
+Hakuna kinachotoka kwenye kivinjari chako hadi uombe tafsiri. Ukitumia Haraka, picha hubaki kwenye kompyuta yako na ni maandishi yanayopatikana ndani yake pekee yanayotumwa kwa Google Translate. Ukitumia mtafsiri wa AI, picha ya skrini ya eneo ulilochagua pekee hutumwa kwa mtoa huduma huyo, pamoja na ufunguo wako wa API. Maandishi ambayo ni maandishi halisi ya ukurasa, katika eneo ulilochagua au ukurasa mzima unapoutafsiri, hutumwa kama maandishi kwa mtafsiri uliyemchagua; ukitumia mtafsiri wa AI na "Rasimu ya haraka kwanza" ikiwa imewashwa, ukurasa mzima pia hutumwa kwa Google Translate kwa ajili ya rasimu ya haraka. Funguo huhifadhiwa kwenye kifaa hiki pekee. Hakuna takwimu za matumizi, hakuna akaunti. Kiendelezi hufanya kazi tu kwenye kichupo ambapo unaanzisha tafsiri, kamwe si kwenye kila tovuti. Ukiniandikia kupitia "Una tatizo au wazo?", ujumbe wako hunifikia kwa barua pepe, na hakuna kinachotumwa hadi ubonyeze Tuma. Ukiondoa kiendelezi, ukurasa mfupi hukuuliza sababu; unaweza kukupa tovuti chache za mwisho ulikotafsiri picha kama majibu ya kuchagua, na hakuna kinachotumwa hadi ubonyeze Tuma.
+
+UNA TATIZO AU WAZO?
+Bofya "Una tatizo au wazo?" chini ya dirisha la kiendelezi na uniandikie. Ninasoma kila ujumbe.
+
+PROGRAMU HURIA
+Kiendelezi chote ni programu huria (GPL-3.0), kwa hivyo mtu yeyote anaweza kukagua hasa kinachofanya: github.com/Cleedek/snap-translate. Ukikipenda, nyota kwenye GitHub husaidia watu wengine kukipata.
+
+MSAIDIE MSANIDI
+Snap Translate hailipishwi na haina matangazo. Ikiwa inakuokolea picha chache za skrini kwa siku, dirisha la kiendelezi lina ukurasa wa "Msaidie msanidi" wenye Ko-fi na njia nyingine chache za kulipa. Ni hiari kabisa, na asante!
+
+Imetengenezwa kwa 💜 na Cleedek nchini Vietnamu.
+
+Kutoka kwa msanidi wa Subtitle Overlay na Edge Trim.

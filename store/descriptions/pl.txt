@@ -8,7 +8,7 @@ Koniec ze zrzutem ekranu, zapisywaniem, wrzucaniem do AI, czytaniem i powrotem. 
 ★ Prawdziwy tekst na stronie jest tłumaczony w samej stronie, więc zachowuje układ, linki i pogrubione słowa
 ★ Tłumaczenie trafia prosto na obraz, tam, gdzie był oryginalny tekst
 ★ Wolisz listę? Zobacz każdą linijkę obok obrazu i kliknij, by ją skopiować
-★ Tłumaczy na 42 języki
+★ Tłumaczy na 50 języków
 ★ Za darmo od pierwszego kliknięcia: bez klucza, bez konta, obraz zostaje na twoim komputerze
 ★ Mądrzej z AI, jeśli chcesz: Gemini, Claude, lokalny model albo dowolne API zgodne z OpenAI
 ★ Także klatki wideo, tła i elementy canvas: wszystko, co widzisz na stronie
@@ -41,10 +41,10 @@ WYBIERZ TŁUMACZA
 • Claude: płatny za użycie, z twoim własnym kluczem API
 • Lokalny: za darmo i offline z Ollamą lub LM Studio i modelem, który widzi obrazy
 • Inny: dowolne API zgodne z OpenAI, na przykład OpenRouter
-• Tłumaczy na: angielski, arabski, bengalski, bułgarski, chiński (uproszczony i tradycyjny), chorwacki, czeski, duński, estoński, filipiński, fiński, francuski, grecki, hebrajski, hindi, hiszpański, indonezyjski, japoński, kataloński, koreański, litewski, łotewski, malajski, niderlandzki, niemiecki, norweski, perski, polski, portugalski, rosyjski, rumuński, serbski, słowacki, słoweński, szwedzki, tajski, turecki, ukraiński, węgierski, wietnamski, włoski
+• Tłumaczy na: amharski, angielski, arabski, bengalski, bułgarski, chiński (uproszczony i tradycyjny), chorwacki, czeski, duński, estoński, filipiński, fiński, francuski, grecki, gudżarati, hebrajski, hindi, hiszpański, indonezyjski, japoński, kannada, kataloński, koreański, litewski, łotewski, malajalam, malajski, marathi, niderlandzki, niemiecki, norweski, perski, polski, portugalski, rosyjski, rumuński, serbski, słowacki, słoweński, suahili, szwedzki, tajski, tamilski, telugu, turecki, ukraiński, węgierski, wietnamski, włoski
 
-INTERFEJS W 42 JĘZYKACH
-Popup i wszystko, co Snap Translate pokazuje na stronie, jest we wszystkich 42 językach, na które tłumaczy, także po czesku, angielsku i wietnamsku. Dopasowuje się do przeglądarki albo wybierz język w "Język i wygląd". Ciemny lub jasny wygląd albo jak w przeglądarce.
+INTERFEJS W 50 JĘZYKACH
+Popup i wszystko, co Snap Translate pokazuje na stronie, jest we wszystkich 50 językach, na które tłumaczy, także po czesku, angielsku i wietnamsku. Dopasowuje się do przeglądarki albo wybierz język w "Język i wygląd". Ciemny lub jasny wygląd albo jak w przeglądarce.
 
 PRYWATNOŚĆ
 Nic nie opuszcza twojej przeglądarki, dopóki nie poprosisz o tłumaczenie. Z Szybkim obraz zostaje na twoim komputerze, a do Tłumacza Google trafia tylko znaleziony w nim tekst. Z tłumaczem AI do tego dostawcy trafia zrzut tylko wybranego obszaru, z twoim kluczem API. Prawdziwy tekst na stronie, w wybranym obszarze albo na całej stronie, gdy ją tłumaczysz, trafia jako tekst do wybranego tłumacza; z tłumaczem AI i włączonym "Najpierw szybki szkic" cała strona trafia też do Tłumacza Google na szybki szkic. Klucze są zapisane tylko na tym urządzeniu. Bez analityki, bez kont. Rozszerzenie działa tylko w karcie, w której zaczynasz tłumaczenie, nigdy na wszystkich stronach. Jeśli napiszesz do mnie przez "Problem czy pomysł?", wiadomość trafi do mnie e-mailem, a nic nie zostanie wysłane, dopóki nie naciśniesz Wyślij. Jeśli usuniesz rozszerzenie, krótka strona zapyta dlaczego; jako odpowiedzi może zaproponować kilka ostatnich stron, na których był tłumaczony obraz, a nic nie zostanie wysłane, dopóki nie naciśniesz Wyślij.

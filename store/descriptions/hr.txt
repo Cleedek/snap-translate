@@ -8,7 +8,7 @@ Gotovo je sa snimkama zaslona, spremanjem, učitavanjem u AI, čitanjem i vraća
 ★ Pravi tekst na stranici prevodi se u samoj stranici, pa zadržava raspored, poveznice i podebljane riječi
 ★ Prijevod ide izravno na sliku, ondje gdje je bio izvorni tekst
 ★ Više volite popis? Vidite svaki redak pokraj slike i kopirate ga klikom
-★ Prevodi na 42 jezika
+★ Prevodi na 50 jezika
 ★ Besplatno od prvog klika: bez ključa, bez računa, slika ostaje na vašem računalu
 ★ Pametnije s AI-jem ako želite: Gemini, Claude, lokalni model ili bilo koji API kompatibilan s OpenAI-jem
 ★ I kadrovi videa, pozadine i canvas elementi: sve što vidite na stranici
@@ -41,10 +41,10 @@ ODABERITE PREVODITELJ
 • Claude: plaća se prema upotrebi, s vašim vlastitim API ključem
 • Lokalni: besplatno i izvanmrežno s Ollamom ili LM Studiom i modelom koji vidi slike
 • Drugo: bilo koji API kompatibilan s OpenAI-jem, na primjer OpenRouter
-• Prevodi na: arapski, bengalski, bugarski, češki, danski, engleski, estonski, filipinski, finski, francuski, grčki, hebrejski, hindski, hrvatski, indonezijski, japanski, katalonski, kineski (pojednostavljeni i tradicionalni), korejski, latvijski, litavski, mađarski, malajski, nizozemski, norveški, njemački, perzijski, poljski, portugalski, rumunjski, ruski, slovački, slovenski, srpski, španjolski, švedski, tajlandski, talijanski, turski, ukrajinski, vijetnamski
+• Prevodi na: amharski, arapski, bengalski, bugarski, češki, danski, engleski, estonski, filipinski, finski, francuski, grčki, gudžaratski, hebrejski, hindski, hrvatski, indonezijski, japanski, karnatački, katalonski, kineski (pojednostavljeni i tradicionalni), korejski, latvijski, litavski, mađarski, malajalamski, malajski, marathski, nizozemski, norveški, njemački, perzijski, poljski, portugalski, rumunjski, ruski, slovački, slovenski, srpski, svahili, španjolski, švedski, tajlandski, talijanski, tamilski, teluški, turski, ukrajinski, vijetnamski
 
-SUČELJE NA 42 JEZIKA
-Skočni prozor i sve što Snap Translate prikazuje na stranici postoji na svih 42 jezika na koje prevodi, uključujući češki, engleski i vijetnamski. Prati vaš preglednik, ili odaberite jezik u "Jezik i izgled". Tamni ili svijetli izgled, ili kao u pregledniku.
+SUČELJE NA 50 JEZIKA
+Skočni prozor i sve što Snap Translate prikazuje na stranici postoji na svih 50 jezika na koje prevodi, uključujući češki, engleski i vijetnamski. Prati vaš preglednik, ili odaberite jezik u "Jezik i izgled". Tamni ili svijetli izgled, ili kao u pregledniku.
 
 PRIVATNOST
 Ništa ne napušta vaš preglednik dok ne zatražite prijevod. S Brzim slika ostaje na vašem računalu, a Google Prevoditelju ide samo tekst pronađen u njoj. S AI prevoditeljem tom pružatelju ide snimka samo područja koje ste odabrali, s vašim API ključem. Pravi tekst na stranici, u području koje ste odabrali ili na cijeloj stranici kad je prevodite, ide kao tekst prevoditelju koji ste odabrali; s AI prevoditeljem i uključenom opcijom "Prvo brzi nacrt" cijela stranica ide i Google Prevoditelju za brzi nacrt. Ključevi se spremaju samo na ovom uređaju. Bez analitike, bez računa. Proširenje radi samo u kartici u kojoj pokrenete prijevod, nikad na svim web-mjestima. Ako mi pišete putem "Problem ili ideja?", poruka mi stiže e-poštom i ništa se ne šalje dok ne pritisnete Pošalji. Ako uklonite proširenje, kratka stranica pita zašto; kao odgovore može ponuditi nekoliko posljednjih web-mjesta na kojima ste preveli sliku, i ništa se ne šalje dok ne pritisnete Pošalji.

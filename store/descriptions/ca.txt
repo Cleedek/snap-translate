@@ -8,7 +8,7 @@ Prou de "captura, desa, puja-ho a una IA, llegeix, torna". Fes clic amb el botó
 ★ El text real de la pàgina es tradueix dins la mateixa pàgina, així conserva el disseny, els enllaços i les paraules en negreta
 ★ La traducció va directament a la imatge, on hi havia el text original
 ★ Prefereixes una llista? Cada línia al costat de la imatge, fes-hi clic per copiar-la
-★ Tradueix a 42 idiomes
+★ Tradueix a 50 idiomes
 ★ Gratuït des del primer clic: sense clau, sense compte, la imatge es queda al teu ordinador
 ★ Més llest amb IA si vols: Gemini, Claude, un model local o qualsevol API compatible amb OpenAI
 ★ També fotogrames de vídeo, fons i llenços: tot el que veus a la pàgina
@@ -41,10 +41,10 @@ TRIA EL TRADUCTOR
 • Claude: es paga per ús amb la teva pròpia clau d'API
 • Local: gratuït i sense connexió amb Ollama o LM Studio i un model de visió
 • Altres: qualsevol API compatible amb OpenAI, per exemple OpenRouter
-• Tradueix a: alemany, anglès, àrab, bengalí, búlgar, català, coreà, croat, danès, eslovac, eslovè, espanyol, estonià, filipí, finès, francès, grec, hebreu, hindi, hongarès, indonesi, italià, japonès, letó, lituà, malai, neerlandès, noruec, persa, polonès, portuguès, romanès, rus, serbi, suec, tai, turc, txec, ucraïnès, vietnamita, xinès simplificat, xinès tradicional
+• Tradueix a: alemany, amhàric, anglès, àrab, bengalí, búlgar, català, coreà, croat, danès, eslovac, eslovè, espanyol, estonià, filipí, finès, francès, grec, gujarati, hebreu, hindi, hongarès, indonesi, italià, japonès, kannada, letó, lituà, malai, malaiàlam, marathi, neerlandès, noruec, persa, polonès, portuguès, romanès, rus, serbi, suahili, suec, tai, tàmil, telugu, turc, txec, ucraïnès, vietnamita, xinès simplificat, xinès tradicional
 
-INTERFÍCIE EN 42 IDIOMES
-La finestra emergent i tot el que Snap Translate mostra a la pàgina estan en els 42 idiomes als quals tradueix, inclosos el txec, l'anglès i el vietnamita. Segueix el teu navegador, o tria'n un a "Idioma i aparença". Aspecte fosc o clar, o com el navegador.
+INTERFÍCIE EN 50 IDIOMES
+La finestra emergent i tot el que Snap Translate mostra a la pàgina estan en els 50 idiomes als quals tradueix, inclosos el txec, l'anglès i el vietnamita. Segueix el teu navegador, o tria'n un a "Idioma i aparença". Aspecte fosc o clar, o com el navegador.
 
 PRIVADESA
 No surt res del teu navegador fins que demanes una traducció. Amb Ràpid la imatge es queda al teu ordinador i només el text que s'hi troba va a Google Translate. Amb un traductor d'IA, només una captura de l'àrea que has triat va a aquest proveïdor, amb la teva clau d'API. El text que és text real de la pàgina, a l'àrea que has triat o a tota la pàgina quan la tradueixes, va com a text al traductor que has triat; amb un traductor d'IA i "Primer un esborrany ràpid" activat, una pàgina sencera també va a Google Translate per a l'esborrany ràpid. Les claus només es desen en aquest dispositiu. Sense analítiques, sense comptes. L'extensió només funciona a la pestanya on comences una traducció, mai a tots els llocs. Si m'escrius amb "Problema o idea?", el missatge m'arriba per correu, i no s'envia res fins que prems "Envia". Si elimines l'extensió, una pàgina breu et pregunta per què; pot oferir com a respostes els últims llocs web on has traduït una imatge, i no s'envia res fins que prems "Envia".

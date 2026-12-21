@@ -8,7 +8,7 @@ Aitab "ekraanipilt, salvesta, laadi tehisarule üles, loe, tule tagasi" ringist.
 ★ Päris tekst lehel tõlgitakse lehes endas, nii et see säilitab oma paigutuse, lingid ja paksus kirjas sõnad
 ★ Tõlge läheb otse pildile, sinna, kus oli algne tekst
 ★ Eelistad loendit? Iga rida pildi kõrval, klõpsa real, et see kopeerida
-★ Tõlgib 42 keelde
+★ Tõlgib 50 keelde
 ★ Tasuta esimesest klõpsust: võtmeta, kontota, pilt jääb sinu arvutisse
 ★ Soovi korral tehisaruga nutikam: Gemini, Claude, kohalik mudel või mis tahes OpenAI-ga ühilduv API
 ★ Ka videokaadrid, taustad ja lõuendid: kõik, mida lehel näed
@@ -41,10 +41,10 @@ VALI TÕLKIJA
 • Claude: tasu kasutuse järgi sinu enda API-võtmega
 • Kohalik: tasuta ja võrguühenduseta Ollama või LM Studio ja vision-mudeliga
 • Muu: mis tahes OpenAI-ga ühilduv API, näiteks OpenRouter
-• Tõlgib keeltesse: araabia, bengali, bulgaaria, eesti, filipiini, heebrea, lihtsustatud hiina, traditsiooniline hiina, hindi, hispaania, hollandi, horvaadi, indoneesia, inglise, itaalia, jaapani, katalaani, korea, kreeka, leedu, läti, malai, norra, poola, portugali, prantsuse, pärsia, rootsi, rumeenia, saksa, serbia, slovaki, sloveeni, soome, taani, tai, tšehhi, türgi, ukraina, ungari, vene, vietnami
+• Tõlgib keeltesse: amhara, araabia, bengali, bulgaaria, eesti, filipiini, gudžarati, heebrea, kannada, lihtsustatud hiina, malajalami, marathi, suahiili, tamili, telugu, traditsiooniline hiina, hindi, hispaania, hollandi, horvaadi, indoneesia, inglise, itaalia, jaapani, katalaani, korea, kreeka, leedu, läti, malai, norra, poola, portugali, prantsuse, pärsia, rootsi, rumeenia, saksa, serbia, slovaki, sloveeni, soome, taani, tai, tšehhi, türgi, ukraina, ungari, vene, vietnami
 
-LIIDES 42 KEELES
-Hüpikaken ja kõik, mida Snap Translate lehel näitab, on olemas kõigis 42 keeles, millesse see tõlgib, sealhulgas tšehhi, inglise ja vietnami keeles. See järgib sinu brauserit või vali keel jaotises "Keel ja välimus". Tume või hele välimus või sama mis brauseris.
+LIIDES 50 KEELES
+Hüpikaken ja kõik, mida Snap Translate lehel näitab, on olemas kõigis 50 keeles, millesse see tõlgib, sealhulgas tšehhi, inglise ja vietnami keeles. See järgib sinu brauserit või vali keel jaotises "Keel ja välimus". Tume või hele välimus või sama mis brauseris.
 
 PRIVAATSUS
 Midagi ei lahku su brauserist enne, kui palud tõlget. Kiire puhul jääb pilt sinu arvutisse ja Google Tõlkesse läheb ainult sealt leitud tekst. Tehisaru-tõlkijaga läheb sellele teenusepakkujale ainult sinu valitud ala ekraanipilt koos sinu API-võtmega. Lehe päris tekst, sinu valitud alas või terve leht, kui selle tõlgid, läheb tekstina sinu valitud tõlkijale; tehisaru-tõlkija ja sisse lülitatud "Kõigepealt kiire mustand" korral läheb terve leht kiire mustandi jaoks ka Google Tõlkesse. Võtmeid hoitakse ainult selles seadmes. Analüütikat ega kontosid pole. Laiendus töötab ainult vahelehel, kus alustad tõlget, mitte kunagi kõigil saitidel. Kui kirjutad mulle "Probleem või idee?" kaudu, jõuab sõnum minuni e-postiga ja midagi ei saadeta enne, kui vajutad "Saada". Kui laienduse eemaldad, küsib lühike leht, miks; see võib vastusteks pakkuda viimaseid veebisaite, kus sa pilti tõlkisid, ja midagi ei saadeta enne, kui vajutad "Saada".

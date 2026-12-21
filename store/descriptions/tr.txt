@@ -8,7 +8,7 @@ Ekran görüntüsü alıp kaydetmek, bir yapay zekâya yüklemek, okuyup geri d�
 ★ Sayfadaki gerçek metin sayfanın içinde çevrilir, böylece düzeni, bağlantıları ve kalın kelimeleri korunur
 ★ Çeviri doğrudan resme, orijinal yazının olduğu yere gider
 ★ Liste mi tercih edersiniz? Her satırı resmin yanında görün ve kopyalamak için tıklayın
-★ 42 dile çevirir
+★ 50 dile çevirir
 ★ İlk tıklamadan itibaren ücretsiz: anahtar yok, hesap yok, resim bilgisayarınızda kalır
 ★ İsterseniz yapay zekâyla daha akıllı: Gemini, Claude, yerel bir model veya OpenAI uyumlu herhangi bir API
 ★ Video kareleri, arka planlar ve canvas alanları da: sayfada gördüğünüz her şey
@@ -41,10 +41,10 @@ TÜM SAYFA
 • Claude: kullanıma göre ücretli, kendi API anahtarınızla
 • Yerel: Ollama veya LM Studio ve resimleri görebilen bir modelle ücretsiz ve çevrimdışı
 • Diğer: OpenAI uyumlu herhangi bir API, örneğin OpenRouter
-• Şu dillere çevirir: Almanca, Arapça, Bengalce, Bulgarca, Çekçe, Çince (Basitleştirilmiş ve Geleneksel), Danca, Endonezce, Estonca, Farsça, Felemenkçe, Filipince, Fince, Fransızca, Hırvatça, Hintçe, İbranice, İngilizce, İspanyolca, İsveççe, İtalyanca, Japonca, Katalanca, Korece, Lehçe, Letonca, Litvanca, Macarca, Malayca, Norveççe, Portekizce, Romence, Rusça, Sırpça, Slovakça, Slovence, Tayca, Türkçe, Ukraynaca, Vietnamca, Yunanca
+• Şu dillere çevirir: Almanca, Amharca, Arapça, Bengalce, Bulgarca, Çekçe, Çince (Basitleştirilmiş ve Geleneksel), Danca, Endonezce, Estonca, Farsça, Felemenkçe, Filipince, Fince, Fransızca, Güceratça, Hırvatça, Hintçe, İbranice, İngilizce, İspanyolca, İsveççe, İtalyanca, Japonca, Kannada dili, Katalanca, Korece, Lehçe, Letonca, Litvanca, Macarca, Malayalam dili, Malayca, Marathi dili, Norveççe, Portekizce, Romence, Rusça, Sırpça, Slovakça, Slovence, Svahili dili, Tamilce, Tayca, Telugu dili, Türkçe, Ukraynaca, Vietnamca, Yunanca
 
-42 DİLDE ARAYÜZ
-Açılır pencere ve Snap Translate'in sayfada gösterdiği her şey, çevirebildiği 42 dilin hepsinde var, Çekçe, İngilizce ve Vietnamca dahil. Tarayıcınızı takip eder ya da "Dil ve görünüm" bölümünden seçebilirsiniz. Koyu veya açık görünüm, ya da tarayıcıyla aynı.
+50 DİLDE ARAYÜZ
+Açılır pencere ve Snap Translate'in sayfada gösterdiği her şey, çevirebildiği 50 dilin hepsinde var, Çekçe, İngilizce ve Vietnamca dahil. Tarayıcınızı takip eder ya da "Dil ve görünüm" bölümünden seçebilirsiniz. Koyu veya açık görünüm, ya da tarayıcıyla aynı.
 
 GİZLİLİK
 Siz çeviri isteyene kadar hiçbir şey tarayıcınızdan çıkmaz. Hızlı ile resim bilgisayarınızda kalır ve yalnızca içinde bulunan yazı Google Çeviri'ye gider. Yapay zekâ çeviricisiyle, yalnızca seçtiğiniz alanın ekran görüntüsü API anahtarınızla birlikte o sağlayıcıya gider. Sayfada gerçek metin olan yazı, seçtiğiniz alanda ya da sayfanın tamamını çevirdiğinizde tüm sayfada, metin olarak seçtiğiniz çeviriciye gider; yapay zekâ çeviricisiyle ve "Önce hızlı bir taslak" açıkken tüm sayfa hızlı taslak için Google Çeviri'ye de gider. Anahtarlar yalnızca bu cihazda saklanır. Analiz yok, hesap yok. Uzantı yalnızca çeviriyi başlattığınız sekmede çalışır, asla her sitede değil. "Sorun mu, fikir mi?" ile bana yazarsanız mesajınız bana e-postayla ulaşır ve Gönder'e basana kadar hiçbir şey gönderilmez. Uzantıyı kaldırırsanız kısa bir sayfa nedenini sorar; yanıt olarak resim çevirdiğiniz son birkaç web sitesini önerebilir ve Gönder'e basana kadar hiçbir şey gönderilmez.

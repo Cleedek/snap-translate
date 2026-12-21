@@ -8,7 +8,7 @@ Slut med skærmbillede, gem, upload til en AI, læs og gå tilbage. Højreklik p
 ★ Rigtig tekst på siden oversættes i selve siden, så den beholder sit layout, sine links og fede ord
 ★ Oversættelsen havner direkte på billedet, hvor den oprindelige tekst stod
 ★ Hellere en liste? Se hver linje ved siden af billedet, og klik for at kopiere den
-★ Oversætter til 42 sprog
+★ Oversætter til 50 sprog
 ★ Gratis fra første klik: ingen nøgle, ingen konto, billedet bliver på din computer
 ★ Klogere med AI, hvis du vil: Gemini, Claude, en lokal model eller enhver OpenAI-kompatibel API
 ★ Også videobilleder, baggrunde og canvas: alt, du ser på siden
@@ -41,10 +41,10 @@ VÆLG DIN OVERSÆTTER
 • Claude: betales efter forbrug, med din egen API-nøgle
 • Lokal: gratis og offline med Ollama eller LM Studio og en model, der kan se billeder
 • Anden: enhver OpenAI-kompatibel API, for eksempel OpenRouter
-• Oversætter til: arabisk, bengali, bulgarsk, catalansk, dansk, engelsk, estisk, filippinsk, finsk, fransk, græsk, hebraisk, hindi, indonesisk, italiensk, japansk, kinesisk (forenklet og traditionelt), koreansk, kroatisk, lettisk, litauisk, malajisk, nederlandsk, norsk, persisk, polsk, portugisisk, rumænsk, russisk, serbisk, slovakisk, slovensk, spansk, svensk, thai, tjekkisk, tyrkisk, tysk, ukrainsk, ungarsk, vietnamesisk
+• Oversætter til: amharisk, arabisk, bengali, bulgarsk, catalansk, dansk, engelsk, estisk, filippinsk, finsk, fransk, græsk, gujarati, hebraisk, hindi, indonesisk, italiensk, japansk, kannada, kinesisk (forenklet og traditionelt), koreansk, kroatisk, lettisk, litauisk, malajisk, malayalam, marathi, nederlandsk, norsk, persisk, polsk, portugisisk, rumænsk, russisk, serbisk, slovakisk, slovensk, spansk, svensk, swahili, tamil, telugu, thai, tjekkisk, tyrkisk, tysk, ukrainsk, ungarsk, vietnamesisk
 
-BRUGERFLADE PÅ 42 SPROG
-Popuppen og alt, hvad Snap Translate viser på siden, findes på alle 42 sprog, det oversætter til, også tjekkisk, engelsk og vietnamesisk. Det følger din browser, eller vælg under "Sprog og udseende". Mørkt eller lyst udseende, eller det samme som browseren.
+BRUGERFLADE PÅ 50 SPROG
+Popuppen og alt, hvad Snap Translate viser på siden, findes på alle 50 sprog, det oversætter til, også tjekkisk, engelsk og vietnamesisk. Det følger din browser, eller vælg under "Sprog og udseende". Mørkt eller lyst udseende, eller det samme som browseren.
 
 PRIVATLIV
 Intet forlader din browser, før du beder om en oversættelse. Med Hurtig bliver billedet på din computer, og kun den tekst, der findes i det, sendes til Google Oversæt. Med en AI-oversætter sendes et skærmbillede af kun det valgte område til den udbyder, med din API-nøgle. Tekst, der er rigtig tekst på siden, i det valgte område eller hele siden, når du oversætter den, sendes som tekst til den oversætter, du har valgt; med en AI-oversætter og "Hurtigt udkast først" slået til sendes en hel side også til Google Oversæt til det hurtige udkast. Nøgler gemmes kun på denne enhed. Ingen analyse, ingen konti. Udvidelsen kører kun i den fane, hvor du starter en oversættelse, aldrig på alle websteder. Hvis du skriver til mig via "Problem eller idé?", når beskeden mig på e-mail, og intet sendes, før du trykker på Send. Hvis du fjerner udvidelsen, spørger en kort side hvorfor; den kan foreslå de seneste websteder, hvor du har oversat et billede, som svar, og intet sendes, før du trykker på Send.

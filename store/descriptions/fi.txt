@@ -8,7 +8,7 @@ Ei enää kuvakaappausta, tallennusta, lataamista tekoälylle, lukemista ja taka
 ★ Sivun oikea teksti käännetään itse sivulla, joten sen asettelu, linkit ja lihavoidut sanat säilyvät
 ★ Käännös menee suoraan kuvaan, siihen missä alkuperäinen teksti oli
 ★ Mieluummin luettelo? Näet jokaisen rivin kuvan vieressä ja kopioit sen napsautuksella
-★ Kääntää 42 kielelle
+★ Kääntää 50 kielelle
 ★ Ilmainen ensimmäisestä napsautuksesta: ei avainta, ei tiliä, kuva pysyy tietokoneellasi
 ★ Fiksumpi tekoälyllä, jos haluat: Gemini, Claude, paikallinen malli tai mikä tahansa OpenAI-yhteensopiva API
 ★ Myös videokuvat, taustat ja canvas-alueet: kaikki, mitä sivulla näet
@@ -41,10 +41,10 @@ VALITSE KÄÄNTÄJÄ
 • Claude: maksullinen käytön mukaan, omalla API-avaimellasi
 • Paikallinen: ilmainen ja offline Ollaman tai LM Studion ja kuvia näkevän mallin kanssa
 • Muu: mikä tahansa OpenAI-yhteensopiva API, esimerkiksi OpenRouter
-• Kääntää kielille: arabia, bengali, bulgaria, englanti, espanja, filipino, heprea, hindi, hollanti, indonesia, italia, japani, katalaani, kiina (yksinkertaistettu ja perinteinen), korea, kreikka, kroatia, latvia, liettua, malaiji, norja, persia, portugali, puola, ranska, romania, ruotsi, saksa, serbia, slovakki, sloveeni, suomi, tanska, thai, tšekki, turkki, ukraina, unkari, venäjä, vietnam, viro
+• Kääntää kielille: amhara, arabia, bengali, bulgaria, englanti, espanja, filipino, gudžarati, heprea, hindi, hollanti, indonesia, italia, japani, kannada, katalaani, kiina (yksinkertaistettu ja perinteinen), korea, kreikka, kroatia, latvia, liettua, malaiji, malajalam, marathi, norja, persia, portugali, puola, ranska, romania, ruotsi, saksa, serbia, slovakki, sloveeni, suomi, swahili, tamili, tanska, telugu, thai, tšekki, turkki, ukraina, unkari, venäjä, vietnam, viro
 
-KÄYTTÖLIITTYMÄ 42 KIELELLÄ
-Ponnahdusikkuna ja kaikki, mitä Snap Translate näyttää sivulla, on saatavilla kaikilla 42 kielellä, joille se kääntää, tšekki, englanti ja vietnam mukaan lukien. Kieli seuraa selaintasi, tai valitse se kohdasta "Kieli ja ulkoasu". Tumma tai vaalea ulkoasu, tai sama kuin selaimessa.
+KÄYTTÖLIITTYMÄ 50 KIELELLÄ
+Ponnahdusikkuna ja kaikki, mitä Snap Translate näyttää sivulla, on saatavilla kaikilla 50 kielellä, joille se kääntää, tšekki, englanti ja vietnam mukaan lukien. Kieli seuraa selaintasi, tai valitse se kohdasta "Kieli ja ulkoasu". Tumma tai vaalea ulkoasu, tai sama kuin selaimessa.
 
 YKSITYISYYS
 Mikään ei lähde selaimestasi ennen kuin pyydät käännöstä. Nopealla kuva pysyy tietokoneellasi ja vain siitä löytynyt teksti menee Google Kääntäjälle. Tekoälykääntäjällä vain valitsemasi alueen kuvakaappaus menee kyseiselle palveluntarjoajalle, API-avaimesi kanssa. Teksti, joka on sivulla oikeaa tekstiä, valitsemallasi alueella tai koko sivulla, kun käännät sen, menee tekstinä valitsemallesi kääntäjälle; tekoälykääntäjällä ja kun "Ensin nopea luonnos" on päällä, koko sivu menee myös Google Kääntäjälle nopeaa luonnosta varten. Avaimet tallennetaan vain tälle laitteelle. Ei analytiikkaa, ei tilejä. Laajennus toimii vain välilehdellä, jolla aloitat käännöksen, ei koskaan kaikilla sivustoilla. Jos kirjoitat minulle kohdasta "Ongelma tai idea?", viestisi tulee minulle sähköpostina, eikä mitään lähetetä ennen kuin painat Lähetä. Jos poistat laajennuksen, lyhyt sivu kysyy syytä; se voi tarjota vastausvaihtoehdoiksi muutamia viimeisimpiä sivustoja, joilla käänsit kuvan, eikä mitään lähetetä ennen kuin painat Lähetä.

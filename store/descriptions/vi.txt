@@ -8,7 +8,7 @@ Không còn chụp màn hình, lưu, tải lên AI, đọc rồi quay lại. Nh�
 ★ Chữ thật trên trang được dịch ngay trong trang, nên giữ nguyên bố cục, liên kết và chữ đậm
 ★ Bản dịch nằm ngay trên ảnh, ở chỗ chữ gốc
 ★ Thích dạng danh sách hơn? Xem từng dòng bên cạnh ảnh và nhấp để sao chép
-★ Dịch sang 42 ngôn ngữ
+★ Dịch sang 50 ngôn ngữ
 ★ Miễn phí ngay từ lần nhấp đầu tiên: không cần khóa, không cần tài khoản, ảnh vẫn ở trên máy bạn
 ★ Thông minh hơn với AI nếu bạn muốn: Gemini, Claude, mô hình cục bộ hoặc bất kỳ API nào tương thích OpenAI
 ★ Cả khung hình video, ảnh nền và canvas: bất cứ thứ gì bạn thấy trên trang
@@ -41,10 +41,10 @@ CHỌN TRÌNH DỊCH
 • Claude: trả theo mức dùng, với khóa API của riêng bạn
 • Cục bộ: miễn phí và ngoại tuyến với Ollama hoặc LM Studio và một mô hình có thể nhìn ảnh
 • Khác: bất kỳ API nào tương thích OpenAI, ví dụ OpenRouter
-• Dịch sang: tiếng Anh, Ả Rập, Ba Lan, Ba Tư, Bengal, Bồ Đào Nha, Bulgaria, Catalan, Croatia, Do Thái, Đan Mạch, Đức, Estonia, Hà Lan, Hàn, Hindi, Hungary, Hy Lạp, Indonesia, Latvia, Litva, Mã Lai, Na Uy, Nga, Nhật, Pháp, Phần Lan, Philippines, Romania, Séc, Serbia, Slovakia, Slovenia, Tây Ban Nha, Thái, Thổ Nhĩ Kỳ, Thụy Điển, Trung (Giản thể và Phồn thể), Ukraina, Việt, Ý
+• Dịch sang: tiếng Amharic, tiếng Anh, Ả Rập, Ba Lan, Ba Tư, Bengal, Bồ Đào Nha, Bulgaria, Catalan, Croatia, Do Thái, Đan Mạch, Đức, Estonia, Hà Lan, Hàn, Hindi, Hungary, Hy Lạp, Indonesia, Latvia, Litva, Mã Lai, Na Uy, Nga, Nhật, Pháp, Phần Lan, Philippines, Romania, Séc, Serbia, Slovakia, Slovenia, Tây Ban Nha, Thái, Thổ Nhĩ Kỳ, Thụy Điển, tiếng Gujarati, tiếng Kannada, tiếng Malayalam, tiếng Marathi, tiếng Swahili, tiếng Tamil, tiếng Telugu, Trung (Giản thể và Phồn thể), Ukraina, Việt, Ý
 
-GIAO DIỆN 42 NGÔN NGỮ
-Cửa sổ bật lên và mọi thứ Snap Translate hiển thị trên trang đều có đủ 42 ngôn ngữ mà nó dịch được, kể cả tiếng Séc, tiếng Anh và tiếng Việt. Theo ngôn ngữ trình duyệt của bạn, hoặc chọn trong "Ngôn ngữ và giao diện". Giao diện tối, sáng hoặc theo trình duyệt.
+GIAO DIỆN 50 NGÔN NGỮ
+Cửa sổ bật lên và mọi thứ Snap Translate hiển thị trên trang đều có đủ 50 ngôn ngữ mà nó dịch được, kể cả tiếng Séc, tiếng Anh và tiếng Việt. Theo ngôn ngữ trình duyệt của bạn, hoặc chọn trong "Ngôn ngữ và giao diện". Giao diện tối, sáng hoặc theo trình duyệt.
 
 QUYỀN RIÊNG TƯ
 Không có gì rời khỏi trình duyệt của bạn cho tới khi bạn yêu cầu dịch. Với Nhanh, ảnh vẫn ở trên máy bạn và chỉ phần chữ tìm thấy trong ảnh được gửi tới Google Dịch. Với trình dịch AI, chỉ ảnh chụp của vùng bạn chọn được gửi tới nhà cung cấp đó, kèm khóa API của bạn. Chữ thật trên trang, trong vùng bạn chọn hoặc cả trang khi bạn dịch cả trang, được gửi dưới dạng văn bản tới trình dịch bạn chọn; với trình dịch AI và "Bản nháp nhanh trước" đang bật, cả trang cũng được gửi tới Google Dịch để dịch nháp nhanh. Khóa chỉ được lưu trên thiết bị này. Không phân tích, không tài khoản. Tiện ích chỉ chạy trong thẻ bạn bắt đầu dịch, không bao giờ chạy trên mọi trang. Nếu bạn viết cho tôi qua "Sự cố hay ý tưởng?", tin nhắn sẽ đến tôi qua email, và không có gì được gửi cho tới khi bạn nhấn "Gửi". Nếu bạn gỡ tiện ích, một trang ngắn sẽ hỏi lý do; trang đó có thể gợi ý vài trang web gần nhất mà bạn đã dịch ảnh làm câu trả lời, và không có gì được gửi cho tới khi bạn nhấn "Gửi".

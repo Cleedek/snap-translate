@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Snap Translate"
+  },
+  "extDescription": {
+    "message": "በምስሎች ውስጥ ያለ ጽሑፍን ባለበት ቦታ፣ ወይም ሙሉውን ገጽ በአንድ ጠቅታ ይተርጉሙ። ምስል ላይ በቀኝ ጠቅ ያድርጉ ወይም በማንኛውም ክፍል ላይ ይጎትቱ።"
+  },
+  "cmdSelect": {
+    "message": "የሚተረጎም ቦታ ይምረጡ"
+  }
+}

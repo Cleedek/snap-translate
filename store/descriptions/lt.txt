@@ -8,7 +8,7 @@ Užteks "ekrano kopija, išsaugoti, įkelti į DI, perskaityti, grįžti". Spust
 ★ Tikras puslapio tekstas verčiamas pačiame puslapyje, todėl išlaiko išdėstymą, nuorodas ir paryškintus žodžius
 ★ Vertimas atsiduria tiesiai paveikslėlyje, ten, kur buvo originalus tekstas
 ★ Patogiau sąrašu? Kiekviena eilutė šalia paveikslėlio, spustelėk ją ir nukopijuosi
-★ Verčia į 42 kalbas
+★ Verčia į 50 kalbų
 ★ Nemokamai nuo pirmo spustelėjimo: be rakto, be paskyros, paveikslėlis lieka tavo kompiuteryje
 ★ Protingiau su DI, jei nori: Gemini, Claude, vietinis modelis ar bet kuri su OpenAI suderinama API
 ★ Taip pat vaizdo kadrai, fonai ir drobės: viskas, ką matai puslapyje
@@ -41,10 +41,10 @@ PASIRINK VERTĖJĄ
 • Claude: mokama pagal naudojimą su tavo paties API raktu
 • Vietinis: nemokamai ir neprisijungus su Ollama ar LM Studio ir vision modeliu
 • Kita: bet kuri su OpenAI suderinama API, pavyzdžiui, OpenRouter
-• Verčia į: anglų, arabų, bengalų, bulgarų, čekų, danų, estų, filipiniečių, graikų, hebrajų, hindi, indoneziečių, ispanų, italų, japonų, katalonų, supaprastintoji kinų, tradicinė kinų, korėjiečių, kroatų, latvių, lenkų, lietuvių, malajiečių, norvegų, olandų, persų, portugalų, prancūzų, rumunų, rusų, serbų, slovakų, slovėnų, suomių, švedų, tajų, turkų, ukrainiečių, vengrų, vietnamiečių, vokiečių
+• Verčia į: amharų, anglų, arabų, bengalų, bulgarų, čekų, danų, estų, filipiniečių, graikų, gudžaratų, hebrajų, hindi, indoneziečių, ispanų, italų, japonų, kanadų, katalonų, malajalių, maratų, suahilių, supaprastintoji kinų, tamilų, telugų, tradicinė kinų, korėjiečių, kroatų, latvių, lenkų, lietuvių, malajiečių, norvegų, olandų, persų, portugalų, prancūzų, rumunų, rusų, serbų, slovakų, slovėnų, suomių, švedų, tajų, turkų, ukrainiečių, vengrų, vietnamiečių, vokiečių
 
-SĄSAJA 42 KALBOMIS
-Iškylantysis langas ir viskas, ką Snap Translate rodo puslapyje, yra visomis 42 kalbomis, į kurias jis verčia, įskaitant čekų, anglų ir vietnamiečių. Kalba imama iš naršyklės arba pasirink ją skiltyje "Kalba ir išvaizda". Tamsi ar šviesi išvaizda arba kaip naršyklėje.
+SĄSAJA 50 KALBŲ
+Iškylantysis langas ir viskas, ką Snap Translate rodo puslapyje, yra visomis 50 kalbų, į kurias jis verčia, įskaitant čekų, anglų ir vietnamiečių. Kalba imama iš naršyklės arba pasirink ją skiltyje "Kalba ir išvaizda". Tamsi ar šviesi išvaizda arba kaip naršyklėje.
 
 PRIVATUMAS
 Niekas neišeina iš tavo naršyklės, kol nepaprašai vertimo. Su Greitas paveikslėlis lieka tavo kompiuteryje, o į Google vertėją siunčiamas tik jame rastas tekstas. Su DI vertėju tam teikėjui siunčiama tik tavo pasirinktos srities ekrano kopija, su tavo API raktu. Tikras puslapio tekstas, tavo pasirinktoje srityje arba visame puslapyje, kai jį verti, siunčiamas kaip tekstas tavo pasirinktam vertėjui; su DI vertėju ir įjungtu "Pirmiausia greitas juodraštis" visas puslapis dar siunčiamas ir į Google vertėją greitam juodraščiui. Raktai saugomi tik šiame įrenginyje. Jokios analitikos, jokių paskyrų. Plėtinys veikia tik tame skirtuke, kuriame pradedi vertimą, niekada visose svetainėse. Jei parašai man per "Problema ar idėja?", žinutė pasiekia mane el. paštu, ir niekas neišsiunčiama, kol nepaspaudi "Siųsti". Jei pašalini plėtinį, trumpas puslapis paklausia kodėl; kaip atsakymus jis gali pasiūlyti kelias paskutines svetaines, kuriose vertei paveikslėlį, ir niekas neišsiunčiama, kol nepaspaudi "Siųsti".

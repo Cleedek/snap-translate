@@ -8,7 +8,7 @@ Dovolj je "posnetek zaslona, shrani, naloži v AI, preberi, vrni se". Z desnim k
 ★ Pravo besedilo na strani se prevede kar v strani, zato ohrani postavitev, povezave in krepke besede
 ★ Prevod gre naravnost na sliko, tja, kjer je bilo izvirno besedilo
 ★ Ti je ljubši seznam? Vsaka vrstica ob sliki, klikni vrstico, da jo kopiraš
-★ Prevaja v 42 jezikov
+★ Prevaja v 50 jezikov
 ★ Brezplačno od prvega klika: brez ključa, brez računa, slika ostane na tvojem računalniku
 ★ Pametneje z AI, če želiš: Gemini, Claude, lokalni model ali kateri koli API, združljiv z OpenAI
 ★ Tudi sličice iz videa, ozadja in platna: vse, kar vidiš na strani
@@ -41,10 +41,10 @@ IZBERI PREVAJALNIK
 • Claude: plačilo po porabi s tvojim lastnim API ključem
 • Lokalno: brezplačno in brez povezave z Ollamo ali LM Studiom in vision modelom
 • Drugo: kateri koli API, združljiv z OpenAI, na primer OpenRouter
-• Prevaja v: angleščina, arabščina, bengalščina, bolgarščina, češčina, danščina, estonščina, filipinščina, finščina, francoščina, grščina, hebrejščina, hindijščina, hrvaščina, indonezijščina, italijanščina, japonščina, katalonščina, poenostavljena kitajščina, tradicionalna kitajščina, korejščina, latvijščina, litovščina, madžarščina, malajščina, nemščina, nizozemščina, norveščina, perzijščina, poljščina, portugalščina, romunščina, ruščina, slovaščina, slovenščina, srbščina, španščina, švedščina, tajščina, turščina, ukrajinščina, vietnamščina
+• Prevaja v: amharščina, angleščina, arabščina, bengalščina, bolgarščina, češčina, danščina, estonščina, filipinščina, finščina, francoščina, grščina, gudžaratščina, hebrejščina, hindijščina, hrvaščina, indonezijščina, italijanščina, japonščina, kanareščina, katalonščina, malajalamščina, maratščina, poenostavljena kitajščina, svahili, tamilščina, telugijščina, tradicionalna kitajščina, korejščina, latvijščina, litovščina, madžarščina, malajščina, nemščina, nizozemščina, norveščina, perzijščina, poljščina, portugalščina, romunščina, ruščina, slovaščina, slovenščina, srbščina, španščina, švedščina, tajščina, turščina, ukrajinščina, vietnamščina
 
-VMESNIK V 42 JEZIKIH
-Pojavno okno in vse, kar Snap Translate pokaže na strani, je na voljo v vseh 42 jezikih, v katere prevaja, tudi v češčini, angleščini in vietnamščini. Sledi tvojemu brskalniku ali pa jezik izberi v "Jezik in videz". Temna ali svetla podoba ali enako kot brskalnik.
+VMESNIK V 50 JEZIKIH
+Pojavno okno in vse, kar Snap Translate pokaže na strani, je na voljo v vseh 50 jezikih, v katere prevaja, tudi v češčini, angleščini in vietnamščini. Sledi tvojemu brskalniku ali pa jezik izberi v "Jezik in videz". Temna ali svetla podoba ali enako kot brskalnik.
 
 ZASEBNOST
 Nič ne zapusti tvojega brskalnika, dokler ne zahtevaš prevoda. S Hitro slika ostane na tvojem računalniku, v Google Prevajalnik pa gre le besedilo, najdeno na njej. Z AI prevajalnikom gre temu ponudniku posnetek le izbranega območja, s tvojim API ključem. Besedilo, ki je na strani pravo besedilo, v izbranem območju ali na celi strani, ko jo prevajaš, gre kot besedilo izbranemu prevajalniku; z AI prevajalnikom in vklopljeno možnostjo "Najprej hiter osnutek" gre cela stran tudi v Google Prevajalnik za hitri osnutek. Ključi so shranjeni le na tej napravi. Brez analitike, brez računov. Razširitev deluje le v zavihku, kjer začneš prevod, nikoli na vseh straneh. Če mi pišeš prek "Težava ali ideja?", sporočilo dobim po e-pošti, in nič se ne pošlje, dokler ne pritisneš "Pošlji". Če razširitev odstraniš, te kratka stran vpraša zakaj; kot odgovore lahko ponudi zadnjih nekaj spletnih strani, kjer si prevajal sliko, in nič se ne pošlje, dokler ne pritisneš "Pošlji".

@@ -8,7 +8,7 @@ Geen screenshot, opslaan, uploaden naar een AI, lezen en terugkeren meer. Klik m
 ★ Echte tekst op de pagina wordt in de pagina zelf vertaald, zodat de opmaak, links en vetgedrukte woorden blijven
 ★ De vertaling komt direct op de afbeelding, waar de originele tekst stond
 ★ Liever een lijst? Zie elke regel naast de afbeelding en klik om hem te kopiëren
-★ Vertaalt naar 42 talen
+★ Vertaalt naar 50 talen
 ★ Gratis vanaf de eerste klik: geen sleutel, geen account, de afbeelding blijft op je computer
 ★ Slimmer met AI als je wilt: Gemini, Claude, een lokaal model of elke OpenAI-compatibele API
 ★ Ook videobeelden, achtergronden en canvassen: alles wat je op de pagina ziet
@@ -41,10 +41,10 @@ KIES JE VERTALER
 • Claude: betaald per gebruik, met je eigen API-sleutel
 • Lokaal: gratis en offline met Ollama of LM Studio en een model dat afbeeldingen kan zien
 • Anders: elke OpenAI-compatibele API, bijvoorbeeld OpenRouter
-• Vertaalt naar: Arabisch, Bengaals, Bulgaars, Catalaans, Chinees (vereenvoudigd en traditioneel), Deens, Duits, Engels, Estisch, Filipijns, Fins, Frans, Grieks, Hebreeuws, Hindi, Hongaars, Indonesisch, Italiaans, Japans, Koreaans, Kroatisch, Lets, Litouws, Maleis, Nederlands, Noors, Oekraïens, Perzisch, Pools, Portugees, Roemeens, Russisch, Servisch, Sloveens, Slowaaks, Spaans, Thai, Tsjechisch, Turks, Vietnamees, Zweeds
+• Vertaalt naar: Amhaars, Arabisch, Bengaals, Bulgaars, Catalaans, Chinees (vereenvoudigd en traditioneel), Deens, Duits, Engels, Estisch, Filipijns, Fins, Frans, Grieks, Gujarati, Hebreeuws, Hindi, Hongaars, Indonesisch, Italiaans, Japans, Kannada, Koreaans, Kroatisch, Lets, Litouws, Malayalam, Maleis, Marathi, Nederlands, Noors, Oekraïens, Perzisch, Pools, Portugees, Roemeens, Russisch, Servisch, Sloveens, Slowaaks, Spaans, Swahili, Tamil, Telugu, Thai, Tsjechisch, Turks, Vietnamees, Zweeds
 
-INTERFACE IN 42 TALEN
-De popup en alles wat Snap Translate op de pagina toont, is er in alle 42 talen waarnaar het vertaalt, waaronder Tsjechisch, Engels en Vietnamees. Het volgt je browser, of kies er een onder "Taal en weergave". Donkere of lichte weergave, of zoals de browser.
+INTERFACE IN 50 TALEN
+De popup en alles wat Snap Translate op de pagina toont, is er in alle 50 talen waarnaar het vertaalt, waaronder Tsjechisch, Engels en Vietnamees. Het volgt je browser, of kies er een onder "Taal en weergave". Donkere of lichte weergave, of zoals de browser.
 
 PRIVACY
 Niets verlaat je browser totdat je om een vertaling vraagt. Met Snel blijft de afbeelding op je computer en gaat alleen de gevonden tekst naar Google Translate. Met een AI-vertaler gaat een screenshot van alleen het gekozen gebied naar die aanbieder, met jouw API-sleutel. Tekst die echte tekst op de pagina is, in het gekozen gebied of de hele pagina als je die vertaalt, gaat als tekst naar de gekozen vertaler; met een AI-vertaler en "Eerst een snel concept" aan gaat een hele pagina ook naar Google Translate voor het snelle concept. Sleutels worden alleen op dit apparaat opgeslagen. Geen analytics, geen accounts. De extensie draait alleen in het tabblad waar je een vertaling start, nooit op elke site. Als je me schrijft via "Probleem of idee?", komt je bericht per e-mail bij mij aan, en er wordt niets verstuurd totdat je op Versturen drukt. Als je de extensie verwijdert, vraagt een korte pagina waarom; die kan de laatste paar websites waar je een afbeelding vertaalde als antwoorden aanbieden, en er wordt niets verstuurd totdat je op Versturen drukt.

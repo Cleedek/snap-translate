@@ -8,7 +8,7 @@ Gata cu captura de ecran, salvarea, încărcarea într-un AI, cititul și întoa
 ★ Textul real de pe pagină e tradus chiar în pagină, așa că își păstrează aspectul, linkurile și cuvintele îngroșate
 ★ Traducerea ajunge direct pe imagine, acolo unde era textul original
 ★ Preferi o listă? Vezi fiecare rând lângă imagine și dă clic ca să-l copiezi
-★ Traduce în 42 de limbi
+★ Traduce în 50 de limbi
 ★ Gratuit de la primul clic: fără cheie, fără cont, imaginea rămâne pe calculatorul tău
 ★ Mai isteț cu AI, dacă vrei: Gemini, Claude, un model local sau orice API compatibil cu OpenAI
 ★ Și cadre video, fundaluri și canvas: tot ce vezi pe pagină
@@ -41,10 +41,10 @@ ALEGE TRADUCĂTORUL
 • Claude: plătit după utilizare, cu propria ta cheie API
 • Local: gratuit și offline cu Ollama sau LM Studio și un model care vede imagini
 • Altul: orice API compatibil cu OpenAI, de exemplu OpenRouter
-• Traduce în: arabă, bengaleză, bulgară, catalană, cehă, chineză (simplificată și tradițională), coreeană, croată, daneză, ebraică, engleză, estonă, filipineză, finlandeză, franceză, germană, greacă, hindi, indoneziană, italiană, japoneză, letonă, lituaniană, maghiară, malaieză, neerlandeză, norvegiană, persană, poloneză, portugheză, română, rusă, sârbă, slovacă, slovenă, spaniolă, suedeză, thailandeză, turcă, ucraineană, vietnameză
+• Traduce în: amharică, arabă, bengaleză, bulgară, catalană, cehă, chineză (simplificată și tradițională), coreeană, croată, daneză, ebraică, engleză, estonă, filipineză, finlandeză, franceză, germană, greacă, gujarati, hindi, indoneziană, italiană, japoneză, kannada, letonă, lituaniană, maghiară, malaieză, malayalam, marathi, neerlandeză, norvegiană, persană, poloneză, portugheză, română, rusă, sârbă, slovacă, slovenă, spaniolă, suedeză, swahili, tamilă, telugu, thailandeză, turcă, ucraineană, vietnameză
 
-INTERFAȚĂ ÎN 42 DE LIMBI
-Popupul și tot ce arată Snap Translate pe pagină sunt în toate cele 42 de limbi în care traduce, inclusiv ceha, engleza și vietnameza. Urmează browserul tău, sau alege din "Limbă și aspect". Aspect întunecat sau luminos, ori ca în browser.
+INTERFAȚĂ ÎN 50 DE LIMBI
+Popupul și tot ce arată Snap Translate pe pagină sunt în toate cele 50 de limbi în care traduce, inclusiv ceha, engleza și vietnameza. Urmează browserul tău, sau alege din "Limbă și aspect". Aspect întunecat sau luminos, ori ca în browser.
 
 CONFIDENȚIALITATE
 Nimic nu iese din browserul tău până nu ceri o traducere. Cu Rapid, imaginea rămâne pe calculatorul tău și doar textul găsit în ea ajunge la Google Traducere. Cu un traducător AI, o captură doar a zonei alese ajunge la acel furnizor, cu cheia ta API. Textul care e text real pe pagină, în zona aleasă sau în toată pagina când o traduci, ajunge ca text la traducătorul ales; cu un traducător AI și "Mai întâi o ciornă rapidă" activat, o pagină întreagă ajunge și la Google Traducere pentru ciorna rapidă. Cheile sunt salvate doar pe acest dispozitiv. Fără analize, fără conturi. Extensia rulează doar în fila în care pornești o traducere, niciodată pe toate site-urile. Dacă îmi scrii prin "Problemă sau idee?", mesajul ajunge la mine pe e-mail și nimic nu se trimite până nu apeși Trimite. Dacă elimini extensia, o pagină scurtă te întreabă de ce; îți poate oferi ca răspunsuri ultimele câteva site-uri unde ai tradus o imagine și nimic nu se trimite până nu apeși Trimite.
