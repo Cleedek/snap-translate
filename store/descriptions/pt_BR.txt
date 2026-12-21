@@ -36,7 +36,7 @@ A PÁGINA INTEIRA
 • Texto que a página adiciona depois, conforme você rola ou clica, é traduzido assim que aparece
 
 ESCOLHA SEU TRADUTOR
-• Rápido (padrão): grátis, sem chave. Lê texto em vietnamita e inglês no seu computador e depois o Google Tradutor traduz. Funciona melhor com texto limpo, como cardápios, posts e prints
+• Rápido (padrão): grátis, sem chave. Lê texto em 30 idiomas no seu computador e depois o Google Tradutor traduz. Funciona melhor com texto limpo, como cardápios, posts e prints
 • Gemini: uma chave grátis do Google AI Studio, com limites diários. Lê muito melhor memes, letra à mão e fontes estilizadas em qualquer idioma
 • Claude: pago por uso, com sua própria chave de API
 • Local: grátis e offline com Ollama ou LM Studio e um modelo que enxerga imagens

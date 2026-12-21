@@ -36,7 +36,7 @@ CAŁA STRONA
 • Tekst, który strona dodaje później, gdy przewijasz lub klikasz, jest tłumaczony, gdy tylko się pojawi
 
 WYBIERZ TŁUMACZA
-• Szybki (domyślny): za darmo, bez klucza. Odczytuje tekst po wietnamsku i angielsku na twoim komputerze, a potem tłumaczy go Tłumacz Google. Najlepiej działa na czystym tekście, takim jak menu, posty i zrzuty ekranu
+• Szybki (domyślny): za darmo, bez klucza. Odczytuje tekst w 30 językach na twoim komputerze, a potem tłumaczy go Tłumacz Google. Najlepiej działa na czystym tekście, takim jak menu, posty i zrzuty ekranu
 • Gemini: darmowy klucz z Google AI Studio, z dziennymi limitami. Dużo lepiej czyta memy, pismo odręczne i ozdobne czcionki w każdym języku
 • Claude: płatny za użycie, z twoim własnym kluczem API
 • Lokalny: za darmo i offline z Ollamą lub LM Studio i modelem, który widzi obrazy

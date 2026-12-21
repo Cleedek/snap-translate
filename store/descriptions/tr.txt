@@ -36,7 +36,7 @@ TÜM SAYFA
 • Sayfanın sonradan eklediği metin, siz kaydırdıkça ya da tıkladıkça, göründüğü anda çevrilir
 
 ÇEVİRİCİNİZİ SEÇİN
-• Hızlı (varsayılan): ücretsiz, anahtar gerekmez. Vietnamca ve İngilizce yazıyı bilgisayarınızda okur, ardından Google Çeviri çevirir. Menüler, gönderiler ve ekran görüntüleri gibi temiz yazılarda en iyi sonucu verir
+• Hızlı (varsayılan): ücretsiz, anahtar gerekmez. 30 dildeki yazıyı bilgisayarınızda okur, ardından Google Çeviri çevirir. Menüler, gönderiler ve ekran görüntüleri gibi temiz yazılarda en iyi sonucu verir
 • Gemini: Google AI Studio'dan ücretsiz bir anahtar, günlük sınırlarla. Mizahi görselleri, el yazısını ve süslü yazı tiplerini her dilde çok daha iyi okur
 • Claude: kullanıma göre ücretli, kendi API anahtarınızla
 • Yerel: Ollama veya LM Studio ve resimleri görebilen bir modelle ücretsiz ve çevrimdışı

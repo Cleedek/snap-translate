@@ -36,7 +36,7 @@ TERVE LEHT
 • Tekst, mille leht hiljem lisab, kui kerid või klõpsad, tõlgitakse kohe, kui see ilmub
 
 VALI TÕLKIJA
-• Kiire (vaikimisi): tasuta, võtit pole vaja. Loeb vietnami- ja ingliskeelset teksti sinu arvutis, seejärel tõlgib Google Tõlge selle. Sobib kõige paremini puhtale tekstile, nagu menüüd, postitused ja ekraanipildid
+• Kiire (vaikimisi): tasuta, võtit pole vaja. Loeb teksti 30 keeles sinu arvutis, seejärel tõlgib Google Tõlge selle. Sobib kõige paremini puhtale tekstile, nagu menüüd, postitused ja ekraanipildid
 • Gemini: tasuta võti Google AI Studiost, päevaste limiitidega. Loeb meeme, käekirja ja kaunistatud fonte mis tahes keeles palju paremini
 • Claude: tasu kasutuse järgi sinu enda API-võtmega
 • Kohalik: tasuta ja võrguühenduseta Ollama või LM Studio ja vision-mudeliga

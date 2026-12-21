@@ -36,7 +36,7 @@ CELA STRAN
 • Besedilo, ki ga stran doda pozneje, ko se pomikaš ali klikaš, se prevede takoj, ko se pojavi
 
 IZBERI PREVAJALNIK
-• Hitro (privzeto): brezplačno, brez ključa. Vietnamsko in angleško besedilo prebere na tvojem računalniku, nato ga prevede Google Prevajalnik. Najboljše za čisto besedilo, kot so jedilniki, objave in posnetki zaslona
+• Hitro (privzeto): brezplačno, brez ključa. Besedilo v 30 jezikih prebere na tvojem računalniku, nato ga prevede Google Prevajalnik. Najboljše za čisto besedilo, kot so jedilniki, objave in posnetki zaslona
 • Gemini: brezplačen ključ iz Google AI Studia z dnevnimi omejitvami. Veliko bolje prebere meme, rokopis in okrasne pisave v katerem koli jeziku
 • Claude: plačilo po porabi s tvojim lastnim API ključem
 • Lokalno: brezplačno in brez povezave z Ollamo ali LM Studiom in vision modelom

@@ -36,7 +36,7 @@ VISA LAPA
 • Teksts, ko lapa pievieno vēlāk, kad ritini vai klikšķini, tiek pārtulkots, tiklīdz tas parādās
 
 IZVĒLIES TULKOTĀJU
-• Ātrais (noklusējums): bez maksas, atslēga nav vajadzīga. Vjetnamiešu un angļu tekstu nolasa tavā datorā, tad to pārtulko Google tulkotājs. Vislabāk derīgs skaidram tekstam, piemēram, ēdienkartēm, ierakstiem un ekrānuzņēmumiem
+• Ātrais (noklusējums): bez maksas, atslēga nav vajadzīga. Tekstu 30 valodās nolasa tavā datorā, tad to pārtulko Google tulkotājs. Vislabāk derīgs skaidram tekstam, piemēram, ēdienkartēm, ierakstiem un ekrānuzņēmumiem
 • Gemini: bezmaksas atslēga no Google AI Studio, ar dienas limitiem. Daudz labāk nolasa mēmus, rokrakstu un dekoratīvus fontus jebkurā valodā
 • Claude: maksā par lietošanu ar tavu paša API atslēgu
 • Lokāls: bez maksas un bezsaistē ar Ollama vai LM Studio un vision modeli

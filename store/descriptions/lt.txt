@@ -36,7 +36,7 @@ VISAS PUSLAPIS
 • Tekstas, kurį puslapis prideda vėliau, kai slenki ar spusteli, išverčiamas vos tik atsiranda
 
 PASIRINK VERTĖJĄ
-• Greitas (numatytasis): nemokamai, raktas nereikalingas. Vietnamietišką ir anglišką tekstą perskaito tavo kompiuteryje, tada išverčia Google vertėjas. Geriausiai tinka aiškiam tekstui, pvz., meniu, įrašams ir ekrano kopijoms
+• Greitas (numatytasis): nemokamai, raktas nereikalingas. Tekstą 30 kalbų perskaito tavo kompiuteryje, tada išverčia Google vertėjas. Geriausiai tinka aiškiam tekstui, pvz., meniu, įrašams ir ekrano kopijoms
 • Gemini: nemokamas raktas iš Google AI Studio, su dienos limitais. Daug geriau perskaito memus, rašyseną ir dekoratyvius šriftus bet kuria kalba
 • Claude: mokama pagal naudojimą su tavo paties API raktu
 • Vietinis: nemokamai ir neprisijungus su Ollama ar LM Studio ir vision modeliu

@@ -36,7 +36,7 @@ KOKO SIVU
 • Teksti, jonka sivu lisää myöhemmin vierittäessäsi tai napsauttaessasi, käännetään heti kun se ilmestyy
 
 VALITSE KÄÄNTÄJÄ
-• Nopea (oletus): ilmainen, ei avainta. Lukee vietnamin- ja englanninkielisen tekstin tietokoneellasi, minkä jälkeen Google Kääntäjä kääntää sen. Toimii parhaiten selkeällä tekstillä, kuten ruokalistoilla, julkaisuilla ja kuvakaappauksilla
+• Nopea (oletus): ilmainen, ei avainta. Lukee tekstin 30 kielellä tietokoneellasi, minkä jälkeen Google Kääntäjä kääntää sen. Toimii parhaiten selkeällä tekstillä, kuten ruokalistoilla, julkaisuilla ja kuvakaappauksilla
 • Gemini: ilmainen avain Google AI Studiosta, päivittäisin rajoin. Lukee meemit, käsialan ja koristeelliset fontit millä tahansa kielellä paljon paremmin
 • Claude: maksullinen käytön mukaan, omalla API-avaimellasi
 • Paikallinen: ilmainen ja offline Ollaman tai LM Studion ja kuvia näkevän mallin kanssa

@@ -36,7 +36,7 @@ DE HELE PAGINA
 • Tekst die de pagina later toevoegt, als je scrolt of klikt, wordt vertaald zodra hij verschijnt
 
 KIES JE VERTALER
-• Snel (standaard): gratis, geen sleutel nodig. Leest Vietnamese en Engelse tekst op je computer, waarna Google Translate hem vertaalt. Werkt het best op duidelijke tekst zoals menu's, posts en screenshots
+• Snel (standaard): gratis, geen sleutel nodig. Leest tekst in 30 talen op je computer, waarna Google Translate hem vertaalt. Werkt het best op duidelijke tekst zoals menu's, posts en screenshots
 • Gemini: een gratis sleutel van Google AI Studio, met daglimieten. Leest memes, handschrift en sierlijke lettertypen in elke taal veel beter
 • Claude: betaald per gebruik, met je eigen API-sleutel
 • Lokaal: gratis en offline met Ollama of LM Studio en een model dat afbeeldingen kan zien

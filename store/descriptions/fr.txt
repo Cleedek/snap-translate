@@ -36,7 +36,7 @@ LA PAGE ENTIÈRE
 • Le texte que la page ajoute plus tard, quand tu défiles ou cliques, est traduit dès qu’il apparaît
 
 CHOISIS TON TRADUCTEUR
-• Rapide (par défaut) : gratuit, sans clé. Lit le texte vietnamien et anglais sur ton ordinateur, puis Google Traduction le traduit. Idéal pour du texte net comme les menus, les publications et les captures d’écran
+• Rapide (par défaut) : gratuit, sans clé. Lit le texte en 30 langues sur ton ordinateur, puis Google Traduction le traduit. Idéal pour du texte net comme les menus, les publications et les captures d’écran
 • Gemini : une clé gratuite de Google AI Studio, avec des limites quotidiennes. Lit bien mieux les mèmes, l’écriture manuscrite et les polices stylisées, dans toutes les langues
 • Claude : payant à l’usage, avec ta propre clé API
 • Local : gratuit et hors ligne avec Ollama ou LM Studio et un modèle qui voit les images

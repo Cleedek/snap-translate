@@ -36,7 +36,7 @@ HELE SIDEN
 • Tekst siden legger til senere, når du blar eller klikker, oversettes så snart den dukker opp
 
 VELG OVERSETTER
-• Rask (standard): gratis, ingen nøkkel. Leser vietnamesisk og engelsk tekst på datamaskinen din, og så oversetter Google Oversetter den. Fungerer best på tydelig tekst som menyer, innlegg og skjermbilder
+• Rask (standard): gratis, ingen nøkkel. Leser tekst på 30 språk på datamaskinen din, og så oversetter Google Oversetter den. Fungerer best på tydelig tekst som menyer, innlegg og skjermbilder
 • Gemini: en gratis nøkkel fra Google AI Studio, med daglige grenser. Leser memer, håndskrift og dekorative skrifttyper på alle språk mye bedre
 • Claude: betales per bruk, med din egen API-nøkkel
 • Lokal: gratis og frakoblet med Ollama eller LM Studio og en modell som kan se bilder

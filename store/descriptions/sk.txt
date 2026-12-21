@@ -36,7 +36,7 @@ CELÁ STRÁNKA
 • Text, ktorý stránka pridá neskôr, keď posúvaš alebo klikáš, sa preloží hneď, ako sa objaví
 
 VYBER SI PREKLADAČ
-• Rýchly (predvolený): zadarmo, bez kľúča. Prečíta vietnamský a anglický text na tvojom počítači a potom ho preloží Google Translate. Najlepšie funguje na čistom texte, ako sú jedálne lístky, príspevky a screenshoty
+• Rýchly (predvolený): zadarmo, bez kľúča. Prečíta text v 30 jazykoch na tvojom počítači a potom ho preloží Google Translate. Najlepšie funguje na čistom texte, ako sú jedálne lístky, príspevky a screenshoty
 • Gemini: kľúč zadarmo z Google AI Studia, s dennými limitmi. Memy, rukopis a ozdobné písma v akomkoľvek jazyku prečíta oveľa lepšie
 • Claude: platený podľa použitia, s tvojím vlastným API kľúčom
 • Lokálny: zadarmo a offline s Ollamou alebo LM Studiom a modelom, ktorý vidí obrázky

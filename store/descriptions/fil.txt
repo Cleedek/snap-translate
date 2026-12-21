@@ -36,7 +36,7 @@ ANG BUONG PAGE
 • Ang tekstong idinadagdag ng page mamaya, habang nag-i-scroll o nagki-click ka, ay isinasalin agad paglabas nito
 
 PUMILI NG TAGASALIN
-• Mabilis (default): libre, walang key. Binabasa ang tekstong Vietnamese at English sa computer mo, saka isinasalin ng Google Translate. Pinakamahusay sa malinaw na teksto gaya ng mga menu, post, at screenshot
+• Mabilis (default): libre, walang key. Binabasa ang teksto sa 30 wika sa computer mo, saka isinasalin ng Google Translate. Pinakamahusay sa malinaw na teksto gaya ng mga menu, post, at screenshot
 • Gemini: libreng key mula sa Google AI Studio, may araw-araw na limitasyon. Mas mahusay na nababasa ang mga meme, sulat-kamay, at magarbong font sa anumang wika
 • Claude: may bayad ayon sa paggamit, gamit ang sarili mong API key
 • Lokal: libre at offline gamit ang Ollama o LM Studio at isang model na nakakakita ng larawan

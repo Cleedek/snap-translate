@@ -36,7 +36,7 @@ DIE GANZE SEITE
 • Text, den die Seite später hinzufügt, beim Scrollen oder Klicken, wird übersetzt, sobald er erscheint
 
 WÄHL DEINEN ÜBERSETZER
-• Schnell (Standard): kostenlos, kein Schlüssel nötig. Liest vietnamesischen und englischen Text auf deinem Computer, dann übersetzt Google Translate ihn. Am besten bei klarem Text wie Speisekarten, Posts und Screenshots
+• Schnell (Standard): kostenlos, kein Schlüssel nötig. Liest Text in 30 Sprachen auf deinem Computer, dann übersetzt Google Translate ihn. Am besten bei klarem Text wie Speisekarten, Posts und Screenshots
 • Gemini: ein kostenloser Schlüssel aus Google AI Studio, mit täglichen Limits. Liest Memes, Handschrift und verzierte Schriften in jeder Sprache viel besser
 • Claude: bezahlt nach Nutzung, mit deinem eigenen API-Schlüssel
 • Lokal: kostenlos und offline mit Ollama oder LM Studio und einem Modell, das Bilder versteht

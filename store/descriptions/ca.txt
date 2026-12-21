@@ -36,7 +36,7 @@ TOTA LA PÀGINA
 • El text que la pàgina afegeix més tard, quan et desplaces o fas clic, es tradueix tan bon punt apareix
 
 TRIA EL TRADUCTOR
-• Ràpid (per defecte): gratuït, sense clau. Llegeix text en vietnamita i anglès al teu ordinador i després el tradueix Google Translate. Funciona millor amb text net com menús, publicacions i captures de pantalla
+• Ràpid (per defecte): gratuït, sense clau. Llegeix text en 30 idiomes al teu ordinador i després el tradueix Google Translate. Funciona millor amb text net com menús, publicacions i captures de pantalla
 • Gemini: una clau gratuïta de Google AI Studio, amb límits diaris. Llegeix molt millor mems, lletra manuscrita i tipografies decoratives en qualsevol idioma
 • Claude: es paga per ús amb la teva pròpia clau d'API
 • Local: gratuït i sense connexió amb Ollama o LM Studio i un model de visió

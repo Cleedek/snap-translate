@@ -36,7 +36,7 @@ AZ EGÉSZ OLDAL
 • Az a szöveg, amelyet az oldal később ad hozzá görgetés vagy kattintás közben, azonnal lefordítódik, amint megjelenik
 
 VÁLASSZ FORDÍTÓT
-• Gyors (alapértelmezett): ingyenes, kulcs nélkül. A gépeden olvassa be a vietnámi és angol szöveget, majd a Google Fordító lefordítja. Tiszta szövegen működik a legjobban, például étlapokon, posztokon és képernyőképeken
+• Gyors (alapértelmezett): ingyenes, kulcs nélkül. A gépeden olvassa be a szöveget 30 nyelven, majd a Google Fordító lefordítja. Tiszta szövegen működik a legjobban, például étlapokon, posztokon és képernyőképeken
 • Gemini: ingyenes kulcs a Google AI Studióból, napi korlátokkal. Mémeket, kézírást és díszes betűket bármilyen nyelven sokkal jobban olvas
 • Claude: használat szerint fizetős, a saját API-kulcsoddal
 • Helyi: ingyenes és offline, Ollamával vagy LM Studióval és egy képeket értő modellel

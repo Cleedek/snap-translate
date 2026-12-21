@@ -36,7 +36,7 @@ CẢ TRANG
 • Chữ mà trang thêm vào sau, khi bạn cuộn hoặc nhấp, được dịch ngay khi xuất hiện
 
 CHỌN TRÌNH DỊCH
-• Nhanh (mặc định): miễn phí, không cần khóa. Đọc chữ tiếng Việt và tiếng Anh ngay trên máy bạn, rồi Google Dịch sẽ dịch. Hợp nhất với chữ rõ ràng như thực đơn, bài đăng và ảnh chụp màn hình
+• Nhanh (mặc định): miễn phí, không cần khóa. Đọc chữ của 30 ngôn ngữ ngay trên máy bạn, rồi Google Dịch sẽ dịch. Hợp nhất với chữ rõ ràng như thực đơn, bài đăng và ảnh chụp màn hình
 • Gemini: khóa miễn phí từ Google AI Studio, có giới hạn mỗi ngày. Đọc meme, chữ viết tay và phông chữ trang trí bằng mọi ngôn ngữ tốt hơn nhiều
 • Claude: trả theo mức dùng, với khóa API của riêng bạn
 • Cục bộ: miễn phí và ngoại tuyến với Ollama hoặc LM Studio và một mô hình có thể nhìn ảnh

@@ -36,7 +36,7 @@ SELURUH HALAMAN
 • Teks yang ditambahkan halaman belakangan, saat kamu menggulir atau mengklik, langsung diterjemahkan begitu muncul
 
 PILIH PENERJEMAHMU
-• Cepat (bawaan): gratis, tanpa kunci. Membaca teks bahasa Vietnam dan Inggris di komputermu, lalu Google Terjemahan menerjemahkannya. Paling bagus untuk teks yang jelas seperti menu, postingan, dan tangkapan layar
+• Cepat (bawaan): gratis, tanpa kunci. Membaca teks dalam 30 bahasa di komputermu, lalu Google Terjemahan menerjemahkannya. Paling bagus untuk teks yang jelas seperti menu, postingan, dan tangkapan layar
 • Gemini: kunci gratis dari Google AI Studio, dengan batas harian. Jauh lebih baik membaca meme, tulisan tangan, dan font hias dalam bahasa apa pun
 • Claude: berbayar sesuai pemakaian, dengan kunci API milikmu sendiri
 • Lokal: gratis dan offline dengan Ollama atau LM Studio dan model yang bisa melihat gambar

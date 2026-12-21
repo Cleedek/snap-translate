@@ -36,7 +36,7 @@ CIJELA STRANICA
 • Tekst koji stranica doda kasnije, dok se pomičete ili klikate, prevodi se čim se pojavi
 
 ODABERITE PREVODITELJ
-• Brzi (zadano): besplatan, bez ključa. Čita vijetnamski i engleski tekst na vašem računalu, a zatim ga prevodi Google Prevoditelj. Najbolje radi na čistom tekstu kao što su jelovnici, objave i snimke zaslona
+• Brzi (zadano): besplatan, bez ključa. Čita tekst na 30 jezika na vašem računalu, a zatim ga prevodi Google Prevoditelj. Najbolje radi na čistom tekstu kao što su jelovnici, objave i snimke zaslona
 • Gemini: besplatan ključ iz Google AI Studija, s dnevnim ograničenjima. Mnogo bolje čita meme, rukopis i ukrasne fontove na bilo kojem jeziku
 • Claude: plaća se prema upotrebi, s vašim vlastitim API ključem
 • Lokalni: besplatno i izvanmrežno s Ollamom ili LM Studiom i modelom koji vidi slike

@@ -36,7 +36,7 @@ THE WHOLE PAGE
 • Text the page adds later, as you scroll or click, is translated as soon as it appears
 
 PICK YOUR TRANSLATOR
-• Quick (the default): free, no key needed. Reads Vietnamese and English text on your computer, then Google Translate translates it. Best on clean text like menus, posts and screenshots
+• Quick (the default): free, no key needed. Reads text in 30 languages on your computer, then Google Translate translates it. Best on clean text like menus, posts and screenshots
 • Gemini: a free key from Google AI Studio, with daily limits. Reads memes, handwriting and stylised fonts in any language far better
 • Claude: paid per use with your own API key
 • Local: free and offline with Ollama or LM Studio and a vision model

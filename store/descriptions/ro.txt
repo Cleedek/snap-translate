@@ -36,7 +36,7 @@ TOATĂ PAGINA
 • Textul pe care pagina îl adaugă mai târziu, când derulezi sau dai clic, e tradus imediat ce apare
 
 ALEGE TRADUCĂTORUL
-• Rapid (implicit): gratuit, fără cheie. Citește text în vietnameză și engleză pe calculatorul tău, apoi Google Traducere îl traduce. Merge cel mai bine pe text clar, ca meniuri, postări și capturi de ecran
+• Rapid (implicit): gratuit, fără cheie. Citește text în 30 de limbi pe calculatorul tău, apoi Google Traducere îl traduce. Merge cel mai bine pe text clar, ca meniuri, postări și capturi de ecran
 • Gemini: o cheie gratuită din Google AI Studio, cu limite zilnice. Citește mult mai bine meme, scris de mână și fonturi decorative, în orice limbă
 • Claude: plătit după utilizare, cu propria ta cheie API
 • Local: gratuit și offline cu Ollama sau LM Studio și un model care vede imagini

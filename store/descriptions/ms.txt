@@ -36,7 +36,7 @@ SELURUH HALAMAN
 • Teks yang ditambah oleh halaman kemudian, semasa anda menatal atau mengklik, diterjemah sebaik sahaja ia muncul
 
 PILIH PENTERJEMAH ANDA
-• Pantas (lalai): percuma, tanpa kunci. Membaca teks bahasa Vietnam dan Inggeris dalam komputer anda, kemudian Google Terjemah menterjemahkannya. Paling sesuai untuk teks yang jelas seperti menu, siaran dan tangkap layar
+• Pantas (lalai): percuma, tanpa kunci. Membaca teks dalam 30 bahasa dalam komputer anda, kemudian Google Terjemah menterjemahkannya. Paling sesuai untuk teks yang jelas seperti menu, siaran dan tangkap layar
 • Gemini: kunci percuma daripada Google AI Studio, dengan had harian. Membaca meme, tulisan tangan dan fon hiasan dalam apa-apa bahasa dengan jauh lebih baik
 • Claude: berbayar mengikut penggunaan, dengan kunci API anda sendiri
 • Tempatan: percuma dan luar talian dengan Ollama atau LM Studio dan model yang boleh melihat gambar

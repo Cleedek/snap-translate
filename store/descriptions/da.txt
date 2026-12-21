@@ -36,7 +36,7 @@ HELE SIDEN
 • Tekst, som siden tilføjer senere, når du scroller eller klikker, oversættes, så snart den dukker op
 
 VÆLG DIN OVERSÆTTER
-• Hurtig (standard): gratis, ingen nøgle. Læser vietnamesisk og engelsk tekst på din computer, og så oversætter Google Oversæt den. Virker bedst på tydelig tekst som menuer, opslag og skærmbilleder
+• Hurtig (standard): gratis, ingen nøgle. Læser tekst på 30 sprog på din computer, og så oversætter Google Oversæt den. Virker bedst på tydelig tekst som menuer, opslag og skærmbilleder
 • Gemini: en gratis nøgle fra Google AI Studio, med daglige grænser. Læser memes, håndskrift og dekorative skrifttyper på alle sprog meget bedre
 • Claude: betales efter forbrug, med din egen API-nøgle
 • Lokal: gratis og offline med Ollama eller LM Studio og en model, der kan se billeder
