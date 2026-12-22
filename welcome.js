@@ -3,7 +3,7 @@
 const $ = (id) => document.getElementById(id);
 const t = SnapI18n.t;
 let s; // settings
-let steps = ['lang', 'try', 'pin'];
+let steps = ['lang', 'try', 'pin', 'found']; // 'found' is the last screen, not counted in the progress
 let at = 0;
 
 init();
@@ -18,11 +18,12 @@ async function init() {
   // Already pinned (Chrome 91+ says so): that step is left out.
   const pinned = await isPinned();
   if (pinned) steps = steps.filter((x) => x !== 'pin');
-  $('progress').replaceChildren(...steps.map(() => document.createElement('span')));
+  $('progress').replaceChildren(...steps.slice(0, -1).map(() => document.createElement('span')));
 
   await setupLanguages();
   setupTry();
   setupPin();
+  setupFound({ ext: 'snap-translate', i18n: SnapI18n, close: closeTab });
   show(0);
 }
 
@@ -30,16 +31,19 @@ function show(i) {
   // Leaving the practice step: the translation drawn over the picture goes with it (overlay.js closes on Esc).
   if (steps[at] === 'try' && i !== at) window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
   at = i;
-  const ids = { lang: 'stepLang', try: 'stepTry', pin: 'stepPin' };
+  const ids = { lang: 'stepLang', try: 'stepTry', pin: 'stepPin', found: 'stepFound' };
   for (const [key, id] of Object.entries(ids)) $(id).hidden = key !== steps[i];
   [...$('progress').children].forEach((bar, n) => bar.classList.toggle('on', n <= i));
   window.scrollTo(0, 0);
   if (steps[i] === 'try') $('practice').src = practiceFor(s.target);
+  if (steps[i] === 'found') {
+    $('headTitle').textContent = t("You're all set");
+    $('headText').textContent = t('Right-click a picture on any website and choose "Translate picture".');
+  }
 }
 
 function next() {
   if (at + 1 < steps.length) show(at + 1);
-  else closeTab();
 }
 
 function closeTab() {
@@ -200,5 +204,5 @@ function setupPin() {
   // Chrome 130+ says when it's pinned; older ones are asked again when the page gets focus back.
   try { chrome.action.onUserSettingsChanged.addListener((u) => { if (u.isOnToolbar) done(); }); } catch (e) { /* older Chrome */ }
   window.addEventListener('focus', async () => { if (await isPinned()) done(); });
-  $('pinNext').addEventListener('click', closeTab);
+  $('pinNext').addEventListener('click', next);
 }

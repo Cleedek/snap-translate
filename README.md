@@ -33,6 +33,7 @@ Nothing, until you ask for a translation.
 - **Pictures:** with Quick the picture stays on your computer and only the text found in it goes to `translate.googleapis.com`. With an AI translator, a screenshot of only the area you chose goes to that provider, with your API key.
 - **Real text on the page** (inside the area you chose, or the whole page when you use *Translate this page*) goes as text to the translator you chose. With an AI translator and *Quick draft first* on, a whole page also goes to `translate.googleapis.com` for the quick draft. Translated text is kept only while the page is open, never saved.
 - **Settings and keys** are stored in `chrome.storage.local` on this device. No analytics, no accounts.
+- **"Where did you find Snap Translate?"** on the last screen of the welcome page is optional. Only the option you pick and your note are sent, and only when you press Send.
 - **After removal:** Chrome opens a short "why did you leave?" page. It can offer the names of the last three websites (domain only, at most a week old, never from private windows) where you translated a picture, plus the translator you used and how many pictures you translated. That list is kept on your device and nothing is sent until you press Send.
 
 The page script is added only to the tab where you start a translation (`activeTab`), never to every site.

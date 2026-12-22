@@ -15,6 +15,15 @@ Everything below in English is ready to copy into the Chrome Web Store form. The
 - **Pozor na staré karty Dashboardu:** první odeslání 1.3.2 šlo do kontroly bez nových popisů a obrázků (nejspíš z karty otevřené před změnami), proto se zrušilo a vyplnilo znovu. Před odesláním zavřít všechny karty položky a otevřít ji znovu.
 - **Privacy practices** se nemění (22. 12. souhlasily s textem níže).
 
+## Příští verze (větev `found-us`): "Where did you find Snap Translate?"
+
+Nepovinná otázka na konci uvítací stránky. **Do 1.3.2 nepatří.** Pořadí při vydání:
+
+1. Nasadit server (`~/extension-feedback`, `npx wrangler deploy`), jinak Odeslat skončí chybou.
+2. Zveřejnit text z `store/privacy-found-us-draft.md` na cleedek.com/snap-translate/privacy.
+3. Nahrát balíček s novým číslem verze a všech 51 popisů (odstavec PRIVACY má na konci novou větu).
+4. Data usage: zaškrtnutí se nemění, odpověď patří pod Personal communications (můj odhad, neověřeno u obchodu).
+
 ## Starší stav
 
 Aktualizace 6. 12. 2026: připraveno pro **verzi 1.2.0** (překlad celé stránky, On picture překládá skutečný text stránky, uvítací stránka, stránka po odinstalaci). Balíček `~/snap-translate-store/snap-translate-1.2.0.zip`. Popisy, krátký popis, Single purpose, zdůvodnění oprávnění a Data usage níže jsou přepsané pro 1.2.0. Číslo verze v `manifest.json` řeší jiná session; zip vyrob až potom.
@@ -84,7 +93,7 @@ Translate what the user sees on the current web page, in place, when the user as
 
 **Remote code:** No, I am not using remote code. (All scripts, the Tesseract.js and ONNX Runtime WebAssembly cores, the PP-OCRv6 models and the language data are inside the package. Translators return plain text, not code.)
 
-**Data usage:** tick **Website content** (with Quick the text read from the picture is sent to Google Translate; with an AI translator a screenshot of only the picture or area the user chose is sent to that provider; real page text in the chosen area, or the whole page's text when the user translates the page, is sent as text to the chosen translator, and with an AI translator and "Quick draft first" on, a whole page also to Google Translate), **Personal communications** (the message the user writes in "Problem or idea?") and **Personally identifiable information** (the optional reply email in that form), **Web history** (the names of the last three websites where a picture was translated, kept on the device and sent only if the user picks one on the page shown after removal and presses Send) and **Authentication information** (the user's own API key, sent only to the provider it belongs to). Then tick all three certifications (no selling data, no unrelated use, no creditworthiness use).
+**Data usage:** tick **Website content** (with Quick the text read from the picture is sent to Google Translate; with an AI translator a screenshot of only the picture or area the user chose is sent to that provider; real page text in the chosen area, or the whole page's text when the user translates the page, is sent as text to the chosen translator, and with an AI translator and "Quick draft first" on, a whole page also to Google Translate), **Personal communications** (the message the user writes in "Problem or idea?", and the optional answer to "Where did you find Snap Translate?" on the welcome page) and **Personally identifiable information** (the optional reply email in that form), **Web history** (the names of the last three websites where a picture was translated, kept on the device and sent only if the user picks one on the page shown after removal and presses Send) and **Authentication information** (the user's own API key, sent only to the provider it belongs to). Then tick all three certifications (no selling data, no unrelated use, no creditworthiness use).
 
 Poznámka k Data usage (nejsem si jistý): stejně jako u Subtitle Overlay se API klíč pro Gemini, Claude nebo jiné API posílá jen té službě. Obchod by ho mohl brát jako **Authentication information**; doporučuju zaškrtnout i to (můj odhad, ne ověřené pravidlo). Zpráva z "Problem or idea?" s sebou nese verzi rozšíření, prohlížeč, systém a jazyk rozhraní, ne adresu stránky.
 

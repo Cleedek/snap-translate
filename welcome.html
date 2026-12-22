@@ -10,12 +10,13 @@
 </head>
 <body>
   <!-- Opened once, right after the extension is installed (background.js). Three steps: the language
-       to translate into, a practice picture, pinning the icon. The pin step is left out when it's pinned. -->
+       to translate into, a practice picture, pinning the icon. The pin step is left out when it's pinned.
+       After them, a last screen with an optional question: where did you find Snap Translate? -->
   <header class="w-head">
     <img src="icons/icon128.png" width="44" height="44" alt="">
     <div>
-      <h1>Welcome to Snap Translate</h1>
-      <p class="muted">Three short steps, and you can translate text in any picture.</p>
+      <h1 id="headTitle">Welcome to Snap Translate</h1>
+      <p id="headText" class="muted">Three short steps, and you can translate text in any picture.</p>
     </div>
   </header>
 
@@ -66,7 +67,33 @@
       <span>Pinned. Snap Translate is now next to the address bar.</span>
     </p>
     <div class="w-actions">
-      <button id="pinNext" class="primary">Done</button>
+      <button id="pinNext" class="primary">Continue</button>
+    </div>
+  </div>
+
+  <!-- All set. Not a step: the question is optional, and only the answer is sent, on Send (feedback.cleedek.com/found). -->
+  <div id="stepFound" hidden>
+    <form id="foundForm" class="w-step">
+      <div>
+        <h2 id="foundTitle" class="w-title">Where did you find Snap Translate?</h2>
+        <p class="muted w-under">I make it on my own, and I'd love to see who's talking about it.</p>
+      </div>
+      <div id="foundSources" class="w-chips" role="radiogroup" aria-labelledby="foundTitle"></div>
+      <div id="foundMore" class="w-more-field" hidden>
+        <label for="foundDetail"><span id="foundAsk"></span> <span class="muted">(optional)</span></label>
+        <input id="foundDetail" type="text" maxlength="200" autocomplete="off">
+      </div>
+      <p id="foundError" class="error" role="alert" hidden>The message couldn't be sent</p>
+      <div class="w-actions">
+        <button id="foundSend" class="primary" disabled>Send</button>
+        <button id="foundSkip" type="button" class="ghost">Skip</button>
+      </div>
+      <p class="hint">Only your answer is sent, and only when you press Send.</p>
+    </form>
+    <div id="foundThanks" class="w-step" hidden>
+      <h2 id="foundThanksTitle" class="w-title" tabindex="-1">Thank you, that helps a lot</h2>
+      <p class="muted">Enjoy Snap Translate.</p>
+      <div class="w-actions"><button id="foundClose" class="primary">Close</button></div>
     </div>
   </div>
 
@@ -76,6 +103,7 @@
   <script src="lib/pixels.js"></script>
   <script src="lib/typeset.js"></script>
   <script src="overlay.js"></script>
+  <script src="lib/found.js"></script>
   <script src="welcome.js"></script>
 </body>
 </html>

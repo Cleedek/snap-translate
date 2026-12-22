@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" class="welcome" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup: thank-you screen with "Where did you find Snap Translate?"</title>
+<!-- Mockup only: nothing is sent. Uses the real styles of the welcome page. -->
+<link rel="stylesheet" href="../popup.css">
+<link rel="stylesheet" href="../welcome.css">
+<style>
+  .f-ask { display: flex; flex-direction: column; gap: 14px; }
+  .f-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .f-chips label { position: relative; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); cursor: pointer; transition: background-color .15s var(--ease), border-color .15s var(--ease); }
+  .f-chips label:hover { background: var(--panel-hover); border-color: var(--line-strong); }
+  .f-chips input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+  .f-chips label:has(:checked) { border-color: var(--accent); background: var(--panel-hover); box-shadow: 0 0 0 2px var(--accent-soft); }
+  .f-chips label:has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .f-more { display: flex; flex-direction: column; gap: 6px; max-width: 420px; }
+  .f-more label { font-weight: 600; }
+  .f-more input[type=text] { font-size: 14px; padding: 10px 12px; border-radius: 10px; }
+  .f-more input::placeholder { color: var(--faint); }
+  .f-note { font-size: 12px; color: var(--faint); }
+  .mock { position: fixed; inset: auto 0 0; display: flex; justify-content: center; align-items: center; gap: 8px; padding: 8px; font-size: 12px; color: var(--muted); background: var(--panel); border-top: 1px dashed var(--line-strong); }
+</style>
+</head>
+<body>
+  <header class="w-head">
+    <img src="../icons/icon128.png" width="44" height="44" alt="">
+    <div>
+      <h1>You're all set</h1>
+      <p class="muted">Right-click a picture on any website and choose "Translate picture".</p>
+    </div>
+  </header>
+  <div class="w-progress" aria-hidden="true"><span class="on"></span><span class="on"></span><span class="on"></span></div>
+
+  <form id="ask" class="w-step">
+    <div class="f-ask">
+      <div>
+        <h2 class="w-title" id="q">Where did you find Snap Translate?</h2>
+        <p class="muted" style="margin-top:4px">I make it on my own, and I'd love to see who's talking about it.</p>
+      </div>
+      <div id="chips" class="f-chips" role="radiogroup" aria-labelledby="q"></div>
+      <div id="more" class="f-more" hidden>
+        <label for="detail" id="moreLabel"></label>
+        <input id="detail" type="text" maxlength="200" autocomplete="off">
+      </div>
+    </div>
+    <div class="w-actions">
+      <button id="send" class="primary" disabled>Send</button>
+      <button id="skip" type="button" class="ghost">Skip</button>
+    </div>
+    <p class="f-note">Only your answer is sent, and only when you press Send.</p>
+  </form>
+
+  <div id="thanks" class="w-step" hidden>
+    <h2 class="w-title" id="thanksTitle" tabindex="-1" style="outline:none">Thank you, that helps a lot</h2>
+    <p class="muted">Enjoy Snap Translate.</p>
+    <div class="w-actions"><button id="close" class="primary">Close</button></div>
+  </div>
+
+  <div class="mock"><span id="mockNote">Mockup</span><button id="theme">Light / dark</button><button id="again">Start over</button></div>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  // [answer, follow-up question, hint in the field]. No follow-up where there is nothing useful to add.
+  const SOURCES = [
+    ['YouTube', 'Remember the channel or video?', 'A rough name or a link is enough'],
+    ['TikTok', 'Remember whose video it was?', 'A rough name or a link is enough'],
+    ['Instagram', 'Remember whose post it was?', 'A rough name or a link is enough'],
+    ['Facebook', 'Remember the page or group?', 'A rough name or a link is enough'],
+    ['Reddit', 'Remember the subreddit?', 'A rough name or a link is enough'],
+    ['Chrome Web Store'], ['Google search'],
+    ['AI chat', 'Which one?', 'For example ChatGPT, Claude or Gemini'],
+    ['A friend'],
+    ['Somewhere else', 'Where was it?', 'A website, a newsletter, anything'],
+  ];
+  $('chips').innerHTML = SOURCES.map(([name], i) => `<label><input type="radio" name="source" value="${i}">${name}</label>`).join('');
+  $('chips').addEventListener('change', (e) => {
+    const [, question, hint] = SOURCES[e.target.value];
+    $('detail').value = '';
+    $('more').hidden = !question;
+    $('moreLabel').innerHTML = question ? `${question} <span class="muted" style="font-weight:400">(optional)</span>` : '';
+    $('detail').placeholder = hint || '';
+    $('send').disabled = false;
+  });
+  $('ask').addEventListener('submit', (e) => { e.preventDefault(); $('ask').hidden = true; $('thanks').hidden = false; $('thanksTitle').focus(); });
+  const closes = () => { $('mockNote').textContent = 'Mockup: the tab would close here'; };
+  $('skip').onclick = $('close').onclick = closes;
+  $('again').onclick = () => location.reload();
+  $('theme').onclick = () => { const r = document.documentElement; r.dataset.theme = r.dataset.theme === 'dark' ? 'light' : 'dark'; };
+</script>
+</body>
+</html>
