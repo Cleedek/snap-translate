@@ -87,7 +87,8 @@
     // ---------- 5: the translators, and what Snap Translate promises ----------
     async function shot5() {
       const text = textBlock(5, 'text-left', 'top:96px;width:520px');
-      const box = await popup({ x: 700, y: 0, zoom: 1.15, crop: 'section:has(.translator)', pad: -1, padEnd: -1 });
+      const box = await popup({ x: 700, y: 0, zoom: 1.15, crop: 'section:has(.translator)', pad: -1, padEnd: -1,
+        setup: (win) => win.document.getElementById('reads').closest('.setting').remove() }); // no row of flags
       box.style.top = `${Math.max(48, (640 - box.offsetHeight) / 2)}px`;
       const icons = [
         '<path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',

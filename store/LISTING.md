@@ -10,14 +10,14 @@ Everything below in English is ready to copy into the Chrome Web Store form. The
 - **Karta Co je nového** se teď řídí všemi třemi čísly verze (dřív jen prvními dvěma), takže se ukáže i u 1.3.2. Čtení ve 30 jazycích je technicky už v 1.3.1, ale na kartě ještě nebylo.
 - **Nové jazyky:** telugština, tamilština, maráthština, svahilština, malajálamština, kannadština, gudžarátština, amharština. Celkem 50 jazyků, 51 složek v `_locales` (portugalština je dvakrát).
 - **Popisy:** 51 souborů, ve všech 50 jazyků.
-- **Obrázky:** 8 nových sad po 5; ve 43 starších jazycích se změnil jen `screenshot-5.png` (50 jazyků; slova "free" jsou pryč z nadpisu a slibů kvůli pravidlu obchodu). Promo tile a marquee se nemění.
-- **Ověřeno 22. 12. (jen čtení):** v konceptu 1.3.1 sedí popisy s verzí 1.3.1, screenshoty 1 až 4 a oba promo obrázky sedí se soubory.
+- **Obrázky:** 8 nových sad po 5; ve 43 starších jazycích se změnil `screenshot-1.png` (nadpis teď končí "translated into 50 languages", jako u Subtitle Overlay) a `screenshot-5.png` (50 jazyků; bez řádku vlajek "Reads text in"; slova "free" jsou pryč z nadpisu a slibů kvůli pravidlu obchodu). Promo tile a marquee se nemění.
+- **Ověřeno 22. 12. (jen čtení):** v konceptu 1.3.1 sedí popisy s verzí 1.3.1, screenshoty 1 až 4 a oba promo obrázky sedí se soubory. Screenshot 1 se potom změnil, takže už nesedí.
 
 **Zbývá, až bude 1.3.1 schválená (Claude, kromě posledního kroku):**
 
 1. Package → Upload new package, zip 1.3.2, uložit. Teprve potom se v seznamu objeví nové jazyky.
 2. `desc.py fill` (všech 51 popisů) a uložit.
-3. `shots.py te ta mr sw ml kn gu am`, pak `shots.py --from 5 GLOBAL` a 42 starších jazyků kromě angličtiny (tu zastupuje GLOBAL).
+3. `shots.py te ta mr sw ml kn gu am`, pak `shots.py GLOBAL` a 42 starších jazyků kromě angličtiny (tu zastupuje GLOBAL). Bez `--from 5`: změnil se i screenshot 1.
 4. Znovu načíst a porovnat: `desc.py check` a `shots.py check`. Návod je v `store/dashboard/README.md`.
 5. Privacy practices se nemění (22. 12. souhlasily s textem níže).
 6. **Submit for review: Filip.**

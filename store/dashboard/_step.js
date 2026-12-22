@@ -1,1 +1,1 @@
-document.querySelector('[data-image-upload-type="4"]:not([data-is-global])').querySelectorAll('[data-image-key]').length
+(() => { const l = [...document.querySelectorAll('li[data-value="sv"]')]; const li = l.find(x => x.offsetParent) || l[0]; for (const t of ['mousedown', 'mouseup', 'click']) li.dispatchEvent(new MouseEvent(t, {bubbles: true, cancelable: true, view: window})); return 'ok'; })()
