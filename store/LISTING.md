@@ -4,23 +4,16 @@ Everything below in English is ready to copy into the Chrome Web Store form. The
 
 ## Stav (22. 12. 2026, Claude): verze 1.3.2
 
-**Hotovo v počítači, v Dashboardu zatím nic.** Verze 1.3.1 v Dashboardu čeká na schválení (veřejně běží 1.3.0). Dokud čeká, nedá se koncept měnit bez zrušení té kontroly.
+**Koncept 1.3.2 v Dashboardu je vyplněný, chybí jen Submit for review (Filip).** Veřejně běží 1.3.0. Kontrolu 1.3.1 Filip 22. 12. zrušil. Stav "Warned" je upozornění z 21. 12. na adresy vzdáleného kódu v 1.3.0 (30 dní na opravu, tedy asi do 20. 1. 2027); 1.3.2 opravu obsahuje.
 
 - **Balíček:** `~/snap-translate-store/snap-translate-1.3.2.zip`, vyzkoušený v Chromu (aktualizace z 1.2.0, 1.3.0 a 1.3.1, nová instalace, karta Co je nového v 50 jazycích, Quick do 8 nových jazyků). **Nenahrávat `snap-translate-1.4.0.zip`:** je to dřívější pokus se stejným obsahem pod číslem 1.4.0; po jeho nahrání by už číslo 1.3.2 nešlo použít.
 - **Karta Co je nového** se teď řídí všemi třemi čísly verze (dřív jen prvními dvěma), takže se ukáže i u 1.3.2. Čtení ve 30 jazycích je technicky už v 1.3.1, ale na kartě ještě nebylo.
 - **Nové jazyky:** telugština, tamilština, maráthština, svahilština, malajálamština, kannadština, gudžarátština, amharština. Celkem 50 jazyků, 51 složek v `_locales` (portugalština je dvakrát).
 - **Popisy:** 51 souborů, ve všech 50 jazyků.
 - **Obrázky:** 8 nových sad po 5; ve 43 starších jazycích se změnil `screenshot-1.png` (nadpis teď končí "translated into 50 languages", jako u Subtitle Overlay) a `screenshot-5.png` (50 jazyků; bez řádku vlajek "Reads text in"; slova "free" jsou pryč z nadpisu a slibů kvůli pravidlu obchodu). Promo tile a marquee se nemění.
-- **Ověřeno 22. 12. (jen čtení):** v konceptu 1.3.1 sedí popisy s verzí 1.3.1, screenshoty 1 až 4 a oba promo obrázky sedí se soubory. Screenshot 1 se potom změnil, takže už nesedí.
-
-**Zbývá, až bude 1.3.1 schválená (Claude, kromě posledního kroku):**
-
-1. Package → Upload new package, zip 1.3.2, uložit. Teprve potom se v seznamu objeví nové jazyky.
-2. `desc.py fill` (všech 51 popisů) a uložit.
-3. `shots.py te ta mr sw ml kn gu am`, pak `shots.py GLOBAL` a 42 starších jazyků kromě angličtiny (tu zastupuje GLOBAL). Bez `--from 5`: změnil se i screenshot 1.
-4. Znovu načíst a porovnat: `desc.py check` a `shots.py check`. Návod je v `store/dashboard/README.md`.
-5. Privacy practices se nemění (22. 12. souhlasily s textem níže).
-6. **Submit for review: Filip.**
+- **Ověřeno 22. 12. večer po novém načtení:** balíček 1.3.2, všech 51 popisů i všechny obrázky (51 sad po 5, promo tile, marquee) sedí se soubory.
+- **Pozor na staré karty Dashboardu:** první odeslání 1.3.2 šlo do kontroly bez nových popisů a obrázků (nejspíš z karty otevřené před změnami), proto se zrušilo a vyplnilo znovu. Před odesláním zavřít všechny karty položky a otevřít ji znovu.
+- **Privacy practices** se nemění (22. 12. souhlasily s textem níže).
 
 ## Starší stav
 
