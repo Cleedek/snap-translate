@@ -14,14 +14,14 @@
   "h4": "Fiecare rând, <em>gata de copiat.</em>",
   "s4": "Fiecare text cu traducerea lui, într-un card lângă imagine. Dă clic pe un rând ca să-l copiezi, sau copiază-le pe toate deodată.",
   "k5": "Alege traducătorul",
-  "h5": "Gratuit din prima clipă. <em>Mai isteț cu AI.</em>",
+  "h5": "Merge din prima clipă. <em>Mai isteț cu AI.</em>",
   "s5": "Rapid nu are nevoie de cheie: citește imaginea pe calculatorul tău, iar Google Traducere traduce textul. Gemini, Claude sau un model local citesc și meme, scris de mână și orice limbă.",
   "k6": "Toată pagina",
   "h6": "Pagini întregi, <em>în limba ta.</em>",
   "s6": "Alege <q>Tradu această pagină</q> din popup sau din meniul de clic dreapta. Google o traduce într-o clipă, iar cu AI traducerea devine apoi și mai bună.",
   "promises": [
     [
-      "Gratuit, fără reclame",
+      "Fără reclame",
       "Fără cont"
     ],
     [
@@ -33,7 +33,7 @@
       "Fiecare rând pe GitHub"
     ],
     [
-      "42 de limbi",
+      "50 de limbi",
       "Română, engleză, japoneză…"
     ]
   ],

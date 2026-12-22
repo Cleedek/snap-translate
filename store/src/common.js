@@ -36,6 +36,8 @@ const SCRIPT_FONTS = {
   ja: ['Noto Sans JP', '日本語'], ko: ['Noto Sans KR', '한국어'], zh_CN: ['Noto Sans SC', '中文'], zh_TW: ['Noto Sans TC', '中文'],
   th: ['Noto Sans Thai', 'ไทย'], hi: ['Noto Sans Devanagari', 'हिन्दी'], ar: ['Noto Sans Arabic', 'عربي'],
   fa: ['Noto Sans Arabic', 'فارسی'], he: ['Noto Sans Hebrew', 'עברית'], bn: ['Noto Sans Bengali', 'বাংলা'],
+  mr: ['Noto Sans Devanagari', 'मराठी'], gu: ['Noto Sans Gujarati', 'ગુજરાતી'], ta: ['Noto Sans Tamil', 'தமிழ்'], te: ['Noto Sans Telugu', 'తెలుగు'],
+  kn: ['Noto Sans Kannada', 'ಕನ್ನಡ'], ml: ['Noto Sans Malayalam', 'മലയാളം'], am: ['Noto Sans Ethiopic', 'አማርኛ'],
 };
 let scriptFontReady = Promise.resolve();
 function useScriptFont(lang) {

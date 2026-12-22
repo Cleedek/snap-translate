@@ -1,0 +1,57 @@
+{
+  "k1": "Snap Translate",
+  "h1": "Maandishi kwenye picha, <em>yametafsiriwa papo hapo yalipo.</em>",
+  "s1": "Bofya picha kwa kitufe cha kulia au uburute juu ya sehemu yoyote ya ukurasa. Maandishi asili hufutwa na tafsiri huwekwa mahali pake.",
+  "before": "Asili",
+  "after": "Kwa Snap Translate",
+  "k3": "Sehemu yoyote ya ukurasa",
+  "h3": "Au buruta juu ya <em>chochote unachokiona.</em>",
+  "s3": "Bonyeza <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>T</kbd> au ubofye kitufe kwenye dirisha la kiendelezi, kisha uburute juu ya maandishi. Hata fremu za video, mandharinyuma na turubai.",
+  "k4": "Au kama orodha",
+  "h4": "Kila mstari, <em>tayari kunakiliwa.</em>",
+  "s4": "Kila kipande cha maandishi pamoja na tafsiri yake, kwenye kadi karibu na picha. Bofya mstari ili uunakili, au unakili yote kwa pamoja.",
+  "k5": "Chagua kitafsiri chako",
+  "h5": "Hufanya kazi mara moja. <em>Bora zaidi kwa AI.</em>",
+  "s5": "Haraka haihitaji ufunguo: husoma picha kwenye kompyuta yako na Google Translate hutafsiri maandishi. Gemini au Claude husoma meme, mwandiko wa mkono na lugha yoyote.",
+  "k6": "Ukurasa mzima",
+  "h6": "Kurasa nzima, <em>kwa lugha yako.</em>",
+  "s6": "Chagua <q>Tafsiri ukurasa huu</q> kwenye dirisha la kiendelezi au menyu ya kitufe cha kulia. Google huutafsiri kwa muda mfupi, na kwa AI tafsiri huwa bora zaidi.",
+  "promises": [
+    [
+      "Hakuna matangazo",
+      "Huhitaji akaunti"
+    ],
+    [
+      "Picha yako hubaki kwako",
+      "Haraka hutuma maandishi tu"
+    ],
+    [
+      "Programu huria",
+      "Kila mstari kwenye GitHub"
+    ],
+    [
+      "Lugha 50",
+      "Kiswahili, Kiingereza, Kijapani…"
+    ]
+  ],
+  "page_poster": {
+    "site": "Saigon Eats",
+    "nav": [
+      "Maeneo",
+      "Miongozo",
+      "Ramani"
+    ],
+    "title": "Mahali pa kula sushi Wilaya ya 1",
+    "meta": "Mwongozo wa chakula · dakika 5 za kusoma"
+  },
+  "page_menu": {
+    "site": "Saigon Eats",
+    "nav": [
+      "Maeneo",
+      "Miongozo",
+      "Ramani"
+    ],
+    "title": "Kiamshakinywa katika Mji Mkongwe",
+    "meta": "Shajara ya safari · Hanoi"
+  }
+}

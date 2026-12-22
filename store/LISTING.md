@@ -2,7 +2,27 @@
 
 Everything below in English is ready to copy into the Chrome Web Store form. The Czech notes explain each step.
 
-## Stav (6. 12. 2026, Claude)
+## Stav (22. 12. 2026, Claude): verze 1.3.2
+
+**Hotovo v počítači, v Dashboardu zatím nic.** Verze 1.3.1 v Dashboardu čeká na schválení (veřejně běží 1.3.0). Dokud čeká, nedá se koncept měnit bez zrušení té kontroly.
+
+- **Balíček:** `~/snap-translate-store/snap-translate-1.3.2.zip`, vyzkoušený v Chromu (aktualizace z 1.2.0, 1.3.0 a 1.3.1, nová instalace, karta Co je nového v 50 jazycích, Quick do 8 nových jazyků). **Nenahrávat `snap-translate-1.4.0.zip`:** je to dřívější pokus se stejným obsahem pod číslem 1.4.0; po jeho nahrání by už číslo 1.3.2 nešlo použít.
+- **Karta Co je nového** se teď řídí všemi třemi čísly verze (dřív jen prvními dvěma), takže se ukáže i u 1.3.2. Čtení ve 30 jazycích je technicky už v 1.3.1, ale na kartě ještě nebylo.
+- **Nové jazyky:** telugština, tamilština, maráthština, svahilština, malajálamština, kannadština, gudžarátština, amharština. Celkem 50 jazyků, 51 složek v `_locales` (portugalština je dvakrát).
+- **Popisy:** 51 souborů, ve všech 50 jazyků.
+- **Obrázky:** 8 nových sad po 5; ve 43 starších jazycích se změnil jen `screenshot-5.png` (50 jazyků; slova "free" jsou pryč z nadpisu a slibů kvůli pravidlu obchodu). Promo tile a marquee se nemění.
+- **Ověřeno 22. 12. (jen čtení):** v konceptu 1.3.1 sedí popisy s verzí 1.3.1, screenshoty 1 až 4 a oba promo obrázky sedí se soubory.
+
+**Zbývá, až bude 1.3.1 schválená (Claude, kromě posledního kroku):**
+
+1. Package → Upload new package, zip 1.3.2, uložit. Teprve potom se v seznamu objeví nové jazyky.
+2. `desc.py fill` (všech 51 popisů) a uložit.
+3. `shots.py te ta mr sw ml kn gu am`, pak `shots.py --from 5 GLOBAL` a 42 starších jazyků kromě angličtiny (tu zastupuje GLOBAL).
+4. Znovu načíst a porovnat: `desc.py check` a `shots.py check`. Návod je v `store/dashboard/README.md`.
+5. Privacy practices se nemění (22. 12. souhlasily s textem níže).
+6. **Submit for review: Filip.**
+
+## Starší stav
 
 Aktualizace 6. 12. 2026: připraveno pro **verzi 1.2.0** (překlad celé stránky, On picture překládá skutečný text stránky, uvítací stránka, stránka po odinstalaci). Balíček `~/snap-translate-store/snap-translate-1.2.0.zip`. Popisy, krátký popis, Single purpose, zdůvodnění oprávnění a Data usage níže jsou přepsané pro 1.2.0. Číslo verze v `manifest.json` řeší jiná session; zip vyrob až potom.
 
@@ -10,10 +30,10 @@ Dřív, 27. 11. 2026: verze 1.1.1, 42 jazyků rozhraní (43 složek v `_locales`
 
 Původně: připraveno pro první odeslání Snap Translate 1.1.0, až obchod povolí další rozšíření.
 
-- **Popisy:** `store/descriptions/<jazyk>.txt`, 43 souborů, přesně podle složek v `_locales` (ar, bg, bn, ca, cs, da, de, el, en, es, et, fa, fi, fil, fr, he, hi, hr, hu, id, it, ja, ko, lt, lv, ms, nl, no, pl, pt_BR, pt_PT, ro, ru, sk, sl, sr, sv, th, tr, uk, vi, zh_CN, zh_TW). Popisky tlačítek v uvozovkách sedí na `lib/ui`, poslední řádek ("Created with 💜 by Cleedek in Vietnam") je doslova text z rozšíření. Po doplnění 1.2.0 mají kolem 5 až 6 tisíc znaků (limit obchodu je 16 000), přesná čísla vypíše kontrolní skript.
-- **Screenshoty:** `store/images/<jazyk>/screenshot-1.png` až `-5.png`, 1280×800, 215 obrázků. Jsou ze skutečného kódu rozšíření (overlay.js, popup.html), jen vložené do čisté stránky. Cílový jazyk překladu je vždy jazyk čtenáře.
+- **Popisy:** `store/descriptions/<jazyk>.txt`, 51 souborů, přesně podle složek v `_locales` (am, gu, kn, ml, mr, sw, ta, te, ar, bg, bn, ca, cs, da, de, el, en, es, et, fa, fi, fil, fr, he, hi, hr, hu, id, it, ja, ko, lt, lv, ms, nl, no, pl, pt_BR, pt_PT, ro, ru, sk, sl, sr, sv, th, tr, uk, vi, zh_CN, zh_TW). Popisky tlačítek v uvozovkách sedí na `lib/ui`, poslední řádek ("Created with 💜 by Cleedek in Vietnam") je doslova text z rozšíření. Po doplnění 1.2.0 mají kolem 5 až 6 tisíc znaků (limit obchodu je 16 000), přesná čísla vypíše kontrolní skript.
+- **Screenshoty:** `store/images/<jazyk>/screenshot-1.png` až `-5.png`, 1280×800, 255 obrázků. Jsou ze skutečného kódu rozšíření (overlay.js, popup.html), jen vložené do čisté stránky. Cílový jazyk překladu je vždy jazyk čtenáře.
   1. Před a po: plakát ve vietnamštině vlevo, přeložený v prohlížeči vpravo.
-  2. Pravé tlačítko na obrázku, "Translate picture".
+  2. Překlad celé stránky.
   3. Tažení přes jídelní lístek.
   4. Zobrazení Seznam, jeden řádek právě zkopírovaný.
   5. Skutečný popup (výběr překladače) a 4 sliby dole.
@@ -22,11 +42,11 @@ Původně: připraveno pro první odeslání Snap Translate 1.1.0, až obchod po
 ## Co musíš udělat ty (v tomto pořadí)
 
 1. **Zásady ochrany soukromí** na https://cleedek.com/snap-translate/privacy: **text je hotový** (7. 12. 2026) ve zdroji webu `~/cleedek-portfolio/src/pages/[...lang]/snap-translate/privacy.astro` (EN + CS, doplněný text stránky, "Quick draft first", poslední weby a údaj o používání pro stránku po odinstalaci). Zbývá ho nasadit (commit v `cleedek-portfolio` a `bun run deploy`), a to dřív, než odešleš do obchodu. Podklad je i v `store/privacy-1.2-draft.md`.
-2. **Balíček:** `~/snap-translate-store/snap-translate-1.2.0.zip`. `manifest.json` musí být hned nahoře (ne ve složce), jinak ho obchod odmítne. Do zipu nepatří `.git`, `.claude/` (místní nastavení Claude Code), `.DS_Store`, `store/` a `mockups/`. Příkaz (spustit ve složce rozšíření, až bude v manifestu 1.2.0):
+2. **Balíček:** `~/snap-translate-store/snap-translate-1.3.2.zip`. `manifest.json` musí být hned nahoře (ne ve složce), jinak ho obchod odmítne. Do zipu nepatří `.git`, `.claude/` (místní nastavení Claude Code), `.DS_Store`, `store/` a `mockups/`. Příkaz (spustit ve složce rozšíření, v manifestu je 1.3.2):
    ```
-   cd ~/snap-translate && rm -f ~/snap-translate-store/snap-translate-1.2.0.zip && zip -r ~/snap-translate-store/snap-translate-1.2.0.zip . -x '.git/*' '.gitignore' '.claude/*' '*.DS_Store' 'store/*' 'mockups/*'
+   cd ~/snap-translate && rm -f ~/snap-translate-store/snap-translate-1.3.2.zip && zip -r ~/snap-translate-store/snap-translate-1.3.2.zip . -x '.git/*' '.gitignore' '.claude/*' '*.DS_Store' 'store/*' 'mockups/*'
    ```
-   Kontrola obsahu: `unzip -l ~/snap-translate-store/snap-translate-1.2.0.zip | grep -E '\.claude|DS_Store|store/|mockups/'` nesmí nic vypsat.
+   Kontrola obsahu: `unzip -l ~/snap-translate-store/snap-translate-1.3.2.zip | grep -E '\.claude|DS_Store|store/|mockups/'` nesmí nic vypsat.
 3. V Dashboardu: u existující položky Snap Translate **Package → Upload new package**, nahrát zip.
 4. **Store listing:** nejdřív anglický popis a pole níže, pak pro každý jazyk zvlášť popis z `descriptions/<jazyk>.txt` a 5 screenshotů z `images/<jazyk>/`. Popis se vkládá celý jako čistý text (obchod neumí tučné písmo ani odkazy, proto hvězdičky ★ a nadpisy velkými písmeny).
 5. **Privacy practices:** texty níže, zaškrtnout Data usage a tři prohlášení.
@@ -87,7 +107,7 @@ Poznámka k Data usage (nejsem si jistý): stejně jako u Subtitle Overlay se AP
 
 ## Na co si dát pozor
 
-- **Překlady psal Claude**, rodilí mluvčí je nekontrolovali. Nejvíc riskantní jsou ar, hi, th, fil, ms (méně ověřené výrazy).
+- **Překlady psal Claude**, rodilí mluvčí je nekontrolovali. Nejvíc riskantní jsou ar, hi, th, fil, ms a 8 nových jazyků verze 1.3.2 (te, ta, mr, sw, ml, kn, gu, am).
 - **pt_BR** má na konci "no Vietname" (evropská portugalština), protože rozšíření má jen jednu portugalštinu (`lib/ui/pt.json`). Brazilec by napsal "no Vietnã". Buď to nechat stejné jako v rozšíření, nebo opravit obojí.
 - **Screenshoty ukazují skutečný výstup Quick**, takže i chyby Google: např. "Rare beef pho" / "Seltenes Rindfleisch-Pho" (phở tái), převod ceny na "55,000 VND", v řečtině neviditelné mezery. Nadpis přeloženého plakátu vychází tenčí než originál (odhad tloušťky písma v `lib/typeset.js`), to je vlastnost produktu, ne šablony.
 - V mnoha jazycích se u tlačítka objeví bublina, protože překlad je delší než původní místo. I to je skutečné chování.

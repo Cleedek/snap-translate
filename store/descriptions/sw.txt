@@ -10,7 +10,7 @@ Hakuna tena kupiga picha ya skrini, kuhifadhi, kupakia kwenye AI, kusoma, kisha 
 ★ Unapendelea orodha? Ona kila mstari karibu na picha na ubofye mmoja ili uunakili
 ★ Hutafsiri kwa lugha 50
 ★ Bila malipo tangu mbofyo wa kwanza: hakuna ufunguo, hakuna akaunti, picha hubaki kwenye kompyuta yako
-★ Yenye akili zaidi kwa AI ukitaka: Gemini, Claude, modeli ya kwenye kompyuta au API yoyote inayooana na OpenAI
+★ Yenye akili zaidi kwa AI ukitaka: Gemini, Claude au API yoyote inayooana na OpenAI
 ★ Pia fremu za video, mandharinyuma na turubai: chochote unachoweza kuona kwenye ukurasa
 ★ Bila malipo na programu huria: hakuna matangazo, hakuna akaunti, hakuna ufuatiliaji
 

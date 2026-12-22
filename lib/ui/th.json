@@ -194,5 +194,7 @@
  "\"On picture\" now finds light text on dark buttons.": "\"บนรูปภาพ\" หาข้อความสีอ่อนบนปุ่มสีเข้มเจอแล้ว",
  "Big headings in screenshots come out the right size.": "หัวข้อใหญ่ในภาพหน้าจอได้ขนาดที่ถูกต้อง",
  "\"On picture\" works with a local model too.": "\"บนรูปภาพ\" ใช้กับโมเดลในเครื่องได้ด้วย",
- "A sushi restaurant poster with text in another language": "โปสเตอร์ร้านซูชิที่มีข้อความเป็นภาษาอื่น"
+ "A sushi restaurant poster with text in another language": "โปสเตอร์ร้านซูชิที่มีข้อความเป็นภาษาอื่น",
+ "Quick now reads text in 30 languages, and reads faster.": "\"ด่วน\" อ่านข้อความได้ 30 ภาษาแล้ว และอ่านเร็วขึ้น",
+ "8 more languages: Telugu, Tamil, Marathi, Swahili, Malayalam, Kannada, Gujarati and Amharic.": "เพิ่มอีก 8 ภาษา: เตลูกู, ทมิฬ, มราฐี, สวาฮีลี, มาลายาลัม, กันนาดา, คุชราต, อัมฮารา"
 }

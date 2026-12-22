@@ -14,14 +14,14 @@
   "h4": "Varje rad, <em>redo att kopiera.</em>",
   "s4": "Varje text med sin översättning, i ett kort bredvid bilden. Klicka på en rad för att kopiera den, eller kopiera alla på en gång.",
   "k5": "Välj översättare",
-  "h5": "Gratis direkt. <em>Smartare med AI.</em>",
+  "h5": "Fungerar direkt. <em>Smartare med AI.</em>",
   "s5": "Snabb behöver ingen nyckel: bilden läses på din dator och Google Översätt översätter texten. Gemini, Claude eller en lokal modell läser också memes, handskrift och alla språk.",
   "k6": "Hela sidan",
   "h6": "Hela sidor <em>på ditt språk.</em>",
   "s6": "Välj <q>Översätt den här sidan</q> i popupen eller i högerklicksmenyn. Google översätter den på ett ögonblick, och med AI blir den sedan ännu bättre.",
   "promises": [
     [
-      "Gratis, ingen reklam",
+      "Ingen reklam",
       "Inget konto behövs"
     ],
     [
@@ -33,7 +33,7 @@
       "Varje rad på GitHub"
     ],
     [
-      "42 språk",
+      "50 språk",
       "Svenska, engelska, japanska…"
     ]
   ],

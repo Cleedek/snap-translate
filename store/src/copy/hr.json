@@ -14,14 +14,14 @@
   "h4": "Svaki redak <em>spreman za kopiranje.</em>",
   "s4": "Svaki tekst s prijevodom, na kartici pokraj slike. Kliknite redak da ga kopirate ili kopirajte sve odjednom.",
   "k5": "Odaberite prevoditelj",
-  "h5": "Odmah besplatno. <em>Pametnije s AI-jem.</em>",
+  "h5": "Radi odmah. <em>Pametnije s AI-jem.</em>",
   "s5": "Brzi ne treba ključ: sliku čita na vašem računalu, a tekst prevodi Google Prevoditelj. Gemini, Claude ili lokalni model čitaju i meme, rukopis i bilo koji jezik.",
   "k6": "Cijela stranica",
   "h6": "Cijele stranice <em>na vašem jeziku.</em>",
   "s6": "Odaberite <q>Prevedi ovu stranicu</q> u skočnom prozoru ili izborniku desnog klika. Google je prevede u trenu, a s umjetnom inteligencijom prijevod zatim postaje još bolji.",
   "promises": [
     [
-      "Besplatno, bez oglasa",
+      "Bez oglasa",
       "Bez računa"
     ],
     [
@@ -33,7 +33,7 @@
       "Svaki redak na GitHubu"
     ],
     [
-      "42 jezika",
+      "50 jezika",
       "Hrvatski, engleski, japanski…"
     ]
   ],

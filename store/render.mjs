@@ -15,7 +15,7 @@ const puppeteer = require('puppeteer-core');
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const [which = 'en', only] = process.argv.slice(2);
 const langs = which === 'all' ? readdirSync(join(root, '_locales')).filter((d) => !d.startsWith('.')) : which.split(',');
-const port = 8791;
+const port = Number(process.env.PORT) || 8791; // another PORT lets a second run go alongside
 
 // The pages load the extension's own files, so they're served from the project folder.
 const server = spawn('python3', ['-m', 'http.server', String(port), '--bind', '127.0.0.1'], { cwd: root, stdio: 'ignore' });

@@ -194,5 +194,7 @@
  "\"On picture\" now finds light text on dark buttons.": "\"画像上\" が暗いボタンの上の明るい文字も見つけるようになりました。",
  "Big headings in screenshots come out the right size.": "スクリーンショットの大きな見出しが正しいサイズで表示されます。",
  "\"On picture\" works with a local model too.": "\"画像上\" はローカルモデルでも使えます。",
- "A sushi restaurant poster with text in another language": "別の言語の文字が書かれた寿司店のポスター"
+ "A sushi restaurant poster with text in another language": "別の言語の文字が書かれた寿司店のポスター",
+ "Quick now reads text in 30 languages, and reads faster.": "クイックが 30 言語の文字を読めるようになり、読み取りも速くなりました。",
+ "8 more languages: Telugu, Tamil, Marathi, Swahili, Malayalam, Kannada, Gujarati and Amharic.": "8 言語を追加：テルグ語、タミル語、マラーティー語、スワヒリ語、マラヤーラム語、カンナダ語、グジャラート語、アムハラ語。"
 }

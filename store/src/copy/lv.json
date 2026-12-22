@@ -14,14 +14,14 @@
   "h4": "Katra rinda <em>gatava kopēšanai.</em>",
   "s4": "Katrs teksts ar tulkojumu kartītē blakus attēlam. Noklikšķini uz rindas, lai to nokopētu, vai kopē visas uzreiz.",
   "k5": "Izvēlies tulkotāju",
-  "h5": "Bez maksas uzreiz. <em>Gudrāk ar MI.</em>",
+  "h5": "Darbojas uzreiz. <em>Gudrāk ar MI.</em>",
   "s5": "Ātrajam nav vajadzīga atslēga: attēlu tas nolasa tavā datorā, bet tekstu pārtulko Google tulkotājs. Gemini, Claude vai lokāls modelis nolasa mēmus, rokrakstu un jebkuru valodu.",
   "k6": "Visa lapa",
   "h6": "Veselas lapas <em>tavā valodā.</em>",
   "s6": "Uznirstošajā logā vai labās pogas izvēlnē izvēlies <q>Tulkot šo lapu</q>. Google to iztulko acumirklī, un ar MI tulkojums pēc tam kļūst vēl labāks.",
   "promises": [
     [
-      "Bez maksas, bez reklāmām",
+      "Bez reklāmām",
       "Konts nav vajadzīgs"
     ],
     [
@@ -33,7 +33,7 @@
       "Katra rinda GitHub"
     ],
     [
-      "42 valodas",
+      "50 valodas",
       "Latviešu, angļu, japāņu…"
     ]
   ],
