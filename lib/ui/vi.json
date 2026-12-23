@@ -8,6 +8,7 @@
  "Translation": "Bản dịch",
  "Click to copy": "Nhấp để sao chép",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Translate báo \"quá nhiều yêu cầu\". Hãy đợi vài phút rồi thử lại.",
+ "Google Translate has a problem right now. Try again in a moment.": "Google Translate đang gặp sự cố. Hãy thử lại sau giây lát.",
  "Google Translate answered HTTP {status}.": "Google Translate trả về HTTP {status}.",
  "Google Translate sent back something unexpected.": "Google Translate trả về kết quả không mong đợi.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Mô hình cục bộ tại {url} không phản hồi. Ollama hoặc LM Studio có đang chạy không?",

@@ -8,6 +8,7 @@
   "Translation": "Tafsiri",
   "Click to copy": "Bofya ili unakili",
   "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Translate inasema \"maombi ni mengi mno\". Subiri dakika chache kisha ujaribu tena.",
+  "Google Translate has a problem right now. Try again in a moment.": "Google Translate ina tatizo kwa sasa. Jaribu tena baada ya muda mfupi.",
   "Google Translate answered HTTP {status}.": "Google Translate imejibu HTTP {status}.",
   "Google Translate sent back something unexpected.": "Google Translate imerudisha jibu lisilotarajiwa.",
   "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Imeshindwa kufikia modeli ya kwenye kompyuta katika {url}. Je, Ollama au LM Studio inafanya kazi?",

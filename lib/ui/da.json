@@ -8,6 +8,7 @@
  "Translation": "Oversættelse",
  "Click to copy": "Klik for at kopiere",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Oversæt melder \"for mange anmodninger\". Vent et par minutter, og prøv igen.",
+ "Google Translate has a problem right now. Try again in a moment.": "Google Translate har et problem lige nu. Prøv igen om lidt.",
  "Google Translate answered HTTP {status}.": "Google Oversæt svarede HTTP {status}.",
  "Google Translate sent back something unexpected.": "Google Oversæt sendte noget uventet tilbage.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Kan ikke nå den lokale model på {url}. Kører Ollama eller LM Studio?",

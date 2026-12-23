@@ -8,6 +8,7 @@
  "Translation": "Traducere",
  "Click to copy": "Clic pentru a copia",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Traducere semnalează \"prea multe solicitări\". Așteaptă câteva minute și încearcă din nou.",
+ "Google Translate has a problem right now. Try again in a moment.": "Google Translate are o problemă acum. Încearcă din nou peste puțin timp.",
  "Google Translate answered HTTP {status}.": "Google Traducere a răspuns HTTP {status}.",
  "Google Translate sent back something unexpected.": "Google Traducere a returnat ceva neașteptat.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Modelul local de la {url} nu poate fi accesat. Rulează Ollama sau LM Studio?",

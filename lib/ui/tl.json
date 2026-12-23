@@ -8,6 +8,7 @@
  "Translation": "Salin",
  "Click to copy": "I-click para kopyahin",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Sabi ng Google Translate \"masyadong maraming kahilingan\". Maghintay ng ilang minuto at subukang muli.",
+ "Google Translate has a problem right now. Try again in a moment.": "May problema ngayon ang Google Translate. Subukan ulit maya-maya.",
  "Google Translate answered HTTP {status}.": "Sumagot ang Google Translate ng HTTP {status}.",
  "Google Translate sent back something unexpected.": "Nagpadala ang Google Translate ng hindi inaasahang tugon.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Hindi maabot ang lokal na modelo sa {url}. Tumatakbo ba ang Ollama o LM Studio?",

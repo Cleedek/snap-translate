@@ -8,6 +8,7 @@
  "Translation": "Käännös",
  "Click to copy": "Kopioi napsauttamalla",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Kääntäjä ilmoittaa \"liikaa pyyntöjä\". Odota muutama minuutti ja yritä uudelleen.",
+ "Google Translate has a problem right now. Try again in a moment.": "Google Translatessa on juuri nyt ongelma. Yritä hetken kuluttua uudelleen.",
  "Google Translate answered HTTP {status}.": "Google Kääntäjä vastasi HTTP {status}.",
  "Google Translate sent back something unexpected.": "Google Kääntäjä palautti jotain odottamatonta.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Paikalliseen malliin osoitteessa {url} ei saada yhteyttä. Onko Ollama tai LM Studio käynnissä?",

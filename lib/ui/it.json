@@ -8,6 +8,7 @@
  "Translation": "Traduzione",
  "Click to copy": "Clicca per copiare",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Traduttore segnala \"troppe richieste\". Attendi qualche minuto e riprova.",
+ "Google Translate has a problem right now. Try again in a moment.": "Google Translate ha un problema in questo momento. Riprova tra poco.",
  "Google Translate answered HTTP {status}.": "Google Traduttore ha risposto HTTP {status}.",
  "Google Translate sent back something unexpected.": "Google Traduttore ha restituito qualcosa di inatteso.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Impossibile raggiungere il modello locale su {url}. Ollama o LM Studio sono in esecuzione?",

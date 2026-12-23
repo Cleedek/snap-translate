@@ -281,13 +281,7 @@ async function translateTexts(groups, quick = false) {
     });
     const body = new URLSearchParams();
     for (const d of docs) body.append('q', d);
-    let r;
-    try {
-      r = await fetch(GOOGLE_URL + encodeURIComponent(s.target), { method: 'POST', body, signal: AbortSignal.timeout(30000) });
-    } catch (e) { throw new Error(t('Can’t reach Google Translate. Check your connection.')); }
-    if (r.status === 429) throw new Error(t('Google Translate says "too many requests". Wait a few minutes and try again.'));
-    if (!r.ok) throw new Error(t('Google Translate answered HTTP {status}.', { status: r.status }));
-    const data = await r.json();
+    const data = await askGoogle(body, s.target);
     const pairs = (Array.isArray(data) ? data : []).map((d) => (Array.isArray(d) ? d : [d, '']));
     code = (pairs.find((p) => p[1]) || [])[1] || '';
     // A group missing from the answer comes back empty, and its text stays as it was on the page.
@@ -437,6 +431,25 @@ function labelled(result, target, model) {
 // one Subtitle Overlay uses.
 const GOOGLE_URL = 'https://translate.googleapis.com/translate_a/t?client=gtx&sl=auto&format=html&tl=';
 
+// Google now and then answers one request with a 502 or drops it, and the same text goes
+// through a moment later: asked up to three times before the translation fails.
+async function askGoogle(body, target) {
+  let r;
+  for (const wait of [1000, 3000, 0]) {
+    let err = null;
+    try {
+      r = await fetch(GOOGLE_URL + encodeURIComponent(target), { method: 'POST', body, signal: AbortSignal.timeout(30000) });
+    } catch (e) { err = e; }
+    if (wait && (err ? err.name !== 'TimeoutError' : r.status >= 500)) { await new Promise((done) => setTimeout(done, wait)); continue; }
+    if (err) throw new Error(t('Can’t reach Google Translate. Check your connection.'));
+    break;
+  }
+  if (r.status === 429) throw new Error(t('Google Translate says "too many requests". Wait a few minutes and try again.'));
+  if (r.status >= 500) throw new Error(t('Google Translate has a problem right now. Try again in a moment.'));
+  if (!r.ok) throw new Error(t('Google Translate answered HTTP {status}.', { status: r.status }));
+  return r.json();
+}
+
 async function askQuick(img, target) {
   const blocks = await readText(img);
   if (!blocks.length) return { code: '', blocks: [] };
@@ -445,13 +458,7 @@ async function askQuick(img, target) {
   const body = new URLSearchParams();
   for (const b of blocks) body.append('q', escapeHtml(b.text.replace(/(\p{L})-\n(?=\p{Ll})/gu, '$1')
     .replace(/(?<=[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}、。，])\n(?=[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}])/gu, '').replace(/\n/g, ' ')));
-  let r;
-  try {
-    r = await fetch(GOOGLE_URL + encodeURIComponent(target), { method: 'POST', body, signal: AbortSignal.timeout(30000) });
-  } catch (e) { throw new Error(t('Can’t reach Google Translate. Check your connection.')); }
-  if (r.status === 429) throw new Error(t('Google Translate says "too many requests". Wait a few minutes and try again.'));
-  if (!r.ok) throw new Error(t('Google Translate answered HTTP {status}.', { status: r.status }));
-  const data = await r.json();
+  const data = await askGoogle(body, target);
   // With sl=auto each result is [text, detected language]; a single one can come back bare.
   const pairs = (Array.isArray(data) ? data : []).map((d) => (Array.isArray(d) ? d : [d, '']));
   if (pairs.length !== blocks.length) throw new Error(t('Google Translate sent back something unexpected.'));

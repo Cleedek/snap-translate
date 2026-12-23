@@ -8,6 +8,7 @@
  "Translation": "翻訳",
  "Click to copy": "クリックしてコピー",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google 翻訳から \"リクエストが多すぎます\" と返されました。数分待ってからもう一度お試しください。",
+ "Google Translate has a problem right now. Try again in a moment.": "現在、Google Translate で問題が発生しています。少し待ってからもう一度お試しください。",
  "Google Translate answered HTTP {status}.": "Google 翻訳の応答は HTTP {status} でした。",
  "Google Translate sent back something unexpected.": "Google 翻訳から予期しない内容が返されました。",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "{url} のローカルモデルに接続できません。Ollama または LM Studio は起動していますか?",

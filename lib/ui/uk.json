@@ -8,6 +8,7 @@
  "Translation": "Переклад",
  "Click to copy": "Клацніть, щоб скопіювати",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Перекладач повідомляє \"забагато запитів\". Зачекайте кілька хвилин і спробуйте знову.",
+ "Google Translate has a problem right now. Try again in a moment.": "У Google Translate зараз збій. Спробуй ще раз трохи згодом.",
  "Google Translate answered HTTP {status}.": "Google Перекладач відповів HTTP {status}.",
  "Google Translate sent back something unexpected.": "Google Перекладач повернув щось неочікуване.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Не вдається під'єднатися до локальної моделі за адресою {url}. Ollama або LM Studio запущено?",

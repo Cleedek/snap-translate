@@ -8,6 +8,7 @@
  "Translation": "Fordítás",
  "Click to copy": "Kattints a másoláshoz",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "A Google Fordító szerint \"túl sok a kérés\". Várj néhány percet, és próbáld újra.",
+ "Google Translate has a problem right now. Try again in a moment.": "A Google Translate szolgáltatásban most hiba van. Próbáld újra egy kicsit később.",
  "Google Translate answered HTTP {status}.": "A Google Fordító válasza: HTTP {status}.",
  "Google Translate sent back something unexpected.": "A Google Fordító valami váratlant küldött vissza.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "A helyi modell nem érhető el itt: {url}. Fut az Ollama vagy az LM Studio?",

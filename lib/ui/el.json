@@ -8,6 +8,7 @@
  "Translation": "Μετάφραση",
  "Click to copy": "Κάντε κλικ για αντιγραφή",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Η Μετάφραση Google αναφέρει \"πάρα πολλά αιτήματα\". Περιμένετε λίγα λεπτά και δοκιμάστε ξανά.",
+ "Google Translate has a problem right now. Try again in a moment.": "Το Google Translate έχει πρόβλημα αυτή τη στιγμή. Δοκίμασε ξανά σε λίγο.",
  "Google Translate answered HTTP {status}.": "Η Μετάφραση Google απάντησε HTTP {status}.",
  "Google Translate sent back something unexpected.": "Η Μετάφραση Google επέστρεψε κάτι απροσδόκητο.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Δεν είναι δυνατή η σύνδεση με το τοπικό μοντέλο στο {url}. Εκτελείται το Ollama ή το LM Studio;",

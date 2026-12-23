@@ -8,6 +8,7 @@
  "Translation": "Çeviri",
  "Click to copy": "Kopyalamak için tıklayın",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Çeviri \"çok fazla istek\" diyor. Birkaç dakika bekleyip yeniden deneyin.",
+ "Google Translate has a problem right now. Try again in a moment.": "Google Translate'te şu anda bir sorun var. Birazdan tekrar dene.",
  "Google Translate answered HTTP {status}.": "Google Çeviri HTTP {status} yanıtını verdi.",
  "Google Translate sent back something unexpected.": "Google Çeviri beklenmedik bir şey döndürdü.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "{url} adresindeki yerel modele ulaşılamıyor. Ollama veya LM Studio çalışıyor mu?",

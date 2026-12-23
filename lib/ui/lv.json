@@ -8,6 +8,7 @@
  "Translation": "Tulkojums",
  "Click to copy": "Noklikšķini, lai kopētu",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Tulkotājs saka \"pārāk daudz pieprasījumu\". Pagaidi dažas minūtes un mēģini vēlreiz.",
+ "Google Translate has a problem right now. Try again in a moment.": "Google Tulkotājam pašlaik ir problēma. Pēc brīža mēģini vēlreiz.",
  "Google Translate answered HTTP {status}.": "Google Tulkotājs atbildēja HTTP {status}.",
  "Google Translate sent back something unexpected.": "Google Tulkotājs atsūtīja kaut ko negaidītu.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Nevar sasniegt lokālo modeli adresē {url}. Vai Ollama vai LM Studio darbojas?",

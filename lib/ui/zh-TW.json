@@ -8,6 +8,7 @@
  "Translation": "翻譯",
  "Click to copy": "按一下即可複製",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google 翻譯回報 \"要求過多\"。請稍候幾分鐘再試一次。",
+ "Google Translate has a problem right now. Try again in a moment.": "Google Translate 目前發生問題。請稍後再試一次。",
  "Google Translate answered HTTP {status}.": "Google 翻譯回應 HTTP {status}。",
  "Google Translate sent back something unexpected.": "Google 翻譯傳回了非預期的內容。",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "無法連線到 {url} 的本機模型。Ollama 或 LM Studio 是否正在執行?",

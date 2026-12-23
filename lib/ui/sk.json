@@ -8,6 +8,7 @@
  "Translation": "Preklad",
  "Click to copy": "Kliknite pre skopírovanie",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Translate hlási \"príliš veľa požiadaviek\". Počkaj pár minút a skús to znova.",
+ "Google Translate has a problem right now. Try again in a moment.": "Google Translate má teraz výpadok. Skús to o chvíľu znova.",
  "Google Translate answered HTTP {status}.": "Google Translate odpovedal HTTP {status}.",
  "Google Translate sent back something unexpected.": "Google Translate vrátil niečo nečakané.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "Lokálny model na {url} neodpovedá. Beží Ollama alebo LM Studio?",

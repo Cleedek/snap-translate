@@ -8,6 +8,7 @@
   "Translation": "भाषांतर",
   "Click to copy": "कॉपी करण्यासाठी क्लिक करा",
   "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Translate म्हणते \"खूप जास्त विनंत्या\". काही मिनिटे थांबा आणि पुन्हा प्रयत्न करा.",
+  "Google Translate has a problem right now. Try again in a moment.": "Google Translate मध्ये सध्या अडचण आहे. थोड्या वेळाने पुन्हा प्रयत्न करा.",
   "Google Translate answered HTTP {status}.": "Google Translate कडून HTTP {status} असे उत्तर आले.",
   "Google Translate sent back something unexpected.": "Google Translate कडून अनपेक्षित उत्तर आले.",
   "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "{url} वरील लोकल मॉडेलशी संपर्क होत नाही. Ollama किंवा LM Studio सुरू आहे का?",

@@ -8,6 +8,7 @@
  "Translation": "ترجمه",
  "Click to copy": "کلیک برای کپی",
  "Google Translate says \"too many requests\". Wait a few minutes and try again.": "Google Translate می‌گوید «درخواست‌ها زیاد است». چند دقیقه صبر کنید و دوباره امتحان کنید.",
+ "Google Translate has a problem right now. Try again in a moment.": "Google Translate در حال حاضر مشکل دارد. کمی بعد دوباره امتحان کنید.",
  "Google Translate answered HTTP {status}.": "Google Translate با HTTP {status} پاسخ داد.",
  "Google Translate sent back something unexpected.": "Google Translate پاسخ غیرمنتظره‌ای فرستاد.",
  "Can’t reach the local model at {url}. Is Ollama or LM Studio running?": "به مدل محلی در {url} دسترسی نیست. آیا Ollama یا LM Studio در حال اجراست؟",
