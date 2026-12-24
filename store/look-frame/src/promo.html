@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Snap Translate: store banners, "The frame"</title>
+<!-- promo.html?c=a|b|c&size=tile|marquee. Same look, artwork and frame as shots.html. The small tile carries only the name: the store often shows it at half size. -->
+<base href="../../video/v2/c-frame/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Noto+Sans+JP:wght@700;900&family=Inter:wght@600;800&display=block">
+<style>
+*{box-sizing:border-box}body{margin:0}
+#stage{position:relative;overflow:hidden;text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased}
+#stage>*{position:absolute}img{display:block}
+h1,p{margin:0;font-family:Archivo;font-stretch:125%;white-space:nowrap}
+h1{font-weight:700;line-height:1.02;letter-spacing:-.035em}p{font-weight:700;letter-spacing:-.025em;line-height:1}
+/* the first banners' font: ?font=inter */.inter h1,.inter p{font-family:Inter}.inter h1{font-weight:800;letter-spacing:-.03em}.inter p{font-weight:600;letter-spacing:-.01em}
+.y{background:#ffd60a;color:#0d0d12}.v{background:#7c3aed;color:#fff}.k{background:#0d0d12;color:#fff}
+</style><div id="stage"></div>
+<script src="../kit/anim.js"></script><script src="../ui/ui.js"></script><script src="lib.js"></script>
+<script>
+const Q = new URLSearchParams(location.search), TILE = Q.get('size') === 'tile', W = TILE ? 440 : 1400, H = TILE ? 280 : 560, INK = '#0d0d12', { div } = FR;
+const stage = document.getElementById('stage'); stage.style.cssText = `width:${W}px;height:${H}px`;
+const px = (r) => `position:absolute;left:${r[0]}px;top:${r[1]}px;width:${r[2]}px;height:${r[3]}px;`;
+const img = (src, r, css = '', p = stage) => { const i = new Image(); i.src = src; i.style.cssText = px(r) + css; p.append(i); return i; };
+const pic = (n, k, r) => img(`img/${n}.${k}.jpg`, r);
+const text = (tag, html, x, y, size) => { const e = document.createElement(tag); e.innerHTML = html; e.style.cssText = `left:${x}px;top:${y}px;font-size:${size}px`; stage.append(e); return e; };
+const frame = (r, color) => { const s = FR.svg('svg', { width: W, height: H }, stage); s.style.cssText = 'left:0;top:0'; FR.frame(s).draw(r, TILE ? { T: 8, leg: 30, gap: 6, color } : { T: 12, leg: 48, gap: 9, color }); };
+const icon = (x, y, s) => { // violet on violet would vanish: there only the white mark, without its square
+  if (!stage.classList.contains('v')) return img('../../../../icons/icon.svg', [x, y, s, s]);
+  const e = div(stage, px([x, y, s, s])); e.innerHTML = '<svg viewBox="24.5 24.5 79 79" width="100%" height="100%" fill="none" stroke="#fff"><g stroke-width="11"><path d="M30 47V30H47M81 30H98V47M98 81V98H81M47 98H30V81"/></g><path stroke-width="12" stroke-miterlimit="4" d="M48 82L61 48H67L80 82M54.4 71H73.6"/></svg>';
+};
+const name = (x, y, s) => { icon(x, y, s); text('p', 'Snap Translate', x + s * 1.3, y + s * .3, s * .46); };           // marquee: small, above the headline
+const tileName = (x, y) => { icon(x, y, 48); text('h1', 'Snap<br>Translate', x - 1, y + 64, 28); };                       // tile: the only words
+const wall = (X, Y, S, g, list, tint) => { const u = (S + g) / 3; list.forEach(([n, x, y, w, h]) => pic(n, 'o', [X + x * u, Y + y * u, w * u - g, h * u - g])); div(stage, px([0, 0, W, H]) + `background:${tint}`); };
+const AROUND = [['book', -3, 0, 3, 4], ['ticket', -1.1, -2, 5, 2], ['seed', 3, 0, 2, 3], ['error', -.3, 3, 4, 2], ['tea', 3.7, 3, 3, 4], ['snack', 5, -1, 3, 4]];
+const INTER = Q.get('font') === 'inter'; if (INTER) stage.classList.add('inter');
+const violet = () => { stage.classList.add('v'); stage.style.background = 'linear-gradient(#8a4bf5,#6526d6)'; };
+const tileText = (size) => { icon(24, 74, 44); text('h1', 'Snap<br>Translate', 23, 134, size || (INTER ? 36 : 29)); if (!size) text('p', 'Text in pictures.', 24, INTER ? 218 : 206, INTER ? 15 : 14); };
+// The cover in Japanese, set by hand on the cover the extension wiped.
+const ja = (r, p = stage) => { const c = div(p, px([r[0], r[1], 528, 712]) + `transform-origin:0 0;transform:scale(${r[2] / 528});color:#fbf0dc;white-space:nowrap`); c.innerHTML = `<img src="../../../look-frame/art/book.ja.wiped.png" style="position:absolute;width:528px;height:712px"><div style="position:absolute;left:47px;top:34px;font:700 21px/1.3 'Noto Sans JP'">アクセル・ヴェンテゴー</div><div style="position:absolute;left:43px;top:66px;font:900 84px/1.1 'Noto Sans JP'">いつも<br>早すぎる男</div><div style="position:absolute;left:47px;top:258px;font:700 19px/1.3 'Noto Sans JP'">待つことについての小説</div>`; return c; };
+// The yellow badge from ../../src/promo.html.
+const badge = (x, y, d) => { const pts = []; for (let i = 0; i < 360; i += 2) { const a = i * Math.PI / 180, q = 50 * (.93 + .07 * Math.cos(14 * a)); pts.push((50 + q * Math.cos(a)).toFixed(2) + ',' + (50 + q * Math.sin(a)).toFixed(2)); }
+  div(stage, px([x, y, d, d]) + `transform:rotate(12deg);filter:drop-shadow(0 ${d * .04}px ${d * .09}px rgba(40,10,80,.4))`).innerHTML = `<svg width="${d}" height="${d}" viewBox="0 0 100 100"><polygon points="${pts.join(' ')}" fill="#ffd60a"/><g transform="translate(24 24) scale(2.17)"><path fill="#0d0d12" d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></g></svg>`; };
+const C = {
+  // One picture you can read, in a wall of pictures you can't.
+  a() {
+    stage.className = 'y'; const S = TILE ? 186 : 400, X = TILE ? 216 : 822, Y = (H - S) / 2;
+    wall(X, Y, S, TILE ? 12 : 20, AROUND, 'rgba(255,214,10,.5)'); div(stage, px([0, 0, TILE ? 190 : 760, H]) + 'background:#ffd60a');
+    pic('road', 'r', [X, Y, S, S]); frame([X, Y, S, S], INK);
+    if (TILE) tileName(24, 78); else { name(72, 74, 56); text('h1', 'Text in pictures.<br>Now in English.', 68, 214, 74); text('p', '50 languages. Free and open source.', 72, 408, 25); }
+  },
+  // The same book twice: before and after.
+  b() {
+    stage.className = 'v'; const w = TILE ? 162 : 324, h = w * 593 / 440, y = (H - h) / 2, b = TILE ? 250 : 1002, a = TILE ? 0 : b - w - 60;
+    if (!TILE) pic('book', 'o', [a, y, w, h]); pic('book', 'r', [b, y, w, h]); frame([b, y, w, h], '#fff');
+    if (TILE) tileName(24, 78); else { name(72, 74, 56); text('h1', 'Right-click.<br>Translated.', 68, 214, 74); text('p', 'Text in pictures, in 50 languages.', 72, 408, 25); }
+  },
+  // Before in Japanese, so that the two covers can't be mistaken for each other. d: the left one steps back.
+  d() { C.e(true); },
+  e(back) {
+    stage.className = 'v'; stage.style.background = 'linear-gradient(#8a4bf5,#6526d6)'; const w = back ? 348 : 330, h = w * 593 / 440, y = (H - h) / 2, b = W - w - 64, k = back ? .84 : 1, aw = w * k, a = b - aw - (back ? 40 : 56);
+    const c = ja([a, (H - h * k) / 2, aw]); if (back) div(c, 'position:absolute;inset:0;background:rgba(58,16,140,.5)');
+    pic('book', 'r', [b, y, w, h]); frame([b, y, w, h], '#fff');
+    name(72, 74, 56); text('h1', 'Right-click.<br>Translated.', 68, 214, back ? 70 : 72); text('p', 'Text in pictures, in 50 languages.', 72, 400, 25);
+  },
+  // Back to the yellow badge of the first banners. Large: the covers side by side, the original a tenth smaller and a little faded. Small: f the translated cover, g one half each, h one behind the other.
+  f() {
+    violet(); if (TILE) { const w = 152, h = w * 593 / 440, x = 252, y = 40; pic('book', 'r', [x, y, w, h]); frame([x, y, w, h], '#fff'); badge(362, 6, 72); return tileText(); }
+    const w = 330, h = w * 593 / 440, y = (H - h) / 2 + 10, b = W - w - 84, a = b - w - 56;
+    ja([a + w * .1, y + h * .05, w * .9]).style.opacity = Q.get('o') || .78; pic('book', 'r', [b, y, w, h]); frame([b, y, w, h], '#fff'); badge(b + w - 100, y - 48, 158);
+    name(72, 74, 56); text('h1', 'Right-click.<br>Translated.', 68, 214, INTER ? 78 : 71); text('p', 'Text in pictures, in 50 languages.', 72, 404, INTER ? 27 : 24.5);
+  },
+  g() {
+    violet(); const h = 206, w = 236; for (const [i, x] of [[0, 0], [1, 220]]) { const c = div(stage, px([x, 0, 220, h]) + 'overflow:hidden'); if (i) img('img/book.r.jpg', [-12, -14, w, w * 593 / 440], '', c); else ja([-12, -14, w, w * 593 / 440], c); }
+    div(stage, px([218, 0, 4, h]) + 'background:#fff'); div(stage, px([0, h, W, 4]) + 'background:#fff'); badge(377, 7, 56); icon(24, 226, 38); text('h1', 'Snap Translate', 76, INTER ? 230 : 231, INTER ? 29 : 27);
+  },
+  h() {
+    violet(); const w = 134, h = w * 593 / 440; ja([200, 34, w, h]); pic('book', 'r', [282, 72, w, h]); frame([282, 72, w, h], '#fff'); badge(362, 22, 72); tileText(24);
+  },
+  // The cat.
+  c() {
+    stage.className = 'k'; const S = TILE ? 204 : 432, X = TILE ? 212 : 888, Y = (H - S) / 2;
+    pic('meme', 'r', [X, Y, S, S]); frame([X, Y, S, S], '#ffd60a');
+    if (TILE) tileName(24, 78); else { name(72, 74, 56); text('h1', 'Get the joke.<br><span style="color:#ffd60a">In 50 languages.</span>', 68, 214, 74); text('p', 'Translates the text inside pictures.', 72, 408, 25); }
+  },
+};
+(async () => {
+  await UI.ready; await Promise.all(['700 90px Archivo', '800 90px Inter', '600 25px Inter', '700 21px "Noto Sans JP"', '900 84px "Noto Sans JP"'].map((f) => document.fonts.load(f, 'Aa.アクセル・ヴェンテゴーいつも早すぎる男待つことについての小説')));
+  C[Q.get('c') || 'a'](); await document.fonts.ready; await Promise.all([...document.images].map((i) => i.decode())); window.shotReady = true;
+})().catch((e) => { window.shotError = String(e.stack || e); });
+</script></html>
