@@ -1,0 +1,1030 @@
+{
+ "vi": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Người đàn ông luôn đến quá sớm",
+    "da"
+   ],
+   [
+    "Tiểu thuyết về sự chờ đợi",
+    "da"
+   ]
+  ]
+ },
+ "cs": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Muž, který byl vždy příliš brzy",
+    "da"
+   ],
+   [
+    "Román o čekání",
+    "da"
+   ]
+  ]
+ },
+ "sk": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Muž, ktorý bol vždy príliš skoro",
+    "da"
+   ],
+   [
+    "Román o čakaní",
+    "da"
+   ]
+  ]
+ },
+ "de": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Der Mann, der immer zu früh war",
+    "da"
+   ],
+   [
+    "Ein Roman über das Warten",
+    "da"
+   ]
+  ]
+ },
+ "fr": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegard",
+    "da"
+   ],
+   [
+    "L&#39;homme qui était toujours trop tôt",
+    "da"
+   ],
+   [
+    "Un roman sur l&#39;attente",
+    "da"
+   ]
+  ]
+ },
+ "es": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "El hombre que siempre llegaba demasiado temprano",
+    "da"
+   ],
+   [
+    "Una novela sobre la espera.",
+    "da"
+   ]
+  ]
+ },
+ "it": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "L&#39;uomo che era sempre troppo presto",
+    "da"
+   ],
+   [
+    "Un romanzo sull&#39;attesa",
+    "da"
+   ]
+  ]
+ },
+ "pt": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "O homem que sempre chegava cedo demais",
+    "da"
+   ],
+   [
+    "Um romance sobre espera",
+    "da"
+   ]
+  ]
+ },
+ "pl": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksela Ventegårda",
+    "da"
+   ],
+   [
+    "Człowiek, który zawsze był za wcześnie",
+    "da"
+   ],
+   [
+    "Powieść o czekaniu",
+    "da"
+   ]
+  ]
+ },
+ "hu": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Az ember, aki mindig túl korán volt",
+    "da"
+   ],
+   [
+    "Regény a várakozásról",
+    "da"
+   ]
+  ]
+ },
+ "uk": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Аксель Вентегорд",
+    "da"
+   ],
+   [
+    "Людина, яка завжди надто рано",
+    "da"
+   ],
+   [
+    "Роман про очікування",
+    "da"
+   ]
+  ]
+ },
+ "ru": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Аксель Вентегорд",
+    "da"
+   ],
+   [
+    "Человек, который всегда приходил слишком рано",
+    "da"
+   ],
+   [
+    "Роман об ожидании",
+    "da"
+   ]
+  ]
+ },
+ "bg": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Аксел Вентегорд",
+    "da"
+   ],
+   [
+    "Човекът, който винаги подраняваше",
+    "da"
+   ],
+   [
+    "Роман за чакането",
+    "da"
+   ]
+  ]
+ },
+ "sr": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Аксел Вентегард",
+    "da"
+   ],
+   [
+    "Човек који је увек био прерано",
+    "da"
+   ],
+   [
+    "Роман о чекању",
+    "da"
+   ]
+  ]
+ },
+ "sl": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Človek, ki je bil vedno prezgodaj",
+    "da"
+   ],
+   [
+    "Roman o čakanju",
+    "da"
+   ]
+  ]
+ },
+ "lt": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Žmogus, kuris visada buvo per anksti",
+    "da"
+   ],
+   [
+    "Romanas apie laukimą",
+    "da"
+   ]
+  ]
+ },
+ "lv": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksels Ventegārds",
+    "da"
+   ],
+   [
+    "Cilvēks, kurš vienmēr bija par agru",
+    "da"
+   ],
+   [
+    "Romāns par gaidīšanu",
+    "da"
+   ]
+  ]
+ },
+ "et": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Mees, kes oli alati liiga vara",
+    "da"
+   ],
+   [
+    "Romaan ootamisest",
+    "da"
+   ]
+  ]
+ },
+ "ca": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "L&#39;home que sempre era massa aviat",
+    "da"
+   ],
+   [
+    "Una novel·la sobre l&#39;espera",
+    "da"
+   ]
+  ]
+ },
+ "nl": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "De man die altijd te vroeg was",
+    "da"
+   ],
+   [
+    "Een roman over wachten",
+    "da"
+   ]
+  ]
+ },
+ "sv": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Mannen som alltid var för tidig",
+    "da"
+   ],
+   [
+    "En roman om att vänta",
+    "da"
+   ]
+  ]
+ },
+ "da": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Manden, der altid kom for tidligt",
+    "da"
+   ],
+   [
+    "En roman om at vente",
+    "da"
+   ]
+  ]
+ },
+ "no": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Mannen som alltid var for tidlig",
+    "da"
+   ],
+   [
+    "En roman om å vente",
+    "da"
+   ]
+  ]
+ },
+ "fi": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Mies, joka oli aina liian aikaisin",
+    "da"
+   ],
+   [
+    "Romaani odottamisesta",
+    "da"
+   ]
+  ]
+ },
+ "el": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Ο άνθρωπος που ήταν πάντα πολύ νωρίς",
+    "da"
+   ],
+   [
+    "Ένα μυθιστόρημα για την αναμονή",
+    "da"
+   ]
+  ]
+ },
+ "tr": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Her zaman çok erken gelen adam",
+    "da"
+   ],
+   [
+    "Beklemekle ilgili bir roman",
+    "da"
+   ]
+  ]
+ },
+ "ro": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Omul care era mereu prea devreme",
+    "da"
+   ],
+   [
+    "Un roman despre așteptare",
+    "da"
+   ]
+  ]
+ },
+ "hr": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Čovjek koji je uvijek bio prerano",
+    "da"
+   ],
+   [
+    "Roman o čekanju",
+    "da"
+   ]
+  ]
+ },
+ "zh-CN": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "阿克塞尔文特加德",
+    "da"
+   ],
+   [
+    "那个总是来得太早的人",
+    "da"
+   ],
+   [
+    "一本关于等待的小说",
+    "da"
+   ]
+  ]
+ },
+ "zh-TW": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "阿克塞爾文特加德",
+    "da"
+   ],
+   [
+    "那個總是來得太早的人",
+    "da"
+   ],
+   [
+    "一本關於等待的小說",
+    "da"
+   ]
+  ]
+ },
+ "ja": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "アクセル・ヴェンテガルド",
+    "da"
+   ],
+   [
+    "いつも早すぎる男",
+    "da"
+   ],
+   [
+    "待つことについての小説",
+    "da"
+   ]
+  ]
+ },
+ "ko": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "악셀 벤테고르드",
+    "da"
+   ],
+   [
+    "늘 너무 이르던 그 남자",
+    "da"
+   ],
+   [
+    "기다림에 관한 소설",
+    "da"
+   ]
+  ]
+ },
+ "th": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "อัคเซล เวนเทกอร์ด",
+    "da"
+   ],
+   [
+    "ผู้ชายที่เร็วเกินไปเสมอ",
+    "da"
+   ],
+   [
+    "นวนิยายเกี่ยวกับการรอคอย",
+    "da"
+   ]
+  ]
+ },
+ "id": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Pria yang selalu datang terlalu dini",
+    "da"
+   ],
+   [
+    "Sebuah novel tentang menunggu",
+    "da"
+   ]
+  ]
+ },
+ "ms": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Lelaki yang selalu terlalu awal",
+    "da"
+   ],
+   [
+    "Novel tentang penantian",
+    "da"
+   ]
+  ]
+ },
+ "tl": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Yung lalaking laging masyadong maaga",
+    "da"
+   ],
+   [
+    "Isang nobela tungkol sa paghihintay",
+    "da"
+   ]
+  ]
+ },
+ "hi": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "अक्सेल वेंटेगार्ड",
+    "da"
+   ],
+   [
+    "वह आदमी जो हमेशा बहुत जल्दी में रहता था",
+    "da"
+   ],
+   [
+    "प्रतीक्षा के बारे में एक उपन्यास",
+    "da"
+   ]
+  ]
+ },
+ "bn": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "আকসেল ভেনটেগার্ড",
+    "da"
+   ],
+   [
+    "যে লোকটি সবসময় খুব তাড়াতাড়ি ছিল",
+    "da"
+   ],
+   [
+    "অপেক্ষা নিয়ে একটি উপন্যাস",
+    "da"
+   ]
+  ]
+ },
+ "ar": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "أكسل فينتيجارد",
+    "da"
+   ],
+   [
+    "",
+    "da"
+   ],
+   [
+    "رواية عن الانتظار"
+   ]
+  ]
+ },
+ "fa": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "آکسل ونتگارد",
+    "da"
+   ],
+   [
+    "مردی که همیشه زود بود",
+    "da"
+   ],
+   [
+    "رمانی در مورد انتظار",
+    "da"
+   ]
+  ]
+ },
+ "he": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "אקסל ונטגארד",
+    "da"
+   ],
+   [
+    "האיש שתמיד היה מוקדם מדי",
+    "da"
+   ],
+   [
+    "רומן על המתנה",
+    "da"
+   ]
+  ]
+ },
+ "mr": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "जो माणूस नेहमी खूप लवकर होता",
+    "da"
+   ],
+   [
+    "प्रतीक्षा बद्दल एक कादंबरी",
+    "da"
+   ]
+  ]
+ },
+ "gu": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "જે માણસ હંમેશા ખૂબ વહેલો હતો",
+    "da"
+   ],
+   [
+    "રાહ વિશે નવલકથા",
+    "da"
+   ]
+  ]
+ },
+ "ta": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "எப்பொழுதும் மிக சீக்கிரமாக இருப்பவர்",
+    "da"
+   ],
+   [
+    "காத்திருப்பு பற்றிய ஒரு நாவல்",
+    "da"
+   ]
+  ]
+ },
+ "te": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "అక్సెల్ వెంటెగార్డ్",
+    "da"
+   ],
+   [
+    "ఎప్పుడూ చాలా తొందరగా ఉండే వ్యక్తి",
+    "da"
+   ],
+   [
+    "నిరీక్షణ గురించిన నవల",
+    "da"
+   ]
+  ]
+ },
+ "kn": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "ಅಕ್ಸೆಲ್ ವೆಂಟೆಗಾರ್ಡ್",
+    "da"
+   ],
+   [
+    "ಯಾವಾಗಲೂ ತುಂಬಾ ಮುಂಚೆಯೇ ಇರುವ ವ್ಯಕ್ತಿ",
+    "da"
+   ],
+   [
+    "ಕಾಯುವ ಬಗ್ಗೆ ಒಂದು ಕಾದಂಬರಿ",
+    "da"
+   ]
+  ]
+ },
+ "ml": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "എപ്പോഴും വളരെ നേരത്തെ ആയിരുന്ന മനുഷ്യൻ",
+    "da"
+   ],
+   [
+    "കാത്തിരിപ്പിനെക്കുറിച്ചുള്ള ഒരു നോവൽ",
+    "da"
+   ]
+  ]
+ },
+ "sw": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Mtu ambaye alikuwa mapema sana kila wakati",
+    "da"
+   ],
+   [
+    "Riwaya kuhusu kusubiri",
+    "da"
+   ]
+  ]
+ },
+ "am": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "ሁልጊዜ በጣም ቀደም ብሎ የነበረው ሰው",
+    "da"
+   ],
+   [
+    "ስለ መጠበቅ ልቦለድ",
+    "da"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "pt": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "O homem que sempre chegava cedo demais",
+    "da"
+   ],
+   [
+    "Um romance sobre espera",
+    "da"
+   ]
+  ]
+ },
+ "bn": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "আকসেল ভেনটেগার্ড",
+    "da"
+   ],
+   [
+    "যে লোকটি সবসময় খুব তাড়াতাড়ি ছিল",
+    "da"
+   ],
+   [
+    "অপেক্ষা নিয়ে একটি উপন্যাস",
+    "da"
+   ]
+  ]
+ },
+ "el": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Ο άνθρωπος που ήταν πάντα πολύ νωρίς",
+    "da"
+   ],
+   [
+    "Ένα μυθιστόρημα για την αναμονή",
+    "da"
+   ]
+  ]
+ },
+ "es": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "El hombre que siempre llegaba demasiado temprano",
+    "da"
+   ],
+   [
+    "Una novela sobre la espera.",
+    "da"
+   ]
+  ]
+ },
+ "tl": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Yung lalaking laging masyadong maaga",
+    "da"
+   ],
+   [
+    "Isang nobela tungkol sa paghihintay",
+    "da"
+   ]
+  ]
+ },
+ "hi": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "अक्सेल वेंटेगार्ड",
+    "da"
+   ],
+   [
+    "वह आदमी जो हमेशा बहुत जल्दी में रहता था",
+    "da"
+   ],
+   [
+    "प्रतीक्षा के बारे में एक उपन्यास",
+    "da"
+   ]
+  ]
+ },
+ "ml": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "എപ്പോഴും വളരെ നേരത്തെ ആയിരുന്ന മനുഷ്യൻ",
+    "da"
+   ],
+   [
+    "കാത്തിരിപ്പിനെക്കുറിച്ചുള്ള ഒരു നോവൽ",
+    "da"
+   ]
+  ]
+ }
+}

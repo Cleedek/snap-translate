@@ -1,0 +1,53 @@
+{
+ "sv": {
+  "texts": [
+   "Quick wash",
+   "Towels",
+   "One sock is missing",
+   "Color wash",
+   "Underwear",
+   "Handwash",
+   "Dark wash",
+   "Cotton",
+   "Socks"
+  ],
+  "answers": [
+   [
+    "Snabb tvätt",
+    "en"
+   ],
+   [
+    "Handdukar",
+    "en"
+   ],
+   [
+    "En strumpa saknas",
+    "en"
+   ],
+   [
+    "Färgtvätt",
+    "en"
+   ],
+   [
+    "Underkläder",
+    "en"
+   ],
+   [
+    "Handtvätt",
+    "lus"
+   ],
+   [
+    "Mörk tvätt",
+    "en"
+   ],
+   [
+    "Bomull",
+    "en"
+   ],
+   [
+    "Strumpor",
+    "en"
+   ]
+  ]
+ }
+}

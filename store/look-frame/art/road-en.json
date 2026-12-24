@@ -1,0 +1,43 @@
+{
+ "image": "road-en.png",
+ "width": 528,
+ "source": "en",
+ "target": "en",
+ "blocks": [
+  {
+   "lines": [
+    {
+     "text": "Toads have",
+     "box": {
+      "x": 157.52,
+      "y": 255.74,
+      "w": 212.72,
+      "h": 40.76
+     }
+    },
+    {
+     "text": "the right of way",
+     "box": {
+      "x": 115.49,
+      "y": 300.45,
+      "w": 297.34,
+      "h": 50.27
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "Especially at night",
+     "box": {
+      "x": 159.62,
+      "y": 380.9,
+      "w": 209.48,
+      "h": 30.39
+     }
+    }
+   ]
+  }
+ ]
+}

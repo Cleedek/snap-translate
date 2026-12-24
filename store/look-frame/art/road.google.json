@@ -1,0 +1,786 @@
+{
+ "vi": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Cóc có quyền đi trước",
+    "de"
+   ],
+   [
+    "Đặc biệt là vào ban đêm",
+    "de"
+   ]
+  ]
+ },
+ "cs": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Ropuchy mají přednost",
+    "de"
+   ],
+   [
+    "Hlavně v noci",
+    "de"
+   ]
+  ]
+ },
+ "sk": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Ropuchy majú prednosť",
+    "de"
+   ],
+   [
+    "Najmä v noci",
+    "de"
+   ]
+  ]
+ },
+ "de": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Kröten haben Vorfahrt",
+    "de"
+   ],
+   [
+    "Vor allem nachts",
+    "de"
+   ]
+  ]
+ },
+ "fr": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Les crapauds ont la priorité",
+    "de"
+   ],
+   [
+    "Surtout la nuit",
+    "de"
+   ]
+  ]
+ },
+ "es": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Los sapos tienen el derecho de paso.",
+    "de"
+   ],
+   [
+    "Especialmente de noche",
+    "de"
+   ]
+  ]
+ },
+ "it": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "I rospi hanno la precedenza",
+    "de"
+   ],
+   [
+    "Soprattutto di notte",
+    "de"
+   ]
+  ]
+ },
+ "pt": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Sapos têm prioridade",
+    "de"
+   ],
+   [
+    "Especialmente à noite",
+    "de"
+   ]
+  ]
+ },
+ "pl": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Ropuchy mają pierwszeństwo",
+    "de"
+   ],
+   [
+    "Zwłaszcza w nocy",
+    "de"
+   ]
+  ]
+ },
+ "hu": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "A varangyoknak elsőbbségük van",
+    "de"
+   ],
+   [
+    "Főleg éjszaka",
+    "de"
+   ]
+  ]
+ },
+ "uk": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Жаби мають перевагу",
+    "de"
+   ],
+   [
+    "Особливо вночі",
+    "de"
+   ]
+  ]
+ },
+ "ru": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Жабы имеют право проезда",
+    "de"
+   ],
+   [
+    "Особенно ночью",
+    "de"
+   ]
+  ]
+ },
+ "bg": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Краставите жаби имат предимство",
+    "de"
+   ],
+   [
+    "Особено през нощта",
+    "de"
+   ]
+  ]
+ },
+ "sr": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Жабе имају предност",
+    "de"
+   ],
+   [
+    "Нарочито ноћу",
+    "de"
+   ]
+  ]
+ },
+ "sl": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Krastače imajo prednost",
+    "de"
+   ],
+   [
+    "Še posebej ponoči",
+    "de"
+   ]
+  ]
+ },
+ "lt": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Rupūžės turi pirmumo teisę",
+    "de"
+   ],
+   [
+    "Ypač naktį",
+    "de"
+   ]
+  ]
+ },
+ "lv": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Krupjiem ir priekšroka",
+    "de"
+   ],
+   [
+    "Īpaši naktī",
+    "de"
+   ]
+  ]
+ },
+ "et": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Kärnkonnadel on eesõigus",
+    "de"
+   ],
+   [
+    "Eriti öösel",
+    "de"
+   ]
+  ]
+ },
+ "ca": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Els gripaus tenen el dret de pas",
+    "de"
+   ],
+   [
+    "Sobretot a la nit",
+    "de"
+   ]
+  ]
+ },
+ "nl": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Padden hebben voorrang",
+    "de"
+   ],
+   [
+    "Vooral &#39;s nachts",
+    "de"
+   ]
+  ]
+ },
+ "sv": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Paddor har företräde",
+    "de"
+   ],
+   [
+    "Speciellt på natten",
+    "de"
+   ]
+  ]
+ },
+ "da": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Tudser har forkørselsret",
+    "de"
+   ],
+   [
+    "Især om natten",
+    "de"
+   ]
+  ]
+ },
+ "no": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Padder har forkjørsrett",
+    "de"
+   ],
+   [
+    "Spesielt om natten",
+    "de"
+   ]
+  ]
+ },
+ "fi": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Rupikonnalla on etuoikeus",
+    "de"
+   ],
+   [
+    "Varsinkin yöllä",
+    "de"
+   ]
+  ]
+ },
+ "el": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Οι φρύνοι έχουν το δικαίωμα διέλευσης",
+    "de"
+   ],
+   [
+    "Ειδικά το βράδυ",
+    "de"
+   ]
+  ]
+ },
+ "tr": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Kurbağaların yol hakkı var",
+    "de"
+   ],
+   [
+    "Özellikle geceleri",
+    "de"
+   ]
+  ]
+ },
+ "ro": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Broaștele râioase au drept de trecere",
+    "de"
+   ],
+   [
+    "Mai ales noaptea",
+    "de"
+   ]
+  ]
+ },
+ "hr": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Žabe krastače imaju prednost",
+    "de"
+   ],
+   [
+    "Pogotovo noću",
+    "de"
+   ]
+  ]
+ },
+ "zh-CN": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "蟾蜍有通行权",
+    "de"
+   ],
+   [
+    "尤其是晚上",
+    "de"
+   ]
+  ]
+ },
+ "zh-TW": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "蟾蜍有通行權",
+    "de"
+   ],
+   [
+    "尤其是晚上",
+    "de"
+   ]
+  ]
+ },
+ "ja": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "ヒキガエルには優先権がある",
+    "de"
+   ],
+   [
+    "特に夜は",
+    "de"
+   ]
+  ]
+ },
+ "ko": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "두꺼비에게 통행우선권이 있어요",
+    "de"
+   ],
+   [
+    "특히 밤에는",
+    "de"
+   ]
+  ]
+ },
+ "th": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "คางคกมีสิทธิ์ทาง",
+    "de"
+   ],
+   [
+    "โดยเฉพาะตอนกลางคืน",
+    "de"
+   ]
+  ]
+ },
+ "id": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Kodok punya hak jalan",
+    "de"
+   ],
+   [
+    "Terutama di malam hari",
+    "de"
+   ]
+  ]
+ },
+ "ms": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Kodok mempunyai hak jalan",
+    "de"
+   ],
+   [
+    "Lebih-lebih lagi pada waktu malam",
+    "de"
+   ]
+  ]
+ },
+ "tl": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Ang mga palaka ay may karapatan sa daan",
+    "de"
+   ],
+   [
+    "Lalo na sa gabi",
+    "de"
+   ]
+  ]
+ },
+ "hi": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "टोडों को रास्ते का अधिकार है",
+    "de"
+   ],
+   [
+    "खासकर रात में",
+    "de"
+   ]
+  ]
+ },
+ "bn": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Toads পথের অধিকার আছে",
+    "de"
+   ],
+   [
+    "বিশেষ করে রাতে",
+    "de"
+   ]
+  ]
+ },
+ "ar": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "الضفادع لها الحق في الطريق",
+    "de"
+   ],
+   [
+    "خاصة في الليل",
+    "de"
+   ]
+  ]
+ },
+ "fa": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "وزغ ها حق تقدم دارند",
+    "de"
+   ],
+   [
+    "به خصوص در شب",
+    "de"
+   ]
+  ]
+ },
+ "he": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "לקרפדות יש זכות קדימה",
+    "de"
+   ],
+   [
+    "במיוחד בלילה",
+    "de"
+   ]
+  ]
+ },
+ "mr": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "टॉड्सना मार्गाचा अधिकार आहे",
+    "de"
+   ],
+   [
+    "विशेषतः रात्री",
+    "de"
+   ]
+  ]
+ },
+ "gu": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "દેડકો પાસે માર્ગનો અધિકાર છે",
+    "de"
+   ],
+   [
+    "ખાસ કરીને રાત્રે",
+    "de"
+   ]
+  ]
+ },
+ "ta": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "தேரைகளுக்கு வழி உரிமை உண்டு",
+    "de"
+   ],
+   [
+    "குறிப்பாக இரவில்",
+    "de"
+   ]
+  ]
+ },
+ "te": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "టోడ్లకు మార్గం హక్కు ఉంది",
+    "de"
+   ],
+   [
+    "ముఖ్యంగా రాత్రిపూట",
+    "de"
+   ]
+  ]
+ },
+ "kn": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "ನೆಲಗಪ್ಪೆಗಳು ದಾರಿಯ ಹಕ್ಕನ್ನು ಹೊಂದಿವೆ",
+    "de"
+   ],
+   [
+    "ವಿಶೇಷವಾಗಿ ರಾತ್ರಿಯಲ್ಲಿ",
+    "de"
+   ]
+  ]
+ },
+ "ml": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "തവളകൾക്ക് വഴിയുടെ അവകാശമുണ്ട്",
+    "de"
+   ],
+   [
+    "പ്രത്യേകിച്ച് രാത്രിയിൽ",
+    "de"
+   ]
+  ]
+ },
+ "sw": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "Chura wana haki ya njia",
+    "de"
+   ],
+   [
+    "Hasa usiku",
+    "de"
+   ]
+  ]
+ },
+ "am": {
+  "texts": [
+   "Kröten haben Vorfahrt",
+   "Vor allem nachts"
+  ],
+  "answers": [
+   [
+    "እንቁራሪቶች የመንገዶች መብት አላቸው",
+    "de"
+   ],
+   [
+    "በተለይ በምሽት",
+    "de"
+   ]
+  ]
+ }
+}

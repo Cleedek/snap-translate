@@ -1,0 +1,34 @@
+{
+ "de": {
+  "texts": [
+   "Toads have the right of way",
+   "Especially at night"
+  ],
+  "answers": [
+   [
+    "Kröten haben Vorfahrt",
+    "en"
+   ],
+   [
+    "Besonders nachts",
+    "en"
+   ]
+  ]
+ },
+ "bn": {
+  "texts": [
+   "Toads have the right of way",
+   "Especially at night"
+  ],
+  "answers": [
+   [
+    "Toads পথের অধিকার আছে",
+    "en"
+   ],
+   [
+    "বিশেষ করে রাতে",
+    "en"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Snap Translate: store screenshots, "The frame"</title>
+<!-- One page, seven pictures: shots.html?shot=1&lang=cs (store code, English without it). Look, artwork and interface come from the trailer in ../../video/v2. -->
+<base href="../../video/v2/c-frame/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Newsreader:opsz,wght@6..72,400..700&family=Inter:wght@400;500;600;700&display=block">
+<style>
+*{box-sizing:border-box}html,body{margin:0}
+#stage{position:relative;width:1280px;height:800px;overflow:hidden;text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased}
+#stage>*{position:absolute}img{display:block}
+h1,p{margin:0;font-family:Archivo;font-stretch:125%;letter-spacing:-.035em;white-space:nowrap}
+h1{font-weight:700;line-height:1.02}p{font-weight:600;font-size:25px;line-height:1.32;letter-spacing:-.015em}
+.y{background:#ffd60a;color:#0d0d12}.v{background:#7c3aed;color:#fff}.k{background:#0d0d12;color:#fff}
+.art{position:absolute;left:0;top:0;width:1200px;height:1500px;background:#fffdf8;color:#1b1814;font-family:Newsreader}
+.a,.art .t{position:absolute}.art .t>i{font-style:normal;display:block;position:absolute;left:0;top:0;width:100%}
+</style><div id="stage"></div>
+<script src="../kit/anim.js"></script><script src="../ui/ui.js"></script><script src="../art/languages.js"></script><script src="lib.js"></script><script src="article.js"></script><script src="../../../look-frame/l10n/data.js"></script>
+<script>
+const stage = document.getElementById('stage'), INK = '#0d0d12', { div } = FR;
+const px = (r) => `position:absolute;left:${r[0]}px;top:${r[1]}px;width:${r[2]}px;height:${r[3]}px;`;
+const img = (src, r, p = stage, css = '') => { const i = new Image(); i.src = src; i.style.cssText = px(r) + css; p.append(i); return i; };
+const pic = (n, k, r, p, css) => img(`img/${n}.${k}.jpg`, r, p, css);
+const text = (tag, html, x, y, size) => { const e = document.createElement(tag); e.innerHTML = html; e.style.cssText = `position:absolute;left:${x}px;top:${y}px;` + (size ? `font-size:${size}px` : ''); stage.append(e); return e; };
+const ui = (name, o, x, y, s, p = stage) => { const e = UI.add(name, p, o); e.style.cssText += `;position:absolute;right:auto;bottom:auto;left:${x}px;top:${y}px;transform-origin:0 0;transform:scale(${s})`; return e; };
+const frame = (r, color) => { const s = FR.svg('svg', { width: 1280, height: 800 }, stage); s.style.cssText = 'left:0;top:0'; FR.frame(s).draw(r, { T: 13, leg: 50, gap: 9, color }); };
+// size of a line whose ink is w wide
+const fit = (s, w) => { const m = FR.measure(s, 1000); return w / (m.r - m.l) * 1000; };
+
+// ---------- other languages: same pictures, real translations, headlines fitted to their column ----------
+const Q = new URLSearchParams(location.search), LANG = Q.get('lang') || 'en', L = LANG === 'en' ? null : L10N[LANG], RTL = ['ar', 'fa', 'he'].includes(LANG);
+// Archivo's wide letters exist only in Latin; every other script gets the widest sturdy face it has. [family, axes, line height, letter spacing]
+const FACES = { cyr: ['Roboto Flex', 'wdth,wght@25..151,400..800', 1.04, -.02], ar: ['Noto Kufi Arabic', 'wght@400..800', 1.36, 0], he: ['Heebo', 'wght@400..800', 1.12, -.01], th: ['Prompt', 'wght@600;700', 1.3, 0], ja: ['Noto Sans JP', 'wght@400..900', 1.2, 0], ko: ['Noto Sans KR', 'wght@400..900', 1.18, -.02], zh_CN: ['Noto Sans SC', 'wght@400..900', 1.18, 0], zh_TW: ['Noto Sans TC', 'wght@400..900', 1.18, 0], am: ['Noto Sans Ethiopic', 'wdth,wght@62.5..100,400..900', 1.2, 0],
+  ...Object.fromEntries(Object.entries({ hi: 'Devanagari', mr: 'Devanagari', bn: 'Bangla', gu: 'Gujarati', ta: 'Tamil', te: 'Telugu', kn: 'Kannada', ml: 'Malayalam' }).map(([k, v]) => [k, ['Anek ' + v, 'wdth,wght@75..125,400..800', k === 'te' || k === 'kn' ? 1.38 : 1.2, 0]])) };
+const FACE = FACES[{ ru: 'cyr', uk: 'cyr', bg: 'cyr', sr: 'cyr', el: 'cyr', fa: 'ar' }[LANG] || LANG] || (LANG === 'vi' ? [null, null, 1.14, -.03] : null);
+if (L) {
+  document.documentElement.lang = LANG.replace('_', '-');
+  if (FACE?.[0]) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = `https://fonts.googleapis.com/css2?family=${FACE[0].replace(/ /g, '+')}:${FACE[1]}&display=block`; document.head.append(l); }
+  const st = document.createElement('style'), wide = FACE?.[0] === 'Roboto Flex' ? '151%' : '125%';
+  st.textContent = `h1,p{white-space:normal;text-wrap:balance;word-break:${LANG === 'ko' ? 'keep-all' : LANG === 'ja' ? 'auto-phrase' : 'normal'};direction:${RTL ? 'rtl' : 'ltr'};${FACE ? `font-family:${FACE[0] ? `"${FACE[0]}",` : ''}Archivo;letter-spacing:${FACE[3]}em;font-stretch:${wide};` : ''}}h1{line-height:${FACE?.[2] || 1.02}}h1 span{display:block}p{line-height:${Math.max(1.32, (FACE?.[2] || 1) + .12)};${FACE ? 'letter-spacing:0' : ''}}.art .t{${RTL ? 'direction:rtl;text-align:right' : ''}}`;
+  document.head.append(st);
+}
+const mx = (x, w) => (RTL ? 1280 - x - w : x);
+const tie = (s) => (['cs', 'sk', 'pl', 'uk', 'ru', 'bg', 'sr', 'hr', 'sl'].includes(LANG) ? s.replace(/(?<=^|[\s])(\p{L}) /gu, '$1\u00a0') : s); // one letter never ends a line
+const esc = (s) => tie(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+// The biggest type with which the block stays in w x h. Words are never broken.
+function fitted(tag, parts, x, w, h, max, min) {
+  const e = text(tag, parts.map((s) => `<span style="display:block">${esc(s)}</span>`).join(''), mx(x, w), 0); e.style.width = w + 'px';
+  let z = max; const over = () => { e.style.fontSize = z + 'px'; const r = document.createRange(); r.selectNodeContents(e); const b = [...r.getClientRects()]; return e.offsetHeight > h || Math.max(...b.map((q) => q.width)) > w + .5 || e.scrollWidth > w + 1; };
+  while (over() && z > min) z -= 1;
+  // A little smaller, if that saves a line: "des images." stays together.
+  const lines = () => { const q = document.createRange(); q.selectNodeContents(e); return new Set([...q.getClientRects()].map((b) => Math.round(b.top))).size; }, best = z, n = lines(); if (tag === 'h1' && n > 2) { for (z = best - 1; z > best * .86 && z > min; z--) { over(); if (lines() < n) break; } if (!(z > best * .86 && z > min)) z = best; over(); }
+  e.dataset.size = z; if (over()) window.shotNote = (window.shotNote || '') + ` ${tag} doesn't fit at ${z}: ${parts[0].slice(0, 30)};`;
+  return e;
+}
+// A column of blocks, centered around the picture's middle. [element or block, gap before it]
+function column(list, mid = 400) { const H = list.reduce((a, [e, g]) => a + g + (e.H || e.offsetHeight), 0); let y = mid - H / 2; for (const [e, g] of list) { y += g; e.style.top = y + 'px'; y += e.H || e.offsetHeight; } }
+const art = (n, r, p) => img(`../../../look-frame/art/${n}.${L.ui}.result.png`, r, p);
+const one = (s, size) => { const e = document.createElement('h1'); e.style.cssText = `position:absolute;white-space:nowrap;font-size:${size}px`; e.innerHTML = esc(s); stage.append(e); return e; };
+const wfit = (s, w) => { const e = one(s, 100), z = w / e.offsetWidth * 100; e.remove(); return z; };
+const face = (e) => { e.style.setProperty('--st-font', `Inter, ${FACE?.[0] && FACE[0] !== 'Roboto Flex' ? `"${FACE[0]}", ` : ''}system-ui, sans-serif`); if (RTL) e.dir = 'rtl'; return e; };
+
+const LOCAL = {
+  1() {
+    stage.className = 'y'; const S = 480, X = 690, Y = 160, g = 24, u = (S + g) / 3, swap = { it: ['ticket', 'comic', 6, 2], nl: ['error', 'film', 5, 3], da: ['book', 'snack', 3, 4], hu: ['seed', 'list', 2, 3], zh_CN: ['tea', 'book', 3, 4], zh_TW: ['tea', 'book', 3, 4] }[LANG];
+    [['book', -3, 0, 3, 4], ['ticket', -1.1, -2, 5, 2], ['seed', 3, 0, 2, 3], ['error', -.3, 3, 4, 2], ['tea', 3.7, 3, 3, 4]].forEach(([n, x, y, w, h]) => { if (swap?.[0] === n) [, n, w, h] = swap; const W = w * u - g; pic(n, 'o', [mx(X + x * u, W), Y + y * u, W, h * u - g]); });
+    div(stage, px([0, 0, 1280, 800]) + 'background:rgba(255,214,10,.5)'); div(stage, px([mx(0, 614), 0, 614, 800]) + 'background:#ffd60a');
+    const r = [mx(X, S), Y, S, S]; art(LANG === 'de' ? 'road-en' : ['bn', 'ms'].includes(LANG) ? 'road-f' : 'road', r); frame(r, INK);
+    column([[fitted('h1', [L.a, L.b], 60, 530, 470, 108, 40), 0], [fitted('p', [L.langs.replace(/[.。]$/, '') + (/^(th)$/.test(LANG) ? '' : /^(ja|zh)/.test(LANG) ? '。' : LANG === 'am' ? '።' : /^(hi|bn)$/.test(LANG) ? '।' : '.'), L.free], 64, 520, 130, 25, 20), 34]]);
+  },
+  2() {
+    stage.className = 'v'; const w = 440, h = 593, y = 153, a = [mx(64, w), y, w, h], b = [mx(776, w), y, w, h], bk = LANG === 'da' || LANG === 'ar' ? 'book-en' : ['am', 'ta', 'kn', 'ml'].includes(LANG) ? 'book-x' : ['bn', 'el', 'es', 'fil', 'hi', 'pt_BR', 'pt_PT', 'ru', 'sw', 'te', 'vi'].includes(LANG) ? 'book-w' : 'book' /* a longer title: set smaller, on two lines */;
+    if (bk !== 'book') img(`../../../look-frame/art/${bk}.png`, a); else pic('book', 'o', a); art(bk, b); frame(b, '#fff');
+    const m = face(ui('menu', { theme: 'light' }, 0, 262, 1)); const it = [...m.querySelectorAll('.st-menu-i')], words = [...L.menu.slice(0, 5), L.ours, L.menu[5]];
+    it.forEach((e, i) => { const t = [...e.childNodes].reverse().find((n) => n.nodeType === 3 && n.data.trim()); t.data = words[i]; });
+    const W = m.offsetWidth, s = Math.min(1.6, 430 / W), mw = W * s; m.style.transform = `scale(${s})`; m.style.left = mx(Math.min(352, 744 - mw), mw) + 'px';
+    const q = document.createRange(); q.selectNodeContents(it[5]); const t = q.getBoundingClientRect(), box = it[5].getBoundingClientRect(); // the pointer beside the words
+    ui('pointer-arrow', {}, RTL ? Math.max(box.left + 4, t.left - 40) : Math.min(box.right - 22, t.right + 18), box.top + box.height * .45, 1.9);
+    const z = Math.min(72, wfit(L.click, 680), wfit(L.done, w)); for (const [k, r] of [['click', a], ['done', b]]) { const e = one(L[k], z); e.style.left = (RTL ? r[0] + w - e.offsetWidth : r[0] - z * .03) + 'px'; e.style.top = 82 - e.offsetHeight / 2 + 'px'; e.dataset.size = z; }
+  },
+  3() {
+    stage.className = 'y'; const s = 1.72, X = (RTL ? 728 : 1222) - 870 * s, Y = 112, r = [X + 624 * s, Y + 30 * s, 246 * s, 134 * s], W = [X, Y, 896 * s, 344 * s], alt = LANG === 'sv' ? 'washer-en' : RTL ? 'washer-rtl' : ['kn', 'uk'].includes(LANG) ? 'washer-s' : ''; // in Arabic, Persian and Hebrew the words grow to the left, so the sock is smaller there
+    if (alt) img(`../../../look-frame/art/${alt}.png`, W); else pic('washer', 'o', W);
+    const o = RTL ? -494 : 0, under = LANG === 'fr' ? ['ticket', 896] : ['comic', 1080]; pic(under[0], 'o', [430 + o, W[1] + W[3] + 24, under[1], 344]); pic(LANG === 'pt_BR' || LANG === 'pt_PT' ? 'weather' : 'label', 'o', [500 + o, W[1] - 424, 400, 400]); pic(LANG === 'fi' ? 'recipe' : 'chart', 'o', [924 + o, W[1] - 424, 539, 400]);
+    div(stage, px([0, 0, 1280, 800]) + 'background:rgba(255,214,10,.56)');
+    const c = div(stage, px(r) + 'overflow:hidden'); art(alt || 'washer', [W[0] - r[0], W[1] - r[1], W[2], W[3]], c);
+    div(stage, px([mx(0, 492), 0, 492, 800]) + 'background:#ffd60a'); frame(r, INK);
+    const k = ui('keys', { theme: 'dark' }, 0, 0, 4.1); k.style.left = mx(62, k.offsetWidth * 4.1) + 'px'; k.H = 92;
+    column([[fitted('h1', [L.drag], 60, 412, 400, 75, 34), 0], [fitted('p', [L.too], 64, 404, 110, 25, 19), 40], [k, 38]]);
+  },
+  4() {
+    stage.className = 'k'; const s = 0.86, W = 1200, r = [(1280 - W * s) / 2, 150, W * s, 586];
+    const c = div(stage, px(r) + 'overflow:hidden;border-radius:10px'), win = ui('window', { theme: 'light' }, 0, 0, s, c);
+    win.style.width = W + 'px'; win.style.height = '1500px'; win.querySelector('.st-win-url').textContent = LANG === 'fr' ? 'littlemorning.example/the-7-12-cat' : 'lepetitmatin.example/le-chat-de-7h12';
+    const A0 = ARTICLE(win.querySelector('.st-win-page')); A0.set(100, 1, 0); const ts = [...A0.el.querySelectorAll('.t')], rules = [...A0.el.querySelectorAll(':scope > .a')], H = [];
+    if (FACE) ts.forEach((t) => { if (t.style.fontFamily.includes('Newsreader')) t.style.fontFamily = 'Newsreader, Georgia, "Times New Roman", ' + (FACE[0] === 'Roboto Flex' || !FACE[0] ? 'serif' : `"${FACE[0]}", serif`); if (FACE[2] > 1.1 && parseFloat(t.style.fontSize) > 60) t.style.lineHeight = FACE[2] * 60 + 'px', t.style.fontSize = '58px'; });
+    ts.forEach((t, i) => { const e = t.children[1]; e.textContent = tie(L.news[i]); H[i] = 0; });
+    // The page flows like a page: longer words push what is below them, the menu keeps its gaps.
+    const hd = ts[7].children[1]; let z = parseFloat(ts[7].style.fontSize), k = parseFloat(ts[7].style.lineHeight) / z; const setZ = () => { ts[7].style.fontSize = z + 'px'; ts[7].style.lineHeight = z * k + 'px'; }; while ((hd.scrollWidth > 542 || hd.offsetHeight > 285) && z > 40) { z -= 2; setZ(); }
+    let nx = 96; for (const i of [1, 2, 3, 4]) { ts[i].style.whiteSpace = 'nowrap'; ts[i].style.width = 'auto'; ts[i].children[1].style.width = 'max-content'; const w = ts[i].children[1].offsetWidth; ts[i].style.left = nx + 'px'; if (RTL) { ts[i].style.left = 1104 - (nx - 96) - w + 'px'; ts[i].style.direction = 'ltr'; ts[i].style.textAlign = 'left'; } nx += Math.max(120, w + 36); }
+    ts[0].style.textAlign = 'center'; ts[0].children[1].style.whiteSpace = 'nowrap'; if (RTL) { ts[5].style.left = '96px'; ts[5].style.textAlign = 'left'; } ts[5].children[1].style.whiteSpace = 'nowrap'; if (!RTL) { ts[5].children[1].style.left = 'auto'; ts[5].children[1].style.right = '0'; ts[5].children[1].style.width = 'max-content'; }
+    const at = (t, y) => { t.style.top = y + 'px'; }; let y = 170 + hd.offsetHeight + 18; at(ts[8], y); y += ts[8].children[1].offsetHeight + 21; at(ts[9], y); at(ts[10], y);
+    const meta = ts[9].children[1]; meta.style.width = 'max-content'; if (RTL) { ts[9].style.left = 636 - meta.offsetWidth + 'px'; ts[10].style.left = 636 - meta.offsetWidth - 184 + 'px'; ts[10].style.width = '160px'; } else ts[10].style.left = Math.max(336, 96 + meta.offsetWidth + 24) + 'px';
+    if (RTL) [6, 8, 13, 14, 15].forEach((i) => { ts[i].style.left = 636 - parseFloat(ts[i].style.width) + 'px'; });
+    const d = Math.max(0, y + 62 - 574); rules[2].style.top = 574 + d + 'px'; rules[3].style.top = 704 + d + 'px'; rules[4].style.top = 756 + d + 'px'; [12, 13, 14, 15, 16, 17, 18].forEach((i) => at(ts[i], parseFloat(ts[i].style.top) + d));
+    const bar = face(ui('bar', { theme: 'dark', state: 'done' }, 0, 0, 1.25)); UI.langs(bar, ...L.pair); const up = (p) => p.replace(/ (\p{L})/u, (m) => m.toLocaleUpperCase(LANG.replace('_', '-'))); bar.querySelector('.st-bar-pair').textContent = up(L.pair[0]) + (RTL ? ' ← ' : ' → ') + up(L.pair[1]);
+    bar.querySelector('.st-bar-done').textContent = L.bar[0]; bar.querySelector('.st-bar-translated').textContent = L.bar[1];
+    bar.style.width = 'max-content'; bar.style.left = (1280 - bar.offsetWidth * 1.25) / 2 + 'px'; bar.style.top = r[1] + r[3] - bar.offsetHeight * 1.25 - 22 + 'px';
+    frame(r, '#fff'); const zz = Math.min(66, wfit(L.page, r[2])), e = one(L.page, zz); e.style.left = (1280 - e.offsetWidth) / 2 + 'px'; e.style.top = 82 - e.offsetHeight / 2 + 'px'; e.dataset.size = zz;
+  },
+  5() {
+    stage.className = 'y'; const r = [mx(688, 528), 136, 528, 528]; art('m-' + L.ui, r); frame(r, INK);
+    const w = face(ui('switch-translator', { theme: 'dark', provider: 'claude' }, 0, 0, 1.58)); for (const k in L.sw) w.querySelector(`[data-p=${k}]`).textContent = L.sw[k]; w.style.left = mx(62, 348 * 1.58) + 'px'; w.H = 60;
+    const bs = [...w.children]; bs.forEach((b) => { b.style.whiteSpace = 'nowrap'; b.style.paddingInline = '2px'; }); if (bs.some((b) => b.scrollWidth > b.clientWidth)) { w.style.gridTemplateColumns = 'repeat(5,auto)'; let f = 12.5; while (w.scrollWidth > 348 && f > 9) { f -= .5; bs.forEach((b) => { b.style.fontSize = f + 'px'; }); } if (w.scrollWidth > 348) window.shotNote = (window.shotNote || '') + ' switch too wide;'; }
+    column([[fitted('h1', [L.use, L.ai], 60, 560, 340, 82, 36), 0], [w, 54], [fitted('p', [L.quick], 64, 550, 70, 25, 19), 36], [fitted('p', [L.memes], 64, 550, 105, 25, 19), 14]]);
+  },
+};
+
+const SHOTS = {
+  // One picture you can read, in a wall of pictures you can't.
+  1() {
+    stage.className = 'y'; const S = 480, X = 690, Y = 160, g = 24, u = (S + g) / 3;
+    [['book', -3, 0, 3, 4], ['ticket', -1.1, -2, 5, 2], ['seed', 3, 0, 2, 3], ['error', -.3, 3, 4, 2], ['tea', 3.7, 3, 3, 4]].forEach(([n, x, y, w, h]) => pic(n, 'o', [X + x * u, Y + y * u, w * u - g, h * u - g]));
+    div(stage, px([0, 0, 1280, 800]) + 'background:rgba(255,214,10,.5)'); div(stage, px([0, 0, 614, 800]) + 'background:#ffd60a');
+    pic('road', 'r', [X, Y, S, S]); frame([X, Y, S, S], INK);
+    text('h1', 'Text in<br>pictures.<br>Now in<br>English.', 60, 118, 108);
+    text('p', 'Or in any of 50 languages.<br>Free and open source.', 64, 612);
+  },
+  2() {
+    stage.className = 'v'; const w = 440, h = 593, y = 153, a = 64, b = 776;
+    pic('book', 'o', [a, y, w, h]); pic('book', 'r', [b, y, w, h]); frame([b, y, w, h], '#fff');
+    ui('menu', { theme: 'light' }, 352, 262, 1.6);
+    ui('pointer-arrow', {}, 612, 506, 1.9);
+    for (const [s, x] of [['Right-click.', a], ['Translated.', b]]) text('h1', s, x - 4, 46, fit(s, w));
+  },
+  3() {
+    stage.className = 'y'; const s = 1.72, X = 1222 - 870 * s, Y = 112, r = [X + 624 * s, Y + 30 * s, 246 * s, 134 * s];
+    const W = [X, Y, 896 * s, 344 * s]; pic('washer', 'o', W); pic('comic', 'o', [430, W[1] + W[3] + 24, 1080, 344]); pic('label', 'o', [500, W[1] - 24 - 400, 400, 400]); pic('chart', 'o', [924, W[1] - 24 - 400, 539, 400]); div(stage, px([0, 0, 1280, 800]) + 'background:rgba(255,214,10,.56)');
+    const c = div(stage, px(r) + 'overflow:hidden'); pic('washer', 'r', [W[0] - r[0], W[1] - r[1], W[2], W[3]], c);
+    div(stage, px([0, 0, 492, 800]) + 'background:#ffd60a'); frame(r, INK);
+    text('h1', 'Or drag<br>over any<br>part of<br>the page.', 60, 118, 75);
+    text('p', 'Video frames, backgrounds<br>and canvases too.', 64, 478);
+    ui('keys', { theme: 'dark' }, 62, 582, 4.1);
+  },
+  async 4() {
+    stage.className = 'k'; const s = 0.86, W = 1200, r = [(1280 - W * s) / 2, 150, W * s, 586];
+    const c = div(stage, px(r) + 'overflow:hidden;border-radius:10px'), win = ui('window', { theme: 'light' }, 0, 0, s, c);
+    win.style.width = W + 'px'; win.style.height = '1500px'; win.querySelector('.st-win-url').textContent = 'lepetitmatin.example/le-chat-de-7h12';
+    ARTICLE(win.querySelector('.st-win-page')).set(100, 1, 0);
+    const bar = ui('bar', { theme: 'dark', state: 'done' }, 0, 0, 1.25); UI.langs(bar, '🇫🇷 French', '🇬🇧 English'); bar.style.left = (1280 - bar.offsetWidth * 1.25) / 2 + 'px'; bar.style.top = r[1] + r[3] - 51 * 1.25 - 22 + 'px';
+    frame(r, '#fff'); const t = 'Or the whole page, in one click.'; text('h1', t, r[0] - 4, 50, fit(t, r[2]));
+  },
+  5() {
+    stage.className = 'y'; const r = [688, 136, 528, 528]; pic('meme', 'r', r); frame(r, INK);
+    text('h1', 'Free to use.<br>Smarter<br>with AI.', 60, 122, 82);
+    ui('switch-translator', { theme: 'dark', provider: 'local' }, 62, 432, 1.58);
+    text('p', 'Quick is free and needs no key.', 64, 532); text('p', 'AI reads memes, handwriting<br>and stylized fonts better.', 64, 580);
+  },
+  // spare: the list
+  6() {
+    stage.className = 'v'; const h = 560, w = h * 528 / 712, y = 176, s = h / 404, x = (1280 - w - 48 - 340 * s) / 2;
+    pic('snack', 'o', [x, y, w, h]); frame([x, y, w, h], '#fff');
+    const card = ui('card-poster', { theme: 'dark', view: 'list' }, x + w + 48, y, s); UI.langs(card, '🇯🇵 Japanese', '🇬🇧 English');
+    UI.rows(card, [['ポテトチップス', 'potato chips'], ['のりしお味', 'Seaweed flavor'], ['開けたら最後。', "When you open it, it's the end."], ['内容量 60g', 'Content volume 60g']]);
+    const row = card.querySelectorAll('.st-card-row')[2]; row.classList.add('is-copied'); row.style.setProperty('--copied', 1);
+    const b = row.getBoundingClientRect(); ui('pointer-copy', {}, b.left + b.width * .8, b.top + b.height * .62, 1.8);
+    const t = 'Every line, ready to copy.'; text('h1', t, x - 4, 60, fit(t, w + 48 + 340 * s));
+  },
+};
+(async () => {
+  await UI.ready; const F = document.fonts, abc = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,-éèàâêùîçÀ';
+  await Promise.all(['700 90px Archivo', '600 25px Archivo', ...[400, 600, 700].map((w) => w + ' 40px Newsreader'), ...[400, 500, 600, 700].map((w) => w + ' 15px Inter')].map((f) => F.load(f, abc)));
+  if (FACE?.[0]) { const all = Object.values(L).flat(2).filter((x) => typeof x === 'string').join(''); await new Promise((d) => { const l = document.querySelector(`link[href*="${FACE[0].replace(/ /g, '+')}"]`); if (l.sheet) d(); else l.onload = l.onerror = d; }); await Promise.all([400, 600, 700].map((w) => F.load(`${w} 40px "${FACE[0]}"`, all))); }
+  if (L) { const all = Object.values(L).flat(2).filter((x) => typeof x === 'string').join(''); await Promise.all(['700 90px Archivo', '600 25px Archivo', '600 40px Newsreader', '400 40px Newsreader', '700 40px Newsreader', ...[400, 500, 600, 700].map((w) => w + ' 15px Inter')].map((f) => F.load(f, all))); }
+  await (L ? LOCAL : SHOTS)[Q.get('shot') || 1]();
+  await F.ready; await Promise.all([...document.images].map((i) => i.decode())); window.shotReady = true;
+})().catch((e) => { window.shotError = String(e.stack || e); });
+</script></html>

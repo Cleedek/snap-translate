@@ -1,0 +1,5 @@
+# Made by store/video/v2/art/tool/translate.mjs from the .json and .png files here
+*.result.*
+*.wiped.png
+*.original.png
+*.local*

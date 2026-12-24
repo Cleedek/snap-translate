@@ -1,0 +1,37 @@
+{
+ "image": "meme-en.png",
+ "width": 528,
+ "source": "en",
+ "target": "de",
+ "blocks": [
+  {
+   "lines": [
+    {
+     "text": "4 IN THE MORNING",
+     "box": {
+      "x": 71.56,
+      "y": 40.15,
+      "w": 383.81,
+      "h": 45.05
+     }
+    }
+   ],
+   "translation": "4 UHR MORGENS"
+  },
+  {
+   "lines": [
+    {
+     "text": "TIME TO GET UP, CAN OPENER!",
+     "box": {
+      "x": 76.35,
+      "y": 473.32,
+      "w": 374.44,
+      "h": 29.52
+     }
+    }
+   ],
+   "translation": "Zeit aufzustehen, Dosenöffner!"
+  }
+ ],
+ "reader": "ai"
+}

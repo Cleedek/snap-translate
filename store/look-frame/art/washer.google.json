@@ -1,0 +1,2501 @@
+{
+ "vi": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Giặt nhanh",
+    "sv"
+   ],
+   [
+    "Khăn tắm",
+    "sv"
+   ],
+   [
+    "Một chiếc tất bị thiếu",
+    "sv"
+   ],
+   [
+    "Đồ lót",
+    "sv"
+   ],
+   [
+    "Rửa màu",
+    "sv"
+   ],
+   [
+    "rửa tay",
+    "sv"
+   ],
+   [
+    "Rửa tối",
+    "sv"
+   ],
+   [
+    "Tất",
+    "sv"
+   ],
+   [
+    "Bông",
+    "sv"
+   ]
+  ]
+ },
+ "cs": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Rychlé mytí",
+    "sv"
+   ],
+   [
+    "Ručníky",
+    "sv"
+   ],
+   [
+    "Chybí jedna ponožka",
+    "sv"
+   ],
+   [
+    "Spodní prádlo",
+    "sv"
+   ],
+   [
+    "Barevné mytí",
+    "sv"
+   ],
+   [
+    "Ruční mytí",
+    "sv"
+   ],
+   [
+    "Tmavé mytí",
+    "sv"
+   ],
+   [
+    "Ponožky",
+    "sv"
+   ],
+   [
+    "Bavlna",
+    "sv"
+   ]
+  ]
+ },
+ "sk": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Rýchle umývanie",
+    "sv"
+   ],
+   [
+    "Uteráky",
+    "sv"
+   ],
+   [
+    "Chýba jedna ponožka",
+    "sv"
+   ],
+   [
+    "Spodná bielizeň",
+    "sv"
+   ],
+   [
+    "Farebné umývanie",
+    "sv"
+   ],
+   [
+    "Ručné umývanie",
+    "sv"
+   ],
+   [
+    "Tmavé umývanie",
+    "sv"
+   ],
+   [
+    "Ponožky",
+    "sv"
+   ],
+   [
+    "Bavlna",
+    "sv"
+   ]
+  ]
+ },
+ "de": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Schnell waschen",
+    "sv"
+   ],
+   [
+    "Handtücher",
+    "sv"
+   ],
+   [
+    "Eine Socke fehlt",
+    "sv"
+   ],
+   [
+    "Unterwäsche",
+    "sv"
+   ],
+   [
+    "Farbwäsche",
+    "sv"
+   ],
+   [
+    "Handwäsche",
+    "sv"
+   ],
+   [
+    "Dunkle Waschung",
+    "sv"
+   ],
+   [
+    "Socken",
+    "sv"
+   ],
+   [
+    "Baumwolle",
+    "sv"
+   ]
+  ]
+ },
+ "fr": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Lavage rapide",
+    "sv"
+   ],
+   [
+    "Serviettes",
+    "sv"
+   ],
+   [
+    "Il manque une chaussette",
+    "sv"
+   ],
+   [
+    "Sous-vêtement",
+    "sv"
+   ],
+   [
+    "Lavage de couleur",
+    "sv"
+   ],
+   [
+    "Lavage à la main",
+    "sv"
+   ],
+   [
+    "Lavage foncé",
+    "sv"
+   ],
+   [
+    "Chaussettes",
+    "sv"
+   ],
+   [
+    "Coton",
+    "sv"
+   ]
+  ]
+ },
+ "es": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Lavado rápido",
+    "sv"
+   ],
+   [
+    "toallas",
+    "sv"
+   ],
+   [
+    "falta un calcetín",
+    "sv"
+   ],
+   [
+    "Ropa interior",
+    "sv"
+   ],
+   [
+    "lavado de color",
+    "sv"
+   ],
+   [
+    "Lavado de manos",
+    "sv"
+   ],
+   [
+    "Lavado oscuro",
+    "sv"
+   ],
+   [
+    "Medias",
+    "sv"
+   ],
+   [
+    "Algodón",
+    "sv"
+   ]
+  ]
+ },
+ "it": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Lavaggio rapido",
+    "sv"
+   ],
+   [
+    "Asciugamani",
+    "sv"
+   ],
+   [
+    "Manca un calzino",
+    "sv"
+   ],
+   [
+    "Biancheria intima",
+    "sv"
+   ],
+   [
+    "Lavaggio del colore",
+    "sv"
+   ],
+   [
+    "Lavare a mano",
+    "sv"
+   ],
+   [
+    "Lavaggio scuro",
+    "sv"
+   ],
+   [
+    "Calzini",
+    "sv"
+   ],
+   [
+    "Cotone",
+    "sv"
+   ]
+  ]
+ },
+ "pt": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Lavagem rápida",
+    "sv"
+   ],
+   [
+    "Toalhas",
+    "sv"
+   ],
+   [
+    "Falta uma meia",
+    "sv"
+   ],
+   [
+    "Roupa de baixo",
+    "sv"
+   ],
+   [
+    "Lavagem de cor",
+    "sv"
+   ],
+   [
+    "Lavar à mão",
+    "sv"
+   ],
+   [
+    "Lavagem escura",
+    "sv"
+   ],
+   [
+    "Meias",
+    "sv"
+   ],
+   [
+    "Algodão",
+    "sv"
+   ]
+  ]
+ },
+ "pl": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Szybkie pranie",
+    "sv"
+   ],
+   [
+    "Ręczniki",
+    "sv"
+   ],
+   [
+    "Brakuje jednej skarpetki",
+    "sv"
+   ],
+   [
+    "Bielizna",
+    "sv"
+   ],
+   [
+    "Pranie kolorowe",
+    "sv"
+   ],
+   [
+    "Prać ręcznie",
+    "sv"
+   ],
+   [
+    "Ciemne pranie",
+    "sv"
+   ],
+   [
+    "Skarpety",
+    "sv"
+   ],
+   [
+    "Bawełna",
+    "sv"
+   ]
+  ]
+ },
+ "hu": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Gyors mosás",
+    "sv"
+   ],
+   [
+    "Törölközők",
+    "sv"
+   ],
+   [
+    "Egy zokni hiányzik",
+    "sv"
+   ],
+   [
+    "Fehérnemű",
+    "sv"
+   ],
+   [
+    "Színes mosás",
+    "sv"
+   ],
+   [
+    "Kézi mosás",
+    "sv"
+   ],
+   [
+    "Sötét mosás",
+    "sv"
+   ],
+   [
+    "Zokni",
+    "sv"
+   ],
+   [
+    "Pamut",
+    "sv"
+   ]
+  ]
+ },
+ "uk": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Швидке прання",
+    "sv"
+   ],
+   [
+    "рушники",
+    "sv"
+   ],
+   [
+    "Не вистачає однієї шкарпетки",
+    "sv"
+   ],
+   [
+    "Нижня білизна",
+    "sv"
+   ],
+   [
+    "Змивка кольору",
+    "sv"
+   ],
+   [
+    "Ручне прання",
+    "sv"
+   ],
+   [
+    "Темне прання",
+    "sv"
+   ],
+   [
+    "Шкарпетки",
+    "sv"
+   ],
+   [
+    "Бавовна",
+    "sv"
+   ]
+  ]
+ },
+ "ru": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Быстрая стирка",
+    "sv"
+   ],
+   [
+    "Полотенца",
+    "sv"
+   ],
+   [
+    "Не хватает одного носка",
+    "sv"
+   ],
+   [
+    "Нижнее белье",
+    "sv"
+   ],
+   [
+    "Цветная стирка",
+    "sv"
+   ],
+   [
+    "Ручная стирка",
+    "sv"
+   ],
+   [
+    "Темная стирка",
+    "sv"
+   ],
+   [
+    "Носки",
+    "sv"
+   ],
+   [
+    "Хлопок",
+    "sv"
+   ]
+  ]
+ },
+ "bg": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Бързо измиване",
+    "sv"
+   ],
+   [
+    "Кърпи",
+    "sv"
+   ],
+   [
+    "Единият чорап липсва",
+    "sv"
+   ],
+   [
+    "Бельо",
+    "sv"
+   ],
+   [
+    "Цветно измиване",
+    "sv"
+   ],
+   [
+    "Ръчно пране",
+    "sv"
+   ],
+   [
+    "Тъмно измиване",
+    "sv"
+   ],
+   [
+    "Чорапи",
+    "sv"
+   ],
+   [
+    "Памук",
+    "sv"
+   ]
+  ]
+ },
+ "sr": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Брзо прање",
+    "sv"
+   ],
+   [
+    "Пешкири",
+    "sv"
+   ],
+   [
+    "Једна чарапа недостаје",
+    "sv"
+   ],
+   [
+    "Доње рубље",
+    "sv"
+   ],
+   [
+    "Цолор васх",
+    "sv"
+   ],
+   [
+    "Ручно прање",
+    "sv"
+   ],
+   [
+    "Тамно прање",
+    "sv"
+   ],
+   [
+    "Чарапе",
+    "sv"
+   ],
+   [
+    "Памук",
+    "sv"
+   ]
+  ]
+ },
+ "sl": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Hitro pranje",
+    "sv"
+   ],
+   [
+    "Brisače",
+    "sv"
+   ],
+   [
+    "Ena nogavica manjka",
+    "sv"
+   ],
+   [
+    "spodnje perilo",
+    "sv"
+   ],
+   [
+    "Barvno pranje",
+    "sv"
+   ],
+   [
+    "Ročno pranje",
+    "sv"
+   ],
+   [
+    "Temno pranje",
+    "sv"
+   ],
+   [
+    "Nogavice",
+    "sv"
+   ],
+   [
+    "Bombaž",
+    "sv"
+   ]
+  ]
+ },
+ "lt": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Greitas plovimas",
+    "sv"
+   ],
+   [
+    "Rankšluosčiai",
+    "sv"
+   ],
+   [
+    "Trūksta vienos kojinės",
+    "sv"
+   ],
+   [
+    "Apatiniai",
+    "sv"
+   ],
+   [
+    "Spalvų plovimas",
+    "sv"
+   ],
+   [
+    "Rankų plovimas",
+    "sv"
+   ],
+   [
+    "Tamsus plovimas",
+    "sv"
+   ],
+   [
+    "Kojinės",
+    "sv"
+   ],
+   [
+    "Medvilnė",
+    "sv"
+   ]
+  ]
+ },
+ "lv": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Ātra mazgāšana",
+    "sv"
+   ],
+   [
+    "Dvieļi",
+    "sv"
+   ],
+   [
+    "Trūkst vienas zeķes",
+    "sv"
+   ],
+   [
+    "Apakšveļa",
+    "sv"
+   ],
+   [
+    "Krāsu mazgāšana",
+    "sv"
+   ],
+   [
+    "Roku mazgāšana",
+    "sv"
+   ],
+   [
+    "Tumšā mazgāšana",
+    "sv"
+   ],
+   [
+    "Zeķes",
+    "sv"
+   ],
+   [
+    "Kokvilna",
+    "sv"
+   ]
+  ]
+ },
+ "et": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Kiire pesu",
+    "sv"
+   ],
+   [
+    "Käterätikud",
+    "sv"
+   ],
+   [
+    "Üks sokk on puudu",
+    "sv"
+   ],
+   [
+    "Aluspesu",
+    "sv"
+   ],
+   [
+    "Värvipesu",
+    "sv"
+   ],
+   [
+    "Käsipesu",
+    "sv"
+   ],
+   [
+    "Tume pesu",
+    "sv"
+   ],
+   [
+    "Sokid",
+    "sv"
+   ],
+   [
+    "Puuvill",
+    "sv"
+   ]
+  ]
+ },
+ "ca": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Rentat ràpid",
+    "sv"
+   ],
+   [
+    "Tovalloles",
+    "sv"
+   ],
+   [
+    "Falta un mitjó",
+    "sv"
+   ],
+   [
+    "Roba interior",
+    "sv"
+   ],
+   [
+    "Rentat de color",
+    "sv"
+   ],
+   [
+    "Rentat de mans",
+    "sv"
+   ],
+   [
+    "Rentat fosc",
+    "sv"
+   ],
+   [
+    "Mitjons",
+    "sv"
+   ],
+   [
+    "Cotó",
+    "sv"
+   ]
+  ]
+ },
+ "nl": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Snel wassen",
+    "sv"
+   ],
+   [
+    "Handdoeken",
+    "sv"
+   ],
+   [
+    "Eén sok ontbreekt",
+    "sv"
+   ],
+   [
+    "Ondergoed",
+    "sv"
+   ],
+   [
+    "Kleur wassen",
+    "sv"
+   ],
+   [
+    "Handwas",
+    "sv"
+   ],
+   [
+    "Donkere wassing",
+    "sv"
+   ],
+   [
+    "Sokken",
+    "sv"
+   ],
+   [
+    "Katoen",
+    "sv"
+   ]
+  ]
+ },
+ "sv": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Snabbtvätt",
+    "sv"
+   ],
+   [
+    "Handdukar",
+    "sv"
+   ],
+   [
+    "En strumpa saknas",
+    "sv"
+   ],
+   [
+    "Underkläder",
+    "sv"
+   ],
+   [
+    "Kulörtvätt",
+    "sv"
+   ],
+   [
+    "Handtvätt",
+    "sv"
+   ],
+   [
+    "Mörk tvätt",
+    "sv"
+   ],
+   [
+    "Strumpor",
+    "sv"
+   ],
+   [
+    "Bomull",
+    "sv"
+   ]
+  ]
+ },
+ "da": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Hurtig vask",
+    "sv"
+   ],
+   [
+    "Håndklæder",
+    "sv"
+   ],
+   [
+    "Der mangler en sok",
+    "sv"
+   ],
+   [
+    "Undertøj",
+    "sv"
+   ],
+   [
+    "Farvevask",
+    "sv"
+   ],
+   [
+    "Håndvask",
+    "sv"
+   ],
+   [
+    "Mørk vask",
+    "sv"
+   ],
+   [
+    "Sokker",
+    "sv"
+   ],
+   [
+    "Bomuld",
+    "sv"
+   ]
+  ]
+ },
+ "no": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Rask vask",
+    "sv"
+   ],
+   [
+    "Håndklær",
+    "sv"
+   ],
+   [
+    "En sokk mangler",
+    "sv"
+   ],
+   [
+    "Undertøy",
+    "sv"
+   ],
+   [
+    "Fargevask",
+    "sv"
+   ],
+   [
+    "Håndvask",
+    "sv"
+   ],
+   [
+    "Mørk vask",
+    "sv"
+   ],
+   [
+    "Sokker",
+    "sv"
+   ],
+   [
+    "Bomull",
+    "sv"
+   ]
+  ]
+ },
+ "fi": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Nopea pesu",
+    "sv"
+   ],
+   [
+    "Pyyhkeet",
+    "sv"
+   ],
+   [
+    "Yksi sukka puuttuu",
+    "sv"
+   ],
+   [
+    "Alusvaatteet",
+    "sv"
+   ],
+   [
+    "Väripesu",
+    "sv"
+   ],
+   [
+    "Käsinpesu",
+    "sv"
+   ],
+   [
+    "Tumma pesu",
+    "sv"
+   ],
+   [
+    "Sukat",
+    "sv"
+   ],
+   [
+    "Puuvilla",
+    "sv"
+   ]
+  ]
+ },
+ "el": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Γρήγορο πλύσιμο",
+    "sv"
+   ],
+   [
+    "Πετσέτες",
+    "sv"
+   ],
+   [
+    "Λείπει μια κάλτσα",
+    "sv"
+   ],
+   [
+    "Εσώρουχα",
+    "sv"
+   ],
+   [
+    "Πλύσιμο χρώματος",
+    "sv"
+   ],
+   [
+    "Πλύσιμο στο χέρι",
+    "sv"
+   ],
+   [
+    "Σκούρο πλύσιμο",
+    "sv"
+   ],
+   [
+    "Κάλτσες",
+    "sv"
+   ],
+   [
+    "Βαμβάκι",
+    "sv"
+   ]
+  ]
+ },
+ "tr": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Hızlı yıkama",
+    "sv"
+   ],
+   [
+    "Havlular",
+    "sv"
+   ],
+   [
+    "Bir çorap eksik",
+    "sv"
+   ],
+   [
+    "İç çamaşırı",
+    "sv"
+   ],
+   [
+    "Renkli yıkama",
+    "sv"
+   ],
+   [
+    "El yıkama",
+    "sv"
+   ],
+   [
+    "Koyu yıkama",
+    "sv"
+   ],
+   [
+    "Çorap",
+    "sv"
+   ],
+   [
+    "Pamuk",
+    "sv"
+   ]
+  ]
+ },
+ "ro": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Spălare rapidă",
+    "sv"
+   ],
+   [
+    "Prosoape",
+    "sv"
+   ],
+   [
+    "Lipsește o șosetă",
+    "sv"
+   ],
+   [
+    "Lenjerie de corp",
+    "sv"
+   ],
+   [
+    "Spălare de culoare",
+    "sv"
+   ],
+   [
+    "Spălare manuală",
+    "sv"
+   ],
+   [
+    "Spălare întunecată",
+    "sv"
+   ],
+   [
+    "Șosete",
+    "sv"
+   ],
+   [
+    "Bumbac",
+    "sv"
+   ]
+  ]
+ },
+ "hr": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Brzo pranje",
+    "sv"
+   ],
+   [
+    "Ručnici",
+    "sv"
+   ],
+   [
+    "Jedna čarapa nedostaje",
+    "sv"
+   ],
+   [
+    "Donje rublje",
+    "sv"
+   ],
+   [
+    "Ispiranje boje",
+    "sv"
+   ],
+   [
+    "Ručno pranje",
+    "sv"
+   ],
+   [
+    "Tamno pranje",
+    "sv"
+   ],
+   [
+    "Čarape",
+    "sv"
+   ],
+   [
+    "Pamuk",
+    "sv"
+   ]
+  ]
+ },
+ "zh-CN": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "快洗",
+    "sv"
+   ],
+   [
+    "毛巾",
+    "sv"
+   ],
+   [
+    "一只袜子不见了",
+    "sv"
+   ],
+   [
+    "内衣",
+    "sv"
+   ],
+   [
+    "彩洗",
+    "sv"
+   ],
+   [
+    "洗手",
+    "sv"
+   ],
+   [
+    "深色水洗",
+    "sv"
+   ],
+   [
+    "袜子",
+    "sv"
+   ],
+   [
+    "棉布",
+    "sv"
+   ]
+  ]
+ },
+ "zh-TW": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "快洗",
+    "sv"
+   ],
+   [
+    "毛巾",
+    "sv"
+   ],
+   [
+    "一隻襪子不見了",
+    "sv"
+   ],
+   [
+    "內衣",
+    "sv"
+   ],
+   [
+    "彩洗",
+    "sv"
+   ],
+   [
+    "洗手",
+    "sv"
+   ],
+   [
+    "深色洗",
+    "sv"
+   ],
+   [
+    "襪子",
+    "sv"
+   ],
+   [
+    "棉布",
+    "sv"
+   ]
+  ]
+ },
+ "ja": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "クイックウォッシュ",
+    "sv"
+   ],
+   [
+    "タオル",
+    "sv"
+   ],
+   [
+    "靴下が片方足りない",
+    "sv"
+   ],
+   [
+    "下着",
+    "sv"
+   ],
+   [
+    "カラーウォッシュ",
+    "sv"
+   ],
+   [
+    "手洗い",
+    "sv"
+   ],
+   [
+    "ダークウォッシュ",
+    "sv"
+   ],
+   [
+    "ソックス",
+    "sv"
+   ],
+   [
+    "コットン",
+    "sv"
+   ]
+  ]
+ },
+ "ko": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "빠른 세탁",
+    "sv"
+   ],
+   [
+    "수건",
+    "sv"
+   ],
+   [
+    "양말 하나가 없어졌어요",
+    "sv"
+   ],
+   [
+    "속옷",
+    "sv"
+   ],
+   [
+    "컬러 워시",
+    "sv"
+   ],
+   [
+    "손 세탁",
+    "sv"
+   ],
+   [
+    "다크워시",
+    "sv"
+   ],
+   [
+    "양말",
+    "sv"
+   ],
+   [
+    "면",
+    "sv"
+   ]
+  ]
+ },
+ "th": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "ซักด่วน",
+    "sv"
+   ],
+   [
+    "ผ้าเช็ดตัว",
+    "sv"
+   ],
+   [
+    "ถุงเท้าขาดไปหนึ่งอัน",
+    "sv"
+   ],
+   [
+    "ชุดชั้นใน",
+    "sv"
+   ],
+   [
+    "ล้างสี",
+    "sv"
+   ],
+   [
+    "ซักมือ",
+    "sv"
+   ],
+   [
+    "ล้างสีเข้ม",
+    "sv"
+   ],
+   [
+    "ถุงเท้า",
+    "sv"
+   ],
+   [
+    "ฝ้าย",
+    "sv"
+   ]
+  ]
+ },
+ "id": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Cuci cepat",
+    "sv"
+   ],
+   [
+    "Handuk",
+    "sv"
+   ],
+   [
+    "Satu kaus kaki hilang",
+    "sv"
+   ],
+   [
+    "Pakaian dalam",
+    "sv"
+   ],
+   [
+    "Pencucian warna",
+    "sv"
+   ],
+   [
+    "Dicuci dengan tangan",
+    "sv"
+   ],
+   [
+    "Cucian gelap",
+    "sv"
+   ],
+   [
+    "kaus kaki",
+    "sv"
+   ],
+   [
+    "Kapas",
+    "sv"
+   ]
+  ]
+ },
+ "ms": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Cepat basuh",
+    "sv"
+   ],
+   [
+    "Tuala",
+    "sv"
+   ],
+   [
+    "Satu stokin hilang",
+    "sv"
+   ],
+   [
+    "Seluar dalam",
+    "sv"
+   ],
+   [
+    "Cuci warna",
+    "sv"
+   ],
+   [
+    "Basuh tangan",
+    "sv"
+   ],
+   [
+    "Basuh gelap",
+    "sv"
+   ],
+   [
+    "stokin",
+    "sv"
+   ],
+   [
+    "Kapas",
+    "sv"
+   ]
+  ]
+ },
+ "tl": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Mabilis na hugasan",
+    "sv"
+   ],
+   [
+    "Mga tuwalya",
+    "sv"
+   ],
+   [
+    "Kulang ng isang medyas",
+    "sv"
+   ],
+   [
+    "Kasuotang panloob",
+    "sv"
+   ],
+   [
+    "Paghuhugas ng kulay",
+    "sv"
+   ],
+   [
+    "Paghuhugas ng kamay",
+    "sv"
+   ],
+   [
+    "Madilim na hugasan",
+    "sv"
+   ],
+   [
+    "Mga medyas",
+    "sv"
+   ],
+   [
+    "Cotton",
+    "sv"
+   ]
+  ]
+ },
+ "hi": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "त्वरित धुलाई",
+    "sv"
+   ],
+   [
+    "तौलिए",
+    "sv"
+   ],
+   [
+    "एक मोजा गायब है",
+    "sv"
+   ],
+   [
+    "अंडरवियर",
+    "sv"
+   ],
+   [
+    "रंग धोना",
+    "sv"
+   ],
+   [
+    "हाथ धोना",
+    "sv"
+   ],
+   [
+    "छाया में धुलाई",
+    "sv"
+   ],
+   [
+    "मोज़े",
+    "sv"
+   ],
+   [
+    "कपास",
+    "sv"
+   ]
+  ]
+ },
+ "bn": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "দ্রুত ধোয়া",
+    "sv"
+   ],
+   [
+    "তোয়ালে",
+    "sv"
+   ],
+   [
+    "একটি মোজা অনুপস্থিত",
+    "sv"
+   ],
+   [
+    "অন্তর্বাস",
+    "sv"
+   ],
+   [
+    "রঙ ধোয়া",
+    "sv"
+   ],
+   [
+    "হ্যান্ডওয়াশ",
+    "sv"
+   ],
+   [
+    "গাঢ় ধোয়া",
+    "sv"
+   ],
+   [
+    "মোজা",
+    "sv"
+   ],
+   [
+    "তুলা",
+    "sv"
+   ]
+  ]
+ },
+ "ar": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "غسيل سريع",
+    "sv"
+   ],
+   [
+    "المناشف",
+    "sv"
+   ],
+   [
+    "جورب واحد مفقود",
+    "sv"
+   ],
+   [
+    "الملابس الداخلية",
+    "sv"
+   ],
+   [
+    "غسل اللون",
+    "sv"
+   ],
+   [
+    "غسيل يدوي",
+    "sv"
+   ],
+   [
+    "غسل الظلام",
+    "sv"
+   ],
+   [
+    "الجوارب",
+    "sv"
+   ],
+   [
+    "قطن",
+    "sv"
+   ]
+  ]
+ },
+ "fa": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "شستشوی سریع",
+    "sv"
+   ],
+   [
+    "حوله",
+    "sv"
+   ],
+   [
+    "یک جوراب گم شده است",
+    "sv"
+   ],
+   [
+    "لباس زیر",
+    "sv"
+   ],
+   [
+    "شستشوی رنگی",
+    "sv"
+   ],
+   [
+    "شستشوی دست",
+    "sv"
+   ],
+   [
+    "شستشوی تیره",
+    "sv"
+   ],
+   [
+    "جوراب",
+    "sv"
+   ],
+   [
+    "پنبه",
+    "sv"
+   ]
+  ]
+ },
+ "he": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "כביסה מהירה",
+    "sv"
+   ],
+   [
+    "מגבות",
+    "sv"
+   ],
+   [
+    "חסר גרב אחד",
+    "sv"
+   ],
+   [
+    "תַחתוֹנִים",
+    "sv"
+   ],
+   [
+    "כביסה בצבע",
+    "sv"
+   ],
+   [
+    "שטיפת ידיים",
+    "sv"
+   ],
+   [
+    "כביסה כהה",
+    "sv"
+   ],
+   [
+    "גרביים",
+    "sv"
+   ],
+   [
+    "כּוּתנָה",
+    "sv"
+   ]
+  ]
+ },
+ "mr": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "जलद धुवा",
+    "sv"
+   ],
+   [
+    "टॉवेल",
+    "sv"
+   ],
+   [
+    "एक सॉक गायब आहे",
+    "sv"
+   ],
+   [
+    "अंडरवेअर",
+    "sv"
+   ],
+   [
+    "रंग धुवा",
+    "sv"
+   ],
+   [
+    "हात धुवा",
+    "sv"
+   ],
+   [
+    "गडद धुवा",
+    "sv"
+   ],
+   [
+    "मोजे",
+    "sv"
+   ],
+   [
+    "कापूस",
+    "sv"
+   ]
+  ]
+ },
+ "gu": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "ઝડપી ધોવા",
+    "sv"
+   ],
+   [
+    "ટુવાલ",
+    "sv"
+   ],
+   [
+    "એક મોજા ખૂટે છે",
+    "sv"
+   ],
+   [
+    "અન્ડરવેર",
+    "sv"
+   ],
+   [
+    "રંગ ધોવા",
+    "sv"
+   ],
+   [
+    "હેન્ડવોશ",
+    "sv"
+   ],
+   [
+    "ડાર્ક વોશ",
+    "sv"
+   ],
+   [
+    "મોજાં",
+    "sv"
+   ],
+   [
+    "કપાસ",
+    "sv"
+   ]
+  ]
+ },
+ "ta": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "விரைவாக கழுவுதல்",
+    "sv"
+   ],
+   [
+    "துண்டுகள்",
+    "sv"
+   ],
+   [
+    "ஒரு காலுறை காணவில்லை",
+    "sv"
+   ],
+   [
+    "உள்ளாடை",
+    "sv"
+   ],
+   [
+    "வண்ண கழுவுதல்",
+    "sv"
+   ],
+   [
+    "கைகழுவும்",
+    "sv"
+   ],
+   [
+    "இருண்ட கழுவுதல்",
+    "sv"
+   ],
+   [
+    "சாக்ஸ்",
+    "sv"
+   ],
+   [
+    "பருத்தி",
+    "sv"
+   ]
+  ]
+ },
+ "te": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "త్వరగా కడగడం",
+    "sv"
+   ],
+   [
+    "తువ్వాలు",
+    "sv"
+   ],
+   [
+    "ఒక గుంట లేదు",
+    "sv"
+   ],
+   [
+    "లోదుస్తులు",
+    "sv"
+   ],
+   [
+    "రంగు వాష్",
+    "sv"
+   ],
+   [
+    "హ్యాండ్ వాష్",
+    "sv"
+   ],
+   [
+    "డార్క్ వాష్",
+    "sv"
+   ],
+   [
+    "సాక్స్",
+    "sv"
+   ],
+   [
+    "పత్తి",
+    "sv"
+   ]
+  ]
+ },
+ "kn": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "ತ್ವರಿತ ತೊಳೆಯುವುದು",
+    "sv"
+   ],
+   [
+    "ಟವೆಲ್ಗಳು",
+    "sv"
+   ],
+   [
+    "ಒಂದು ಕಾಲುಚೀಲ ಕಾಣೆಯಾಗಿದೆ",
+    "sv"
+   ],
+   [
+    "ಒಳ ಉಡುಪು",
+    "sv"
+   ],
+   [
+    "ಬಣ್ಣ ತೊಳೆಯುವುದು",
+    "sv"
+   ],
+   [
+    "ಕೈತೊಳೆದುಕೊಳ್ಳಿ",
+    "sv"
+   ],
+   [
+    "ಡಾರ್ಕ್ ವಾಶ್",
+    "sv"
+   ],
+   [
+    "ಸಾಕ್ಸ್",
+    "sv"
+   ],
+   [
+    "ಹತ್ತಿ",
+    "sv"
+   ]
+  ]
+ },
+ "ml": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "വേഗം കഴുകുക",
+    "sv"
+   ],
+   [
+    "ടവലുകൾ",
+    "sv"
+   ],
+   [
+    "ഒരു സോക്‌സ് കാണാനില്ല",
+    "sv"
+   ],
+   [
+    "അടിവസ്ത്രം",
+    "sv"
+   ],
+   [
+    "കളർ വാഷ്",
+    "sv"
+   ],
+   [
+    "കൈകഴുകുക",
+    "sv"
+   ],
+   [
+    "ഇരുണ്ട കഴുകൽ",
+    "sv"
+   ],
+   [
+    "സോക്സ്",
+    "sv"
+   ],
+   [
+    "പരുത്തി",
+    "sv"
+   ]
+  ]
+ },
+ "sw": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "Kuosha haraka",
+    "sv"
+   ],
+   [
+    "Taulo",
+    "sv"
+   ],
+   [
+    "Soksi moja haipo",
+    "sv"
+   ],
+   [
+    "Nguo za ndani",
+    "sv"
+   ],
+   [
+    "Kuosha rangi",
+    "sv"
+   ],
+   [
+    "Kunawa mikono",
+    "sv"
+   ],
+   [
+    "Kuosha giza",
+    "sv"
+   ],
+   [
+    "Soksi",
+    "sv"
+   ],
+   [
+    "Pamba",
+    "sv"
+   ]
+  ]
+ },
+ "am": {
+  "texts": [
+   "Snabbtvätt",
+   "Handdukar",
+   "En strumpa saknas",
+   "Underkläder",
+   "Kulörtvätt",
+   "Handtvätt",
+   "Mörk tvätt",
+   "Strumpor",
+   "Bomull"
+  ],
+  "answers": [
+   [
+    "በፍጥነት መታጠብ",
+    "sv"
+   ],
+   [
+    "ፎጣዎች",
+    "sv"
+   ],
+   [
+    "አንድ ካልሲ ጠፍቷል",
+    "sv"
+   ],
+   [
+    "የውስጥ ሱሪ",
+    "sv"
+   ],
+   [
+    "የቀለም ማጠቢያ",
+    "sv"
+   ],
+   [
+    "የእጅ መታጠብ",
+    "sv"
+   ],
+   [
+    "ጨለማ መታጠብ",
+    "sv"
+   ],
+   [
+    "ካልሲዎች",
+    "sv"
+   ],
+   [
+    "ጥጥ",
+    "sv"
+   ]
+  ]
+ }
+}

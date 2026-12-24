@@ -1,0 +1,86 @@
+{
+ "am": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "ሁልጊዜ በጣም ቀደም ብሎ የነበረው ሰው",
+    "da"
+   ],
+   [
+    "ስለ መጠበቅ ልቦለድ",
+    "da"
+   ]
+  ]
+ },
+ "ta": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "எப்பொழுதும் மிக சீக்கிரமாக இருப்பவர்",
+    "da"
+   ],
+   [
+    "காத்திருப்பு பற்றிய ஒரு நாவல்",
+    "da"
+   ]
+  ]
+ },
+ "kn": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "ಅಕ್ಸೆಲ್ ವೆಂಟೆಗಾರ್ಡ್",
+    "da"
+   ],
+   [
+    "ಯಾವಾಗಲೂ ತುಂಬಾ ಮುಂಚೆಯೇ ಇರುವ ವ್ಯಕ್ತಿ",
+    "da"
+   ],
+   [
+    "ಕಾಯುವ ಬಗ್ಗೆ ಒಂದು ಕಾದಂಬರಿ",
+    "da"
+   ]
+  ]
+ },
+ "ml": {
+  "texts": [
+   "Aksel Ventegård",
+   "Manden, der altid kom for tidligt",
+   "En roman om at vente"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "എപ്പോഴും വളരെ നേരത്തെ ആയിരുന്ന മനുഷ്യൻ",
+    "da"
+   ],
+   [
+    "കാത്തിരിപ്പിനെക്കുറിച്ചുള്ള ഒരു നോവൽ",
+    "da"
+   ]
+  ]
+ }
+}

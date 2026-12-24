@@ -1,0 +1,56 @@
+{
+ "image": "book-w.png",
+ "width": 528,
+ "source": "da",
+ "target": "en",
+ "blocks": [
+  {
+   "lines": [
+    {
+     "text": "Aksel Ventegård",
+     "box": {
+      "x": 47.54,
+      "y": 38.58,
+      "w": 155.81,
+      "h": 25.44
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "Manden, der altid",
+     "box": {
+      "x": 47.52,
+      "y": 86.42,
+      "w": 348.77,
+      "h": 49.85
+     }
+    },
+    {
+     "text": "kom for tidligt",
+     "box": {
+      "x": 47.27,
+      "y": 137.94,
+      "w": 281.25,
+      "h": 53.45
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "En roman om at vente",
+     "box": {
+      "x": 48.78,
+      "y": 254.84,
+      "w": 208.12,
+      "h": 19.88
+     }
+    }
+   ]
+  }
+ ]
+}

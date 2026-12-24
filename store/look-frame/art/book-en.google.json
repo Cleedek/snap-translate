@@ -1,0 +1,44 @@
+{
+ "da": {
+  "texts": [
+   "Aksel Ventegård",
+   "The man who was always too early",
+   "A novel about waiting"
+  ],
+  "answers": [
+   [
+    "Aksel Ventegård",
+    "da"
+   ],
+   [
+    "Manden, der altid var for tidligt",
+    "en"
+   ],
+   [
+    "En roman om at vente",
+    "en"
+   ]
+  ]
+ },
+ "ar": {
+  "texts": [
+   "Aksel Ventegård",
+   "The man who was always too early",
+   "A novel about waiting"
+  ],
+  "answers": [
+   [
+    "أكسل فينتيجارد",
+    "da"
+   ],
+   [
+    "الرجل الذي كان دائما في وقت مبكر جدا",
+    "en"
+   ],
+   [
+    "رواية عن الانتظار",
+    "en"
+   ]
+  ]
+ }
+}

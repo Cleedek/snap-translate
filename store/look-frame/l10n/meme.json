@@ -1,0 +1,492 @@
+{
+ "sk": [
+  [
+   "4 UHR MORGENS",
+   "4 ráno"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Vstávaj, otvárač konzerv!"
+  ]
+ ],
+ "cs": [
+  [
+   "4 UHR MORGENS",
+   "4 HODINY RÁNO"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "VSTÁVEJ, OTEVÍRAČI KONZERV!"
+  ]
+ ],
+ "vi": [
+  [
+   "4 UHR MORGENS",
+   "4 giờ sáng"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Dậy đi, đồ mở lon!"
+  ]
+ ],
+ "es": [
+  [
+   "4 UHR MORGENS",
+   "Las 4 de la mañana"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "¡Levántate, abrelatas!"
+  ]
+ ],
+ "it": [
+  [
+   "4 UHR MORGENS",
+   "4 DEL MATTINO"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "SVEGLIATI, APRISCATOLE!"
+  ]
+ ],
+ "de": [
+  [
+   "4 IN THE MORNING",
+   "4 UHR MORGENS"
+  ],
+  [
+   "TIME TO GET UP, CAN OPENER!",
+   "Zeit aufzustehen, Dosenöffner!"
+  ]
+ ],
+ "fr": [
+  [
+   "4 UHR MORGENS",
+   "4 H DU MATIN"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "DEBOUT, OUVRE-BOÎTES !"
+  ]
+ ],
+ "pl": [
+  [
+   "4 UHR MORGENS",
+   "4 rano"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Wstawaj, otwieraczu puszek!"
+  ]
+ ],
+ "hu": [
+  [
+   "4 UHR MORGENS",
+   "Hajnali 4 óra"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Kelj fel, konzervnyitó!"
+  ]
+ ],
+ "pt": [
+  [
+   "4 UHR MORGENS",
+   "4 da manhã"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Acorda, abridor de latas!"
+  ]
+ ],
+ "ru": [
+  [
+   "4 UHR MORGENS",
+   "4 утра"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Подъём, открывашка!"
+  ]
+ ],
+ "uk": [
+  [
+   "4 UHR MORGENS",
+   "4 ранку"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Вставай, консервний відкривачу!"
+  ]
+ ],
+ "bg": [
+  [
+   "4 UHR MORGENS",
+   "4 ЧАСА СУТРИНТА"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "СТАВАЙ, КОНСЕРВЕН ОТВАРАЧКО!"
+  ]
+ ],
+ "sr": [
+  [
+   "4 UHR MORGENS",
+   "4 УЈУТРУ"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "УСТАЈ, ОТВАРАЧУ КОНЗЕРВИ!"
+  ]
+ ],
+ "lv": [
+  [
+   "4 UHR MORGENS",
+   "Četros no rīta"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Celies, konservu atvērēj!"
+  ]
+ ],
+ "lt": [
+  [
+   "4 UHR MORGENS",
+   "4 val. ryto"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Kelkis, konservų atidarytojau!"
+  ]
+ ],
+ "sl": [
+  [
+   "4 UHR MORGENS",
+   "4 ure zjutraj"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Vstani, odpiralec konzerv!"
+  ]
+ ],
+ "nl": [
+  [
+   "4 UHR MORGENS",
+   "4 UUR 'S OCHTENDS"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "OPSTAAN, BLIKOPENER!"
+  ]
+ ],
+ "et": [
+  [
+   "4 UHR MORGENS",
+   "KELL 4 HOMMIKUL"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "ÜLES, KONSERVIAVAJA!"
+  ]
+ ],
+ "ca": [
+  [
+   "4 UHR MORGENS",
+   "4 DE LA MATINADA"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "AIXECA'T, OBRIDOR DE LLAUNES!"
+  ]
+ ],
+ "sv": [
+  [
+   "4 UHR MORGENS",
+   "Klockan 4 på morgonen"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Upp med dig, konservöppnare!"
+  ]
+ ],
+ "da": [
+  [
+   "4 UHR MORGENS",
+   "KLOKKEN 4 OM MORGENEN"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "OP MED DIG, DOSEÅBNER!"
+  ]
+ ],
+ "fi": [
+  [
+   "4 UHR MORGENS",
+   "Kello 4 aamulla"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Ylös, tölkkinavaaja!"
+  ]
+ ],
+ "no": [
+  [
+   "4 UHR MORGENS",
+   "Klokka 4 om morgenen"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Opp med deg, boksåpner!"
+  ]
+ ],
+ "el": [
+  [
+   "4 UHR MORGENS",
+   "4 Η ΩΡΑ ΤΑ ΞΗΜΕΡΩΜΑΤΑ"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "ΞΥΠΝΑ, ΑΝΟΙΧΤΗΡΙ ΚΟΝΣΕΡΒΑΣ!"
+  ]
+ ],
+ "tr": [
+  [
+   "4 UHR MORGENS",
+   "Sabah 4'te"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Kalk bakalım, konserve açacağı!"
+  ]
+ ],
+ "ro": [
+  [
+   "4 UHR MORGENS",
+   "4 DIMINEAȚA"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "TREZEȘTE-TE, DESCHIZĂTORULE DE CONSERVE!"
+  ]
+ ],
+ "hr": [
+  [
+   "4 UHR MORGENS",
+   "4 SATA UJUTRO"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "USTAJ, OTVARAČU KONZERVI!"
+  ]
+ ],
+ "zh-CN": [
+  [
+   "4 UHR MORGENS",
+   "凌晨4点"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "起床啦，开罐器！"
+  ]
+ ],
+ "zh-TW": [
+  [
+   "4 UHR MORGENS",
+   "凌晨四點"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "起來啦，開罐器！"
+  ]
+ ],
+ "ko": [
+  [
+   "4 UHR MORGENS",
+   "새벽 4시"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "일어나, 통조림 따개!"
+  ]
+ ],
+ "ja": [
+  [
+   "4 UHR MORGENS",
+   "朝4時"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "起きろ、缶切り係！"
+  ]
+ ],
+ "id": [
+  [
+   "4 UHR MORGENS",
+   "Jam 4 pagi"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Bangun, pembuka kaleng!"
+  ]
+ ],
+ "ms": [
+  [
+   "4 UHR MORGENS",
+   "JAM 4 PAGI"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "BANGUN, PEMBUKA TIN!"
+  ]
+ ],
+ "th": [
+  [
+   "4 UHR MORGENS",
+   "ตี 4"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "ตื่นได้แล้ว ทาสเปิดกระป๋อง!"
+  ]
+ ],
+ "hi": [
+  [
+   "4 UHR MORGENS",
+   "सुबह के 4 बजे"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "उठो, मेरे डिब्बा खोलने वाले!"
+  ]
+ ],
+ "tl": [
+  [
+   "4 UHR MORGENS",
+   "4 NG UMAGA"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "Gising na, tagabukas ng lata!"
+  ]
+ ],
+ "ar": [
+  [
+   "4 UHR MORGENS",
+   "الساعة 4 فجرًا"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "استيقظ يا فتّاحة العلب!"
+  ]
+ ],
+ "bn": [
+  [
+   "4 UHR MORGENS",
+   "ভোর ৪টা"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "ওঠো, ক্যান-ওপেনার!"
+  ]
+ ],
+ "he": [
+  [
+   "4 UHR MORGENS",
+   "ארבע לפנות בוקר"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "קום, פותחן הקופסאות!"
+  ]
+ ],
+ "fa": [
+  [
+   "4 UHR MORGENS",
+   "ساعت ۴ صبح"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "پاشو، قوطی‌بازکن!"
+  ]
+ ],
+ "mr": [
+  [
+   "4 UHR MORGENS",
+   "पहाटे ४ वाजता"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "उठ, डबा उघडणाऱ्या!"
+  ]
+ ],
+ "kn": [
+  [
+   "4 UHR MORGENS",
+   "ಬೆಳಗಿನ ಜಾವ 4 ಗಂಟೆ"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "ಎದ್ದೇಳು, ಡಬ್ಬಿ ತೆರೆಯುವವನೇ!"
+  ]
+ ],
+ "ml": [
+  [
+   "4 UHR MORGENS",
+   "രാവിലെ 4 മണി"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "എഴുന്നേൽക്ക്, ടിൻ തുറപ്പുകാരാ!"
+  ]
+ ],
+ "gu": [
+  [
+   "4 UHR MORGENS",
+   "સવારે 4 વાગ્યે"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "ઊઠો, ડબ્બા ખોલનારા!"
+  ]
+ ],
+ "ta": [
+  [
+   "4 UHR MORGENS",
+   "காலை 4 மணி"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "எழுந்திரு, டின் திறப்பானே!"
+  ]
+ ],
+ "te": [
+  [
+   "4 UHR MORGENS",
+   "ఉదయం 4 గంటలు"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "లేవండి, డబ్బా ఓపెనర్!"
+  ]
+ ],
+ "sw": [
+  [
+   "4 UHR MORGENS",
+   "SAA KUMI ALFAJIRI"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "AMKA, EWE MFUNGUA MAKOPO!"
+  ]
+ ],
+ "am": [
+  [
+   "4 UHR MORGENS",
+   "ከሌሊቱ 10 ሰዓት"
+  ],
+  [
+   "AUFSTEHEN, DOSENÖFFNER!",
+   "ተነስ፣ አንተ ቆርቆሮ ከፋች!"
+  ]
+ ]
+}

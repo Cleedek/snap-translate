@@ -1,0 +1,34 @@
+{
+ "bn": {
+  "texts": [
+   "Frösche haben Vorfahrt",
+   "Nur nachts"
+  ],
+  "answers": [
+   [
+    "ব্যাঙের পথের অধিকার আছে",
+    "de"
+   ],
+   [
+    "শুধু রাতে",
+    "de"
+   ]
+  ]
+ },
+ "ms": {
+  "texts": [
+   "Frösche haben Vorfahrt",
+   "Nur nachts"
+  ],
+  "answers": [
+   [
+    "Katak mempunyai hak jalan",
+    "de"
+   ],
+   [
+    "Hanya pada waktu malam",
+    "de"
+   ]
+  ]
+ }
+}

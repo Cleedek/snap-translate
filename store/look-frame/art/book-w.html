@@ -1,0 +1,41 @@
+<!doctype html><html lang="da"><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=block">
+<style>body{margin:0}#p{position:relative;width:528px;height:712px;overflow:hidden;background:#f05a2a}svg{position:absolute;left:0;top:0}
+.t{position:absolute;color:#fbf0dc;font-family:"Hanken Grotesk"}</style>
+<div id="p" data-picture="book-w">
+<svg width="528" height="712" viewBox="0 0 528 712">
+<defs><linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset=".35" stop-color="#fff" stop-opacity=".16"/><stop offset=".6" stop-color="#000" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .05 0 0 0 0 0 0 0 0 .5 -.2"/></filter>
+<clipPath id="disc"><circle cx="318" cy="522" r="246"/></clipPath></defs>
+<rect width="528" height="712" fill="#f05a2a"/>
+<circle cx="318" cy="522" r="246" fill="#fbf0dc"/>
+<g clip-path="url(#disc)"><path d="M528 712H60L318 522L528 540Z" fill="#f3dfbd"/></g>
+<g id="ticks" fill="#1b1a1c"></g>
+<!-- minute hand, five to -->
+<g transform="translate(318 522) rotate(-30)"><path d="M-9 34L-5 -196H5L9 34Z" fill="#1b1a1c"/></g>
+<!-- hour hand, nearly three: the bench he waits on -->
+<g transform="translate(318 522) rotate(-2.500)"><path d="M-36 -11L170 -8V8L-36 11Z" fill="#1b1a1c"/></g>
+<circle cx="318" cy="522" r="17" fill="#1b1a1c"/><circle cx="318" cy="522" r="6" fill="#f05a2a"/>
+<!-- the man -->
+<g transform="translate(404 397)">
+ <path d="M10 113L44 111L74 110Q82 110 82 119L84 170H72L68 128L34 128Q12 128 10 113Z" fill="#2a4fb4"/>
+ <path d="M62 112Q72 111 73 120L75 166H64L58 130H34Z" fill="#1f3d92"/>
+ <path d="M70 168H86Q96 170 98 177H70ZM62 164H76Q86 166 88 173H62Z" fill="#1b1a1c"/>
+ <path d="M8 118Q0 84 12 62Q20 48 36 48Q52 48 56 64Q60 86 54 118Q30 124 8 118Z" fill="#1b1a1c"/>
+ <path d="M30 48L44 48L40 60L33 60Z" fill="#fbf0dc"/><path d="M36 54L40 57L39 78L35 82L33 76Z" fill="#f05a2a"/>
+ <path d="M26 70Q32 66 36 74L52 92L72 80Q78 78 79 83Q80 87 76 89L55 104Q50 107 45 103L26 84Q21 75 26 70Z" fill="#36353a"/>
+ <circle cx="77" cy="84" r="5.500" fill="#f2b38d"/><rect x="66" y="79.500" width="5" height="10" rx="1.500" transform="rotate(-28 68 84)" fill="#f7c948"/>
+ <path d="M26 28Q26 48 38 50Q52 50 53 36L58 35L53 28L52 20H26Z" fill="#f2b38d"/>
+ <circle cx="47" cy="30" r="1.800" fill="#1b1a1c"/><path d="M44 41Q48 42 51 40" stroke="#1b1a1c" stroke-width="1.600" fill="none" stroke-linecap="round"/>
+ <path d="M14 22Q38 15 66 23Q68 27 62 27Q38 21 18 27Q12 26 14 22Z" fill="#1b1a1c"/><path d="M23 21L25 5Q38 -2 53 6L55 21Q38 16 23 21Z" fill="#1b1a1c"/><path d="M23.500 18L24.200 13Q38 8 54.300 14L55 20Q38 14 23.500 18Z" fill="#f05a2a"/>
+</g>
+<g transform="translate(362 462)"><rect y="10" width="40" height="42" rx="5" fill="#f7c948"/><path d="M12 10V4Q12 1 15 1H25Q28 1 28 4V10" fill="none" stroke="#1b1a1c" stroke-width="3.500"/><path d="M0 24H40" stroke="#1b1a1c" stroke-width="2.500"/><rect x="17" y="20" width="6" height="9" rx="1.500" fill="#1b1a1c"/></g>
+<rect width="528" height="712" filter="url(#gr)" opacity=".28"/>
+<rect width="30" height="712" fill="url(#sp)"/><rect x="0" y="0" width="528" height="712" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="2"/>
+</svg>
+<div class="t" style="left:48px;top:36px;font-size:21px;font-weight:700">Aksel Ventegård</div>
+<div class="t" style="left:46px;top:82px;width:440px;font-size:46px;line-height:52px;font-weight:800;letter-spacing:-1px">Manden, der altid<br>kom for tidligt</div>
+<div class="t" style="left:48px;top:664px;width:180px;font-size:21px;line-height:26px;font-weight:700" id="sub"></div>
+<div class="t" style="left:48px;top:252px;font-size:21px;line-height:26px;font-weight:700">En roman om at vente</div>
+</div>
+<script>let s='';for(let i=0;i<60;i++){const b=i%5===0;s+=`<rect x="${b?-4.5:-1.2}" y="-232" width="${b?9:2.4}" height="${b?(i%15?26:38):10}" transform="translate(318 522) rotate(${i*6})"/>`}ticks.innerHTML=s;sub.remove()</script></html>

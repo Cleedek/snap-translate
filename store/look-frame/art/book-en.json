@@ -1,0 +1,65 @@
+{
+ "image": "book-en.png",
+ "width": 528,
+ "source": "en",
+ "target": "en",
+ "blocks": [
+  {
+   "lines": [
+    {
+     "text": "Aksel Ventegård",
+     "box": {
+      "x": 47.54,
+      "y": 38.58,
+      "w": 155.81,
+      "h": 25.44
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "The man who",
+     "box": {
+      "x": 44.91,
+      "y": 77.7,
+      "w": 313.01,
+      "h": 50.21
+     }
+    },
+    {
+     "text": "was always",
+     "box": {
+      "x": 45.26,
+      "y": 134.7,
+      "w": 264.88,
+      "h": 60.46
+     }
+    },
+    {
+     "text": "too early",
+     "box": {
+      "x": 44.94,
+      "y": 191.7,
+      "w": 210.67,
+      "h": 60.46
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "A novel about waiting",
+     "box": {
+      "x": 47.54,
+      "y": 254.84,
+      "w": 206.22,
+      "h": 24.18
+     }
+    }
+   ]
+  }
+ ]
+}

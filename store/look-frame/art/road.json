@@ -1,0 +1,43 @@
+{
+ "image": "road.png",
+ "width": 528,
+ "source": "de",
+ "target": "en",
+ "blocks": [
+  {
+   "lines": [
+    {
+     "text": "Kröten",
+     "box": {
+      "x": 200.9,
+      "y": 254.19,
+      "w": 126.72,
+      "h": 42.31
+     }
+    },
+    {
+     "text": "haben Vorfahrt",
+     "box": {
+      "x": 121.73,
+      "y": 301.65,
+      "w": 285.35,
+      "h": 40.85
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "Vor allem nachts",
+     "box": {
+      "x": 164.84,
+      "y": 381.86,
+      "w": 198.23,
+      "h": 25.6
+     }
+    }
+   ]
+  }
+ ]
+}
