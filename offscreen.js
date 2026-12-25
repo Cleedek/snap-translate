@@ -61,16 +61,38 @@ async function read(img) {
     const soft = { t: 'ť', d: 'ď', l: 'ľ', L: 'Ľ' };
     lines = lines.map((l) => ({ ...l, text: l.text.replace(/([tdlL])['’]/g, (m, c) => soft[c]) }));
   }
-  const box = ({ x0, y0, x1, y1 }) => [y0 / bmp.height, x0 / bmp.width, y1 / bmp.height, x1 / bmp.width].map((n) => Math.round(n * 1000));
-  return inBlocks(lines.filter((l) => /\p{L}/u.test(l.text) && (l.text.match(/[\p{L}\d]/gu) || []).length >= (/[\p{Script=Han}]/u.test(l.text) ? 1 : 2))
+  // Turkish capitals: "PAZARTESi" is "PAZARTESİ".
+  lines = lines.map((l) => ({ ...l, text: l.text.replace(/(?<=\p{Lu}{2})i(?!\p{Ll})/gu, 'İ') }));
+  const box = ({ x0, y0, x1, y1 }) => [y0 / bmp.height, x0 / bmp.width, y1 / bmp.height, x1 / bmp.width].map((n) => Math.round(n * 1e5) / 100);
+  const px = await SnapPixels.open(bmp);
+  // Fences, windows and patterns can look like a Chinese or Japanese sign or two. In a picture whose
+  // text is in other letters such a short line isn't text.
+  const signs = (t) => (t.match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/gu) || []).length;
+  const all = lines.map((l) => l.text).join(''), foreign = signs(all) < 0.2 * (all.match(/\p{L}/gu) || []).length;
+  // An icon can look like a letter or two (a book like "明", a radio like "Oo"). Real ones have strokes
+  // about as thick as that text has in any font, and are read with hardly a doubt.
+  const icon = (l) => {
+    if (l.px.tilt || (l.text.match(/[\p{L}\d]/gu) || []).length > 2 || l.confidence >= 95) return false;
+    const m = px.measure(box(l.px), l.text), s = m && SnapPixels.sample(l.text, 600, 'system-ui', m.y2 - m.y1, m.light);
+    return !s || m.thick < 0.55 * s.thick || m.thick > 2 * s.thick || m.soft > 0.42; // or of more colours than two
+  };
+  return inBlocks(lines.filter((l) => !icon(l) && !(foreign && signs(l.text) && l.text.length <= 4) && /\p{L}/u.test(l.text) && (l.text.match(/[\p{L}\d]/gu) || []).length >= (/[\p{Script=Han}]/u.test(l.text) ? 1 : 2))
     // A tilted line also says how tall it really is (its box is taller) and its slope (lib/typeset.js).
-    .map((l) => ({ lines: [{ text: l.text, box: box(l.px), ...(l.px.tilt && { tilt: { angle: l.px.tilt.angle, high: l.px.tilt.h / bmp.height } }) }] })), bmp.height / bmp.width);
+    .map((l) => ({ lines: [{ text: l.text, box: box(l.px), ...(l.px.tilt && { tilt: { angle: l.px.tilt.angle, high: l.px.tilt.h / bmp.height } }) }] })), bmp.height / bmp.width, px);
 }
 
 // Paragraphs of lines, as the readers give them, into blocks to translate, top to bottom.
-function inBlocks(paragraphs, ratio) {
+function inBlocks(paragraphs, ratio, px) {
+  // One text is in one colour, and nothing is drawn between its lines: a blue heading and the first
+  // item under it, or a name and the green "online", are two.
+  const inks = new Map(), ink = (l) => { if (!inks.has(l)) inks.set(l, px.colours(l.box)); return inks.get(l); };
+  const parted = (up, l) => {
+    if (!px || up.tilt || l.tilt) return false;
+    const a = ink(up), b = ink(l);
+    return (a.busy < 10 && b.busy < 10 && Math.hypot(...a.ink.map((v, i) => v - b.ink[i])) > 70) || px.ruled(up.box, l.box);
+  };
   return regroup(paragraphs, ratio)
-    .flatMap((lines) => flows(lines.map(({ text, box, tilt }) => ({ text, box, ...(tilt && { tilt }) })), ratio).map(blockOf))
+    .flatMap((lines) => flows(lines.map(({ text, box, tilt }) => ({ text, box, ...(tilt && { tilt }) })), ratio, parted).map(blockOf))
     .sort((a, b) => a.box[0] - b.box[0] || a.box[1] - b.box[1]);
 }
 
@@ -108,8 +130,40 @@ async function withTones(lines, bmp) {
     const r = read.get(l);
     if (!r || !r.text) return l;
     // In a Vietnamese picture Tesseract's reading, unless it is unsure. Elsewhere only with letters that prove it.
-    return (likely && r.confidence >= 60) || (VIET_TONED.test(r.text) && r.confidence >= 80) ? { ...l, text: r.text } : l;
+    // (at least every third word of real Vietnamese has one: a single "mỉ" in a Spanish line is a speck).
+    const toned = r.text.split(' ').filter((word) => VIET_TONED.test(word)).length;
+    return (likely && r.confidence >= 60) || (toned * 3 >= r.text.split(' ').length && r.confidence >= 80) ? { ...l, text: l.confidence >= 90 ? together(l.text, r.text) : r.text } : l;
   });
+}
+
+// Two readings of a Vietnamese line made into one. The fast reader is right about the letters it
+// knows and leaves out those it doesn't ("Ph bò tái"); Tesseract has them all but takes a round "a"
+// for "o" ("Phở bò tới"). Laid side by side letter by letter: what the fast one read stays, unless
+// Tesseract saw the same letter with more marks, and what it left out comes from Tesseract.
+function together(known, toned) {
+  const a = [...known.normalize('NFC')], b = [...toned.normalize('NFC')];
+  const parts = (c) => { const d = c.toLowerCase().replace('đ', 'd\u0335').normalize('NFD'); return { letter: d[0], marks: [...d.slice(1)] }; };
+  const like = (x, y) => (x === y ? 0 : parts(x).letter === parts(y).letter ? 0.1 : /\s/.test(x) || /\s/.test(y) ? 3 : 1.2);
+  const left = (c) => (VIET_TONED.test(c) ? 0.4 : /\s/.test(c) ? 0.5 : 1); // left out by the fast reader
+  const cost = Array.from({ length: a.length + 1 }, () => new Float32Array(b.length + 1));
+  for (let i = 0; i <= a.length; i++) for (let j = 0; j <= b.length; j++) {
+    if (!i && !j) continue;
+    cost[i][j] = Math.min(
+      i && j ? cost[i - 1][j - 1] + like(a[i - 1], b[j - 1]) : Infinity,
+      i ? cost[i - 1][j] + 1 : Infinity,
+      j ? cost[i][j - 1] + left(b[j - 1]) : Infinity);
+  }
+  let out = '';
+  const same = (x, y) => Math.abs(x - y) < 1e-3;
+  for (let i = a.length, j = b.length; i || j;) {
+    if (i && j && same(cost[i][j], cost[i - 1][j - 1] + like(a[i - 1], b[j - 1]))) {
+      const x = parts(a[--i]), y = parts(b[--j]);
+      // The same letter with a tone the fast one doesn't know (it takes "ả" for "à"), or with more marks.
+      out = (x.letter === y.letter && (VIET_TONED.test(b[j]) || x.marks.every((m) => y.marks.includes(m))) ? b[j] : a[i]) + out;
+    } else if (j && same(cost[i][j], cost[i][j - 1] + left(b[j - 1]))) out = b[--j] + out;
+    else { i--; if (/[\p{L}\d]/u.test(a[i])) out = a[i] + out; }
+  }
+  return out.replace(/\s+/g, ' ').trim();
 }
 
 // One line on its own as Tesseract likes it: dark on light, in grey, with a margin. As grey pixels (PGM).
@@ -165,13 +219,17 @@ async function readSlowly(img, bytes, bmp) {
 // The two readings cut one text into paragraphs differently, so a headline's two lines can
 // arrive apart. Paragraphs that follow closely, same size and one under the other, go together
 // here; flows then decides what really belongs together.
+// How tall a line is, for comparing it with its neighbours. Two marks on one letter ("mỗi") make a
+// line stand a quarter taller than the same size without them.
+const heightOf = (l, ratio) => (l.box[2] - l.box[0]) * ratio * (/\p{L}[\u0300-\u0314]{2}/u.test(l.text.normalize('NFD').replace(/[\u031b\u0323]/g, '')) ? 0.76 : 1);
+
 function regroup(paragraphs, ratio) {
-  const high = (l) => (l.box[2] - l.box[0]) * ratio;
+  const high = (l) => heightOf(l, ratio);
   const groups = [];
   for (const p of [...paragraphs].sort((a, b) => a.lines[0].box[0] - b.lines[0].box[0])) {
     const follows = groups.find((g) => {
       const up = g.at(-1), l = p.lines[0], tall = Math.max(high(up), high(l));
-      return Math.abs(high(up) - high(l)) < 0.35 * tall && l.box[0] >= up.box[2] - 0.2 * (up.box[2] - up.box[0])
+      return Math.abs(high(up) - high(l)) < 0.35 * tall && l.box[0] >= up.box[2] - 0.45 * (up.box[2] - up.box[0])
         && (l.box[0] - up.box[2]) * ratio < 0.9 * tall && l.box[1] < up.box[3] && up.box[1] < l.box[3];
     });
     if (follows) follows.push(...p.lines);
@@ -186,8 +244,8 @@ function regroup(paragraphs, ratio) {
 // language. A line continues the one above when it is close and the same size, and its first
 // word wouldn't have fitted on the line above, the way wrapping works. A short centred stack
 // is a headline. "ratio" turns a height into the width units of the boxes.
-function flows(lines, ratio) {
-  const high = (l) => (l.box[2] - l.box[0]) * ratio, wide = (l) => l.box[3] - l.box[1];
+function flows(lines, ratio, parted = () => false) {
+  const high = (l) => heightOf(l, ratio), wide = (l) => l.box[3] - l.box[1];
   const column = Math.max(...lines.map(wide));
   const caps = (s) => s === s.toLocaleUpperCase();
   const out = [[lines[0]]];
@@ -210,7 +268,7 @@ function flows(lines, ratio) {
     const number = (x) => /^\d\S*( \p{L}{1,3}|\s?\p{Sc})?$/u.test(x.text);
     if (number(up) && number(l)) { out.push([l]); continue; }
     const centred = Math.abs(up.box[1] + up.box[3] - l.box[1] - l.box[3]) / 2 < 0.5 * tall && Math.abs(up.box[1] - l.box[1]) > 0.5 * tall;
-    if (close && (((fellOff || closes) && !finished && !startsNew) || (centred && lines.length <= 3 && !finished))) out.at(-1).push(l);
+    if (close && !parted(up, l) && (((fellOff || closes) && !finished && !startsNew) || (centred && lines.length <= 3 && !finished))) out.at(-1).push(l);
     else out.push([l]);
   }
   return out;

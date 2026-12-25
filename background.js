@@ -141,7 +141,15 @@ chrome.runtime.onMessageExternal.addListener((msg, sender, reply) => {
 // ---------- screenshot, cropped to the area ----------
 
 async function capture(windowId, rect, vw) {
-  const shot = await chrome.tabs.captureVisibleTab(windowId, { format: 'png' });
+  // JPEG at full quality: Chrome packs it five times faster than PNG, which was the longest part of
+  // the whole wait, and at this quality only the colour right at the letters' edges differs a little.
+  const shoot = () => chrome.tabs.captureVisibleTab(windowId, { format: 'jpeg', quality: 100 });
+  // Chrome allows two a second: someone translating picture after picture waits a moment instead of getting an error.
+  const shot = await shoot().catch(async (e) => {
+    if (!/MAX_CAPTURE/.test(e.message)) throw e;
+    await new Promise((done) => setTimeout(done, 1000));
+    return shoot();
+  });
   const bmp = await createImageBitmap(await (await fetch(shot)).blob());
   const k = bmp.width / vw; // screen pixels per CSS pixel (Retina, page zoom, trackpad zoom)
   const sx = Math.max(0, Math.round(rect.x * k));
@@ -435,12 +443,13 @@ const GOOGLE_URL = 'https://translate.googleapis.com/translate_a/t?client=gtx&sl
 // through a moment later: asked up to three times before the translation fails.
 async function askGoogle(body, target) {
   let r;
-  for (const wait of [1000, 3000, 0]) {
+  // An answer takes a fraction of a second. A request that hangs is asked again soon, not after half a minute.
+  for (const [wait, limit] of [[1000, 8000], [3000, 12000], [0, 30000]]) {
     let err = null;
     try {
-      r = await fetch(GOOGLE_URL + encodeURIComponent(target), { method: 'POST', body, signal: AbortSignal.timeout(30000) });
+      r = await fetch(GOOGLE_URL + encodeURIComponent(target), { method: 'POST', body, signal: AbortSignal.timeout(limit) });
     } catch (e) { err = e; }
-    if (wait && (err ? err.name !== 'TimeoutError' : r.status >= 500)) { await new Promise((done) => setTimeout(done, wait)); continue; }
+    if (wait && (err || r.status >= 500)) { await new Promise((done) => setTimeout(done, wait)); continue; }
     if (err) throw new Error(t('Can’t reach Google Translate. Check your connection.'));
     break;
   }
