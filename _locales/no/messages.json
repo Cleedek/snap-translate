@@ -3,7 +3,7 @@
     "message": "Snap Translate"
   },
   "extDescription": {
-    "message": "Oversetter teksten i bilder der den står, eller hele siden med ett klikk. Høyreklikk på et bilde, eller dra over en del av siden."
+    "message": "Oversetter teksten i bilder der den står, eller hele siden på én gang. Høyreklikk på et bilde, eller dra over en del av siden."
   },
   "cmdSelect": {
     "message": "Velg et område å oversette"

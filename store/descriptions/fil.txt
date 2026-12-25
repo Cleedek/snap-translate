@@ -4,7 +4,7 @@ Wala nang screenshot, save, upload sa AI, basa, at balik. I-right-click ang isan
 
 ★ MGA TAMPOK
 ★ I-right-click ang isang larawan at piliin ang "Isalin ang larawan", o i-drag sa anumang bahagi ng page
-★ Bago: isalin ang buong page sa isang click, at pinapaganda ng AI ang mabilis na draft ng Google habang nagbabasa ka
+★ Bago: isalin ang buong page nang minsanan, at pinapaganda ng AI ang mabilis na draft ng Google habang nagbabasa ka
 ★ Ang totoong teksto sa page ay isinasalin sa mismong page, kaya nananatili ang layout, mga link, at mga bold na salita nito
 ★ Diretso sa larawan ang salin, kung saan naroon ang orihinal na teksto
 ★ Mas gusto ng listahan? Makita ang bawat linya sa tabi ng larawan at i-click para kopyahin

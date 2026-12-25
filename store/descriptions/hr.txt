@@ -4,7 +4,7 @@ Gotovo je sa snimkama zaslona, spremanjem, učitavanjem u AI, čitanjem i vraća
 
 ★ NAJVAŽNIJE
 ★ Desnom tipkom kliknite sliku i odaberite "Prevedi sliku" ili povucite preko bilo kojeg dijela stranice
-★ Novo: prevedite cijelu stranicu jednim klikom, a AI poboljšava Googleov brzi nacrt dok čitate
+★ Novo: prevedite cijelu stranicu odjednom, a AI poboljšava Googleov brzi nacrt dok čitate
 ★ Pravi tekst na stranici prevodi se u samoj stranici, pa zadržava raspored, poveznice i podebljane riječi
 ★ Prijevod ide izravno na sliku, ondje gdje je bio izvorni tekst
 ★ Više volite popis? Vidite svaki redak pokraj slike i kopirate ga klikom

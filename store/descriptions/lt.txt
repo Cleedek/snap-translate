@@ -4,7 +4,7 @@ Užteks "ekrano kopija, išsaugoti, įkelti į DI, perskaityti, grįžti". Spust
 
 ★ SVARBIAUSIA
 ★ Dešiniuoju pelės mygtuku spustelėk paveikslėlį ir pasirink "Išversti paveikslėlį" arba pažymėk pele bet kurią puslapio dalį
-★ Nauja: išversk visą puslapį vienu spustelėjimu, o DI pagerina greitą Google juodraštį, kol skaitai
+★ Nauja: išversk visą puslapį vienu kartu, o DI pagerina greitą Google juodraštį, kol skaitai
 ★ Tikras puslapio tekstas verčiamas pačiame puslapyje, todėl išlaiko išdėstymą, nuorodas ir paryškintus žodžius
 ★ Vertimas atsiduria tiesiai paveikslėlyje, ten, kur buvo originalus tekstas
 ★ Patogiau sąrašu? Kiekviena eilutė šalia paveikslėlio, spustelėk ją ir nukopijuosi

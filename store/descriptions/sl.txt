@@ -4,7 +4,7 @@ Dovolj je "posnetek zaslona, shrani, naloži v AI, preberi, vrni se". Z desnim k
 
 ★ NAJPOMEMBNEJŠE
 ★ Z desnim klikom na sliko izberi "Prevedi sliko" ali povleci čez kateri koli del strani
-★ Novo: prevedi celo stran z enim klikom, AI pa med branjem izboljša Googlov hitri osnutek
+★ Novo: prevedi celo stran naenkrat, AI pa med branjem izboljša Googlov hitri osnutek
 ★ Pravo besedilo na strani se prevede kar v strani, zato ohrani postavitev, povezave in krepke besede
 ★ Prevod gre naravnost na sliko, tja, kjer je bilo izvirno besedilo
 ★ Ti je ljubši seznam? Vsaka vrstica ob sliki, klikni vrstico, da jo kopiraš

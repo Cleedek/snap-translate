@@ -4,7 +4,7 @@ Tiada lagi tangkap layar, simpan, muat naik ke AI, baca dan kembali semula. Klik
 
 ★ SOROTAN
 ★ Klik kanan pada gambar dan pilih "Terjemah gambar", atau seret di mana-mana bahagian halaman
-★ Baharu: terjemah seluruh halaman dengan satu klik, dan AI menambah baik draf pantas Google semasa anda membaca
+★ Baharu: terjemah seluruh halaman sekali gus, dan AI menambah baik draf pantas Google semasa anda membaca
 ★ Teks sebenar pada halaman diterjemah dalam halaman itu sendiri, jadi susun atur, pautan dan perkataan tebalnya kekal
 ★ Terjemahan terus masuk ke dalam gambar, di tempat teks asal
 ★ Lebih suka senarai? Lihat setiap baris di sebelah gambar dan klik untuk menyalinnya

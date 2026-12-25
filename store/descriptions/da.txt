@@ -4,7 +4,7 @@ Slut med skærmbillede, gem, upload til en AI, læs og gå tilbage. Højreklik p
 
 ★ HØJDEPUNKTERNE
 ★ Højreklik på et billede og vælg "Oversæt billede", eller træk hen over en hvilken som helst del af siden
-★ Nyt: oversæt en hel side med ét klik, og AI gør Googles hurtige udkast bedre, mens du læser
+★ Nyt: oversæt en hel side på én gang, og AI gør Googles hurtige udkast bedre, mens du læser
 ★ Rigtig tekst på siden oversættes i selve siden, så den beholder sit layout, sine links og fede ord
 ★ Oversættelsen havner direkte på billedet, hvor den oprindelige tekst stod
 ★ Hellere en liste? Se hver linje ved siden af billedet, og klik for at kopiere den

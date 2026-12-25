@@ -4,7 +4,7 @@ Se acabó hacer captura, guardar, subir a una IA, leer y volver. Haz clic derech
 
 ★ LO MÁS DESTACADO
 ★ Haz clic derecho en una imagen y elige "Traducir imagen", o arrastra sobre cualquier parte de la página
-★ Novedad: traduce una página entera con un clic, y la IA mejora el borrador rápido de Google mientras lees
+★ Novedad: traduce una página entera de una vez, y la IA mejora el borrador rápido de Google mientras lees
 ★ El texto real de la página se traduce dentro de la propia página, así conserva su diseño, sus enlaces y sus negritas
 ★ La traducción va directamente a la imagen, donde estaba el texto original
 ★ ¿Prefieres una lista? Mira cada línea junto a la imagen y haz clic para copiarla

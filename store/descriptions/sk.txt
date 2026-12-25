@@ -4,7 +4,7 @@ Už žiadne screenshoty, ukladanie, nahrávanie do AI, čítanie a návrat spä�
 
 ★ TO HLAVNÉ
 ★ Klikni pravým na obrázok a zvoľ "Preložiť obrázok", alebo ťahaj cez akúkoľvek časť stránky
-★ Novinka: prelož celú stránku jedným kliknutím a AI počas čítania vylepší rýchly koncept od Googlu
+★ Novinka: prelož celú stránku naraz a AI počas čítania vylepší rýchly koncept od Googlu
 ★ Skutočný text na stránke sa preloží priamo v stránke, takže si zachová rozloženie, odkazy aj tučné slová
 ★ Preklad ide priamo do obrázka, tam, kde bol pôvodný text
 ★ Radšej zoznam? Uvidíš každý riadok vedľa obrázka a kliknutím ho skopíruješ

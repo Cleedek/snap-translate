@@ -4,7 +4,7 @@ Slut med skärmdump, spara, ladda upp till en AI, läsa och gå tillbaka. Höger
 
 ★ HÖJDPUNKTERNA
 ★ Högerklicka på en bild och välj "Översätt bild", eller dra över valfri del av sidan
-★ Nytt: översätt en hel sida med ett klick, och AI gör Googles snabba utkast bättre medan du läser
+★ Nytt: översätt en hel sida på en gång, och AI gör Googles snabba utkast bättre medan du läser
 ★ Riktig text på sidan översätts i själva sidan, så layout, länkar och fetstil finns kvar
 ★ Översättningen hamnar direkt i bilden, där originaltexten stod
 ★ Hellre en lista? Se varje rad bredvid bilden och klicka för att kopiera den

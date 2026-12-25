@@ -4,7 +4,7 @@ Basta screenshot, salvataggi, caricamenti su un’IA, lettura e ritorno. Clic de
 
 ★ IN BREVE
 ★ Clic destro su un’immagine e scegli "Traduci immagine", oppure trascina su qualsiasi parte della pagina
-★ Novità: traduci un’intera pagina con un clic, e l’IA migliora la bozza rapida di Google mentre leggi
+★ Novità: traduci un’intera pagina in una volta sola, e l’IA migliora la bozza rapida di Google mentre leggi
 ★ Il vero testo della pagina viene tradotto nella pagina stessa, così mantiene impaginazione, link e parole in grassetto
 ★ La traduzione va direttamente sull’immagine, dove c’era il testo originale
 ★ Preferisci un elenco? Vedi ogni riga accanto all’immagine e cliccala per copiarla

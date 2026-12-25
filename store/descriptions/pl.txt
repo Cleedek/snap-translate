@@ -4,7 +4,7 @@ Koniec ze zrzutem ekranu, zapisywaniem, wrzucaniem do AI, czytaniem i powrotem. 
 
 ★ NAJWAŻNIEJSZE
 ★ Kliknij obraz prawym przyciskiem i wybierz "Przetłumacz obraz" albo przeciągnij po dowolnej części strony
-★ Nowość: przetłumacz całą stronę jednym kliknięciem, a AI ulepsza szybki szkic Google, gdy czytasz
+★ Nowość: przetłumacz całą stronę za jednym razem, a AI ulepsza szybki szkic Google, gdy czytasz
 ★ Prawdziwy tekst na stronie jest tłumaczony w samej stronie, więc zachowuje układ, linki i pogrubione słowa
 ★ Tłumaczenie trafia prosto na obraz, tam, gdzie był oryginalny tekst
 ★ Wolisz listę? Zobacz każdą linijkę obok obrazu i kliknij, by ją skopiować

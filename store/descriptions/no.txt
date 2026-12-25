@@ -4,7 +4,7 @@ Slutt på skjermbilde, lagre, laste opp til en KI, lese og gå tilbake. Høyrekl
 
 ★ HØYDEPUNKTENE
 ★ Høyreklikk på et bilde og velg "Oversett bilde", eller dra over en hvilken som helst del av siden
-★ Nytt: oversett en hel side med ett klikk, og KI gjør Googles raske utkast bedre mens du leser
+★ Nytt: oversett en hel side på én gang, og KI gjør Googles raske utkast bedre mens du leser
 ★ Ekte tekst på siden oversettes i selve siden, så den beholder oppsett, lenker og fete ord
 ★ Oversettelsen havner rett på bildet, der originalteksten sto
 ★ Heller en liste? Se hver linje ved siden av bildet, og klikk for å kopiere den

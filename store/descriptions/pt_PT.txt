@@ -4,7 +4,7 @@ Acabou-se a captura de ecrã, guardar, enviar para uma IA, ler e voltar. Clique 
 
 ★ OS DESTAQUES
 ★ Clique com o botão direito numa imagem e escolha "Traduzir imagem", ou arraste sobre qualquer parte da página
-★ Novo: traduza uma página inteira com um clique, e a IA melhora o rascunho rápido do Google enquanto lê
+★ Novo: traduza uma página inteira de uma só vez, e a IA melhora o rascunho rápido do Google enquanto lê
 ★ O texto real da página é traduzido na própria página, mantendo o esquema, as ligações e as palavras a negrito
 ★ A tradução vai diretamente para a imagem, onde estava o texto original
 ★ Prefere uma lista? Veja cada linha ao lado da imagem e clique para a copiar

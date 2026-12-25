@@ -4,7 +4,7 @@ Prou de "captura, desa, puja-ho a una IA, llegeix, torna". Fes clic amb el botó
 
 ★ EL MÉS IMPORTANT
 ★ Fes clic amb el botó dret sobre una imatge i tria "Tradueix la imatge", o arrossega per sobre de qualsevol part de la pàgina
-★ Novetat: tradueix una pàgina sencera amb un clic, i la IA millora l'esborrany ràpid de Google mentre llegeixes
+★ Novetat: tradueix una pàgina sencera de cop, i la IA millora l'esborrany ràpid de Google mentre llegeixes
 ★ El text real de la pàgina es tradueix dins la mateixa pàgina, així conserva el disseny, els enllaços i les paraules en negreta
 ★ La traducció va directament a la imatge, on hi havia el text original
 ★ Prefereixes una llista? Cada línia al costat de la imatge, fes-hi clic per copiar-la

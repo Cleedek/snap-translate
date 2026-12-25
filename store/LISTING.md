@@ -59,7 +59,7 @@ Původně: připraveno pro první odeslání Snap Translate 1.1.0, až obchod po
 **Name:** Snap Translate (z `_locales`, v každém jazyce zvlášť)
 
 **Summary / short description:** z `_locales/<jazyk>/messages.json` (`extDescription`), obchod ho bere z balíčku. EN:
-Translate text in pictures right where it is, or the whole page in one click. Right-click a picture or drag over any part.
+Translate text in pictures right where it is, or the whole page in one go. Right-click a picture or drag over any part.
 
 **Category:** Tools (alternative: Accessibility)
 

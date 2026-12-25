@@ -4,7 +4,7 @@ Kein Screenshot, Speichern, Hochladen in eine KI, Lesen und Zurückkehren mehr. 
 
 ★ DAS WICHTIGSTE
 ★ Rechtsklick auf ein Bild und "Bild übersetzen" wählen, oder über einen beliebigen Teil der Seite ziehen
-★ Neu: eine ganze Seite mit einem Klick übersetzen, und die KI verbessert den schnellen Entwurf von Google, während du liest
+★ Neu: eine ganze Seite auf einmal übersetzen, und die KI verbessert den schnellen Entwurf von Google, während du liest
 ★ Echter Text auf der Seite wird in der Seite selbst übersetzt, so bleiben Layout, Links und fette Wörter erhalten
 ★ Die Übersetzung landet direkt im Bild, wo der Originaltext stand
 ★ Lieber eine Liste? Sieh jede Zeile neben dem Bild und kopier sie mit einem Klick

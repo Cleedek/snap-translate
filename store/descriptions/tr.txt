@@ -4,7 +4,7 @@ Ekran görüntüsü alıp kaydetmek, bir yapay zekâya yüklemek, okuyup geri d�
 
 ★ ÖNE ÇIKANLAR
 ★ Bir resme sağ tıklayıp "Resmi çevir"i seçin ya da sayfanın herhangi bir yerini sürükleyin
-★ Yeni: tüm sayfayı tek tıkla çevirin; siz okurken yapay zekâ Google'ın hızlı taslağını iyileştirir
+★ Yeni: tüm sayfayı tek seferde çevirin; siz okurken yapay zekâ Google'ın hızlı taslağını iyileştirir
 ★ Sayfadaki gerçek metin sayfanın içinde çevrilir, böylece düzeni, bağlantıları ve kalın kelimeleri korunur
 ★ Çeviri doğrudan resme, orijinal yazının olduğu yere gider
 ★ Liste mi tercih edersiniz? Her satırı resmin yanında görün ve kopyalamak için tıklayın

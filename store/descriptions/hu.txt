@@ -4,7 +4,7 @@ Nincs több képernyőkép, mentés, feltöltés egy MI-be, olvasás és visszat
 
 ★ A LÉNYEG
 ★ Kattints jobb gombbal egy képre és válaszd a "Kép fordítása" lehetőséget, vagy húzd az egeret az oldal bármely része fölé
-★ Új: fordíts le egy egész oldalt egy kattintással, és az MI olvasás közben feljavítja a Google gyors vázlatát
+★ Új: fordíts le egy egész oldalt egyszerre, és az MI olvasás közben feljavítja a Google gyors vázlatát
 ★ Az oldalon lévő valódi szöveg magában az oldalban fordítódik le, így megmarad az elrendezése, a linkjei és a félkövér szavai
 ★ A fordítás egyenesen a képre kerül, oda, ahol az eredeti szöveg volt
 ★ Inkább lista? Lásd minden sort a kép mellett, és egy kattintással másold ki

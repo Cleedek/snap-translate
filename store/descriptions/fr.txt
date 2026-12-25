@@ -4,7 +4,7 @@ Fini la capture d’écran, l’enregistrement, l’envoi à une IA, la lecture 
 
 ★ L’ESSENTIEL
 ★ Clic droit sur une image puis "Traduire l'image", ou fais glisser sur n’importe quelle partie de la page
-★ Nouveau : traduis une page entière en un clic, et l’IA améliore le brouillon rapide de Google pendant que tu lis
+★ Nouveau : traduis une page entière d’un seul coup, et l’IA améliore le brouillon rapide de Google pendant que tu lis
 ★ Le vrai texte de la page est traduit dans la page elle-même, et garde sa mise en page, ses liens et ses mots en gras
 ★ La traduction va directement sur l’image, là où était le texte d’origine
 ★ Tu préfères une liste ? Vois chaque ligne à côté de l’image et clique pour la copier

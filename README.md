@@ -1,6 +1,6 @@
 # Snap Translate
 
-A Chrome extension (also Edge, Brave, Arc) that translates the text in pictures right where they are on the page, or the whole page in one click. No more screenshot, save, upload to an AI, read, come back.
+A Chrome extension (also Edge, Brave, Arc) that translates the text in pictures right where they are on the page, or the whole page in one go. No more screenshot, save, upload to an AI, read, come back.
 
 Plain JavaScript, no build step, no dependencies.
 

@@ -4,7 +4,7 @@ Không còn chụp màn hình, lưu, tải lên AI, đọc rồi quay lại. Nh�
 
 ★ ĐIỂM NỔI BẬT
 ★ Nhấp chuột phải vào ảnh và chọn "Dịch ảnh", hoặc kéo chọn bất kỳ phần nào của trang
-★ Mới: dịch cả trang chỉ với một cú nhấp, và AI cải thiện bản nháp nhanh của Google ngay khi bạn đọc
+★ Mới: dịch cả trang trong một lần, và AI cải thiện bản nháp nhanh của Google ngay khi bạn đọc
 ★ Chữ thật trên trang được dịch ngay trong trang, nên giữ nguyên bố cục, liên kết và chữ đậm
 ★ Bản dịch nằm ngay trên ảnh, ở chỗ chữ gốc
 ★ Thích dạng danh sách hơn? Xem từng dòng bên cạnh ảnh và nhấp để sao chép

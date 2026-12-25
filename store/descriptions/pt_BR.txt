@@ -4,7 +4,7 @@ Chega de tirar print, salvar, enviar para uma IA, ler e voltar. Clique com o bot
 
 ★ OS DESTAQUES
 ★ Clique com o botão direito em uma imagem e escolha "Traduzir imagem", ou arraste sobre qualquer parte da página
-★ Novo: traduza uma página inteira com um clique, e a IA melhora o rascunho rápido do Google enquanto você lê
+★ Novo: traduza uma página inteira de uma vez só, e a IA melhora o rascunho rápido do Google enquanto você lê
 ★ O texto real da página é traduzido na própria página, mantendo o layout, os links e as palavras em negrito
 ★ A tradução vai direto para a imagem, onde estava o texto original
 ★ Prefere uma lista? Veja cada linha ao lado da imagem e clique para copiar

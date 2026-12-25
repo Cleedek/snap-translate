@@ -4,7 +4,7 @@ No more screenshot, save, upload to an AI, read, come back. Right-click a pictur
 
 ★ THE HIGHLIGHTS
 ★ Right-click a picture and choose "Translate picture", or drag over any part of the page
-★ New: translate a whole page in one click, and AI makes Google's quick draft better as you read
+★ New: translate a whole page in one go, and AI makes Google's quick draft better as you read
 ★ Real text on the page is translated in the page itself, so it keeps its layout, links and bold words
 ★ The translation goes right onto the picture, where the original text was
 ★ Prefer a list? See every line next to the picture and click one to copy it

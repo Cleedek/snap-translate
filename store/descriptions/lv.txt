@@ -4,7 +4,7 @@ Pietiek ar "ekrānuzņēmums, saglabāt, augšupielādēt MI, izlasīt, atgriezt
 
 ★ GALVENAIS
 ★ Ar labo pogu noklikšķini uz attēla un izvēlies "Tulkot attēlu" vai pavelc pāri jebkurai lapas daļai
-★ Jaunums: pārtulko visu lapu ar vienu klikšķi, un MI uzlabo Google ātro melnrakstu, kamēr tu lasi
+★ Jaunums: pārtulko visu lapu vienā reizē, un MI uzlabo Google ātro melnrakstu, kamēr tu lasi
 ★ Īsts lapas teksts tiek tulkots pašā lapā, tāpēc saglabājas izkārtojums, saites un treknrakstā izceltie vārdi
 ★ Tulkojums nonāk tieši attēlā, tur, kur bija oriģinālais teksts
 ★ Ērtāk sarakstā? Katra rinda blakus attēlam, noklikšķini uz tās, lai nokopētu

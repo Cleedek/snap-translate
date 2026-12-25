@@ -4,7 +4,7 @@ Aitab "ekraanipilt, salvesta, laadi tehisarule üles, loe, tule tagasi" ringist.
 
 ★ PEAMINE
 ★ Paremklõpsa pildil ja vali "Tõlgi pilt" või lohista üle mis tahes lehe osa
-★ Uus: tõlgi terve leht ühe klõpsuga ja tehisaru teeb Google'i kiire mustandi lugemise ajal paremaks
+★ Uus: tõlgi terve leht korraga ja tehisaru teeb Google'i kiire mustandi lugemise ajal paremaks
 ★ Päris tekst lehel tõlgitakse lehes endas, nii et see säilitab oma paigutuse, lingid ja paksus kirjas sõnad
 ★ Tõlge läheb otse pildile, sinna, kus oli algne tekst
 ★ Eelistad loendit? Iga rida pildi kõrval, klõpsa real, et see kopeerida

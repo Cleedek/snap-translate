@@ -4,7 +4,7 @@ Ei enää kuvakaappausta, tallennusta, lataamista tekoälylle, lukemista ja taka
 
 ★ TÄRKEIMMÄT
 ★ Napsauta kuvaa hiiren oikealla ja valitse "Käännä kuva", tai vedä sivun minkä tahansa kohdan yli
-★ Uutta: käännä koko sivu yhdellä napsautuksella, ja tekoäly parantaa Googlen nopeaa luonnosta lukiessasi
+★ Uutta: käännä koko sivu yhdellä kertaa, ja tekoäly parantaa Googlen nopeaa luonnosta lukiessasi
 ★ Sivun oikea teksti käännetään itse sivulla, joten sen asettelu, linkit ja lihavoidut sanat säilyvät
 ★ Käännös menee suoraan kuvaan, siihen missä alkuperäinen teksti oli
 ★ Mieluummin luettelo? Näet jokaisen rivin kuvan vieressä ja kopioit sen napsautuksella

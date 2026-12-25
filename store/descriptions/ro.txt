@@ -4,7 +4,7 @@ Gata cu captura de ecran, salvarea, încărcarea într-un AI, cititul și întoa
 
 ★ PE SCURT
 ★ Dă clic dreapta pe o imagine și alege "Tradu imaginea", sau trage peste orice parte a paginii
-★ Nou: tradu o pagină întreagă cu un clic, iar AI-ul îmbunătățește ciorna rapidă Google în timp ce citești
+★ Nou: tradu o pagină întreagă dintr-o singură dată, iar AI-ul îmbunătățește ciorna rapidă Google în timp ce citești
 ★ Textul real de pe pagină e tradus chiar în pagină, așa că își păstrează aspectul, linkurile și cuvintele îngroșate
 ★ Traducerea ajunge direct pe imagine, acolo unde era textul original
 ★ Preferi o listă? Vezi fiecare rând lângă imagine și dă clic ca să-l copiezi
