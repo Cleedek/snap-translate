@@ -50,6 +50,10 @@ Ze 407 srovnaných obrázků je 402 výsledků úplně totožných, 4 mají stej
 - Takový obrázek trvá asi 0,2 s, první jednou 0,8 s (bez grafického čipu 0,5 a 1 s), protože se zkusí všechny modely.
 - Fotky bez textu: 0 ze 7 fotek, ale 4 z 36 abstraktních tapet hlášku dostaly omylem. Proto zní "zdá se".
 
+## Barva překladu na fotkách
+
+Na fotce se světlou i tmavou plochou vycházel překlad někdy tmavý na tmavém. Barva písmen se teď hledá jako ta, které je v řádku víc než kolem něj. Na 981 čitelných řádcích ve čtyřech barvách přes 43 fotek a tapet: špatná barva dřív 163krát, teď 69krát. Na jednobarevném pozadí se nezměnilo nic (1204 z 1204). Velikost písma zůstala stejná.
+
 ## Co se porovnávalo
 
 | Písmo | PaddleOCR | Tesseract | Vybráno |
@@ -72,7 +76,6 @@ Písmo se pozná až podle řádků, kterými si hlavní model není jistý. Obr
 - Řádek, kde je většina latinkou a jen pár slov thajsky nebo hindsky, se přečte neúplně, když na obrázku není jiný řádek čistě v tom písmu.
 - V thajštině, tamilštině a telugštině se řádky pod sebou občas spojí do jedné věty, protože písmo nemá velká písmena.
 - Telugské znaménko, které se dotýká tlačítka, po sobě nechá drobnou šmouhu.
-- Na fotce s přechodem světla a stínu může být překlad tmavý na tmavém. Dělá to i u angličtiny, nesouvisí to s novými písmy.
 - Srbština v latince se nově ani dřív zvlášť neměřila, čte ji hlavní model.
 
 ## Co chybí
