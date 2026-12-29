@@ -7,13 +7,14 @@ mkdirSync(S + 'pics', { recursive: true });
 const photo = Object.fromEntries([1,2,3,4,5,6,7].map((i) => [i, 'data:image/jpeg;base64,' + readFileSync(`${S}photos/p${i}.jpg`).toString('base64')]));
 const FONTS = {
   ko: ['Apple SD Gothic Neo','AppleMyungjo','AppleGothic','Adobe Gothic Std','Adobe Myungjo Std'],
+  th: ['Thonburi','Sathu','Ayuthaya','Silom','Krungthep'], hi: ['Kohinoor Devanagari','Devanagari MT','ITF Devanagari','Devanagari Sangam MN','Shree Devanagari 714'], mr: ['Kohinoor Devanagari','Devanagari MT','ITF Devanagari','Devanagari Sangam MN','Shree Devanagari 714'], ta: ['Tamil Sangam MN','Tamil MN','InaiMathi','Tamil Sangam MN','Tamil MN'], te: ['Kohinoor Telugu','Telugu MN','Telugu Sangam MN','Kohinoor Telugu','Telugu MN'],
   ar: ['Geeza Pro','Al Nile','Tahoma','Times New Roman','Damascus'], fa: ['Geeza Pro','Tahoma','Arial','Times New Roman','Damascus'],
   'zh-CN': ['PingFang SC','Songti SC','Hiragino Sans GB','PingFang SC','STKaiti'], 'zh-TW': ['PingFang TC','Songti TC','PingFang TC','PingFang TC','Kaiti TC'],
   ja: ['Hiragino Sans','Hiragino Mincho ProN','Hiragino Maru Gothic ProN','Hiragino Sans','Hiragino Mincho ProN'],
   '*': ['Helvetica Neue','Georgia','Verdana','Arial Black','Times New Roman'] };
 const SIZES = [44,24,18,18,20,20,18,13];
 const page = (lang, t, v) => {
-  const f = (FONTS[lang] || FONTS['*'])[v % 5], rtl = ['ar','fa','he'].includes(lang);
+  const f = (FONTS[lang.replace('2', '')] || FONTS['*'])[v % 5], rtl = ['ar','fa','he','he2'].includes(lang);
   const L = (i, css = '', k = 1) => `<div style="height:${SIZES[i]*k*2}px"><span class=l style="font-size:${SIZES[i]*k}px;${css}">${t[i].replace(/</g,'&lt;')}</span></div>`;
   const wrap = (css, body, h = 520) => `<body style="margin:0"><div id=p dir=${rtl?'rtl':'ltr'} lang=${lang} style="width:800px;height:${h}px;box-sizing:border-box;padding:28px 36px;font-family:'${f}',sans-serif;line-height:1.6;white-space:nowrap;overflow:hidden;${css}">${body}</div>`;
   const all = (k, btn) => [0,1,2,3,4,5].map((i) => L(i, i < 1 ? 'font-weight:700' : '', k)).join('') + L(6, btn + ';padding:6px 16px;border-radius:8px', k) + L(7, '', k);
@@ -33,13 +34,15 @@ const page = (lang, t, v) => {
   return `<body style="margin:0"><div id=p dir=${rtl?'rtl':'ltr'} lang=${lang} style="display:inline-block;background:url(${photo[3]}) center/cover;color:#fff;font:700 40px '${f}',sans-serif;padding:40px 60px;white-space:nowrap"><span class=l>${t[0]}</span></div>`;
 };
 const launch = () => puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, pipe: true, args: ['--mute-audio'] });
-const truth = {}, jobs = [];
+const ONLY = process.env.ONLY && new RegExp(process.env.ONLY); // ONLY='^(el|th)-' makes just those
+const truth = ONLY ? JSON.parse(readFileSync(S + 'pics/truth.json')) : {}, jobs = [];
 for (const [set, texts] of Object.entries({ new: NEW, old: OLD, unread: UNREAD })) for (const [lang, t] of Object.entries(texts)) for (let v = 0; v < 8; v++) jobs.push({ set, lang, t, v });
 for (const i of [1,2,3,4,5,6,7]) jobs.push({ set: 'empty', lang: 'photo', v: i, html: `<body style="margin:0"><div id=p style="width:800px;height:520px;background:url(${photo[i]}) center/cover"></div>` });
-for (const [lang, t] of Object.entries({ ...OLD, ...NEW })) for (const v of [10,11,12,...(/ru|uk|bg|sr|ar|fa|ko/.test(lang) ? [] : [13,14])]) jobs.push({ set: lang in NEW ? 'hardnew' : 'hard', lang, t, v });
+for (const [lang, t] of Object.entries({ ...OLD, ...NEW })) for (const v of [10,11,12,...(lang in NEW ? [] : [13,14])]) jobs.push({ set: lang in NEW ? 'hardnew' : 'hard', lang, t, v });
 for (let i = 0; i < 36; i++) jobs.push({ set: 'empty', lang: 'nature', v: i, html: '<body style="margin:0"><img id=p src="data:image/jpeg;base64,' + readFileSync(S + 'photos/more/' + i + '.jpg').toString('base64') + '">' });
 const custom = JSON.parse(readFileSync(S + 'bench/custom.json'));
 for (const c of custom) jobs.push(c);
+if (ONLY) jobs.splice(0, jobs.length, ...jobs.filter((j) => ONLY.test(`${j.lang}-${j.v}`)));
 await Promise.all([0,1,2,3,4,5].map(async () => {
   const b = await launch();
   const p = await b.newPage(); await p.setViewport({ width: 900, height: 700 });

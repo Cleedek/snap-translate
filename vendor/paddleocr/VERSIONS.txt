@@ -6,4 +6,9 @@ PP-OCRv5 mobile, the reading models for other letters, also by PaddlePaddle, Apa
 korean.onnx: PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx, revision 5c6f574b8e2230adf4287b33e736d71b9fabd28e (inference.onnx)
 cyrillic.onnx: PaddlePaddle/cyrillic_PP-OCRv5_mobile_rec_onnx, revision 2cef88145434beb8afa9dd82d77d799eb1ad7b29 (inference.onnx)
 arabic.onnx: PaddlePaddle/arabic_PP-OCRv5_mobile_rec_onnx, revision 14aaedcd75825982689ecf5cd64ab33ee083215a (inference.onnx)
-korean.txt, cyrillic.txt, arabic.txt: the character_dict of each revision's inference.yml, one character per line.
+greek.onnx: PaddlePaddle/el_PP-OCRv5_mobile_rec_onnx, revision 8152b89d2ee0e1d4c92decab75fe75e5e3d836b6 (inference.onnx)
+thai.onnx: PaddlePaddle/th_PP-OCRv5_mobile_rec_onnx, revision 1d4adbbafb1034a2fd6618498575b81ea7b69f69 (inference.onnx)
+devanagari.onnx: PaddlePaddle/devanagari_PP-OCRv5_mobile_rec_onnx, revision 251aec19e36739540d35e2cc943f6aa7503b98e5 (inference.onnx)
+tamil.onnx: PaddlePaddle/ta_PP-OCRv5_mobile_rec_onnx, revision 0db89798af0d5218fad9ea7ace0557526e9077f1 (inference.onnx)
+telugu.onnx: PaddlePaddle/te_PP-OCRv5_mobile_rec_onnx, revision f1197c83430241c58c64b0952b3a80366d04eeba (inference.onnx)
+Their .txt files: the character_dict of each revision's inference.yml, one character per line.

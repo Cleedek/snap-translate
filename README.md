@@ -20,7 +20,7 @@ The interface is available in all 50 languages you can translate into, including
 
 | Choice | Cost | Notes |
 | --- | --- | --- |
-| Quick (default) | Free, no key | Reads text in 37 languages on your computer (PP-OCR, and Tesseract.js for Vietnamese, Arabic and Persian), then Google Translate's free web endpoint translates it. Best on clean text; weak on memes, handwriting and stylised fonts. |
+| Quick (default) | Free, no key | Reads text in 43 languages on your computer (PP-OCR, and Tesseract.js for Vietnamese, Arabic and Persian), then Google Translate's free web endpoint translates it. Best on clean text; weak on memes, handwriting and stylised fonts. |
 | Gemini | Free key from Google AI Studio, with daily limits | On the free tier Google may use what you send to improve its models. |
 | Claude | Paid per use from API credits | Needs a Claude Console API key. A Claude Pro or Max subscription doesn't cover API use. |
 | Local | Free, offline | Ollama or LM Studio with a vision model. |
@@ -48,7 +48,7 @@ The page script is added only to the tab where you start a translation (`activeT
 
 `vendor/tesseract/` holds [Tesseract.js](https://github.com/naptha/tesseract.js) 7.0.0 and its engine and Vietnamese and English language data, from npm, and Arabic and Persian data from [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast), under the Apache 2.0 licence. See `vendor/tesseract/VERSIONS.txt`.
 
-`vendor/paddleocr/` holds the small [PP-OCRv6](https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx) text models and the PP-OCRv5 ones for Korean, Cyrillic and Arabic (Apache 2.0) and `vendor/onnxruntime/` the [ONNX Runtime](https://github.com/microsoft/onnxruntime) that runs them on the graphics chip (MIT), both unmodified. PP-OCRv6 finds and reads the lines; it has no letters for most Vietnamese tones, so Tesseract reads the Vietnamese lines it found. The other three models start only when a picture has lines PP-OCRv6 can't read, and Tesseract adds the numbers the Arabic one leaves out.
+`vendor/paddleocr/` holds the small [PP-OCRv6](https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx) text models and the PP-OCRv5 ones for Korean, Cyrillic, Arabic, Greek, Thai, Devanagari, Tamil and Telugu (Apache 2.0) and `vendor/onnxruntime/` the [ONNX Runtime](https://github.com/microsoft/onnxruntime) that runs them on the graphics chip (MIT), both unmodified. PP-OCRv6 finds and reads the lines; it has no letters for most Vietnamese tones, so Tesseract reads the Vietnamese lines it found. The other models start only when a picture has lines PP-OCRv6 can't read, and Tesseract adds the numbers the Arabic one leaves out.
 
 ## License
 

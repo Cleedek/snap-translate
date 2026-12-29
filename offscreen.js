@@ -294,7 +294,9 @@ function flows(lines, ratio, parted = () => false) {
     const signs = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(l.text);
     const firstWord = (wide(l) * (signs ? 2 : l.text.split(' ')[0].length + 1)) / Math.max(1, l.text.length);
     const fellOff = wide(up) + firstWord > column * 0.97;
-    const finished = /[.!?:;…。！？]$/.test(up.text);
+    // Letters without capitals: there two lines that both end in a price ("비빔밥 11,500원") are two items.
+    const priced = (x) => /[\p{Script=Hangul}\p{Script=Arabic}\p{Script=Thai}\p{Script=Devanagari}\p{Script=Tamil}\p{Script=Telugu}]/u.test(x.text) && /[\d٠-٩۰-۹०-९]\s?[\p{L}\p{M}\p{Sc}]{0,8}$/u.test(x.text);
+    const finished = /[.!?:;…。！？।]$/.test(up.text) || (priced(up) && priced(l));
     // A capital usually starts a new item, but in running text it can be a name that happened to
     // wrap: "… VinFast Sơn / Đồng." is one place, and alone "Đồng." was translated as "Copper.".
     // Running text: a long line above, or three lines already joined. After those, a short line

@@ -520,7 +520,7 @@
       $('.title').textContent = source ? `${name(source)} ${SnapI18n.dir === 'rtl' ? '←' : '→'} ${name(target)}` : name(target);
       $('.model').textContent = model;
       $('.foot').hidden = false;
-      // Letters Quick doesn't know (Thai, Hebrew…) are not "no text": it says so, and where to turn.
+      // Letters Quick doesn't know (Hebrew, Bengali…) are not "no text": it says so, and where to turn.
       const unread = result.unread && t('There seems to be text here that Quick can’t read. An AI translator reads almost any language.');
       if (!blocks.length) {
         body.innerHTML = `<p class="empty">${esc(unread || t('No text found in this area.'))}</p>`;
