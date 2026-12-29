@@ -190,7 +190,7 @@ function showProvider() {
   document.querySelectorAll('[data-provider][role=radio]').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.provider === s.provider)));
   document.querySelectorAll('.ai-fields[data-for]').forEach((f) => { f.hidden = f.dataset.for !== s.provider; });
   $('draftField').hidden = s.provider === 'quick';
-  // Quick reads only some languages; the AI models read nearly anything. Thirty names would fill
+  // Quick reads only some languages; the AI models read nearly anything. Nearly forty names would fill
   // the popup: flags, with each name on hover and for screen readers.
   $('reads').replaceChildren(...(s.provider === 'quick' ? SNAP_QUICK_READS.map((c) => {
     const flag = document.createElement('span');

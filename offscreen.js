@@ -1,6 +1,6 @@
 // Snap Translate: reads the text in a picture on this computer, for the free Quick translator.
 // Nothing here goes to the network. Two readers, each for what it reads best: the fast one
-// (lib/fast-reader.js) finds the lines and reads about thirty languages, and Tesseract.js reads the
+// (lib/fast-reader.js) finds the lines and reads nearly forty languages, and Tesseract.js reads the
 // Vietnamese lines, whose tones the fast one has no letters for. If the fast one can't start,
 // Tesseract reads the whole picture on its own (readSlowly).
 
@@ -12,8 +12,18 @@ let readers = null; // started once, then reused: loading the language data take
 // Three readers, so the picture's three readings run at once (see read). The third costs about 90 MB
 // while the reader is open and saves half a second on every picture.
 function startReaders() {
+  // Left to itself the reader takes the whole picture as one block of text, like a scanned
+  // page. Web pages and photos have text in many separate places (titles, buttons, labels on
+  // a pack): the automatic layout finds each of them, and reads more of it right.
+  // Set before each picture (layout), as single lines are read with the same workers.
+  const start = () => startReader(['vie', 'eng'], false);
+  readers = Promise.all([start(), start(), start()]).catch((e) => { readers = null; throw e; });
+  return readers;
+}
+
+async function startReader(langs, line = true) {
   const url = (p) => chrome.runtime.getURL('vendor/tesseract/' + p);
-  const start = () => Tesseract.createWorker(['vie', 'eng'], 1, {
+  const worker = await Tesseract.createWorker(langs, 1, {
     // Tesseract's own worker, wrapped so its setup notes don't show up as errors.
     workerPath: chrome.runtime.getURL('lib/ocr-worker.js'),
     // One build only (SIMD, which every current Chrome has) keeps the extension small.
@@ -21,15 +31,9 @@ function startReaders() {
     langPath: url('lang'),
     workerBlobURL: false,
     cacheMethod: 'none',
-  }).then(async (worker) => {
-    // Left to itself the reader takes the whole picture as one block of text, like a scanned
-    // page. Web pages and photos have text in many separate places (titles, buttons, labels on
-    // a pack): the automatic layout finds each of them, and reads more of it right.
-    // Set before each picture (layout), as single lines are read with the same workers.
-    return worker;
   });
-  readers = Promise.all([start(), start(), start()]).catch((e) => { readers = null; throw e; });
-  return readers;
+  if (line) await worker.setParameters({ tessedit_pageseg_mode: Tesseract.PSM.SINGLE_LINE });
+  return worker;
 }
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
@@ -41,21 +45,22 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
     return false;
   }
   if (msg.type !== 'ocr') return false;
-  read(msg.img).then((blocks) => reply({ ok: true, blocks }), (e) => reply({ ok: false, error: String(e && e.message || e) }));
+  read(msg.img).then((r) => reply({ ok: true, ...r }), (e) => reply({ ok: false, error: String(e && e.message || e) }));
   return true;
 });
 
 // One block per paragraph, each line with its own place in the picture (0 to 1000,
-// like the AI translators), so a translation can be painted line by line.
+// like the AI translators), so a translation can be painted line by line. And "unread": whether
+// there is text, more than was read, in letters no reader here knows.
 async function read(img) {
   // The picture's bytes, handed to the reader as they are (a data URL would be decoded again, slowly).
   const bytes = Uint8Array.from(atob(img.data), (c) => c.charCodeAt(0));
   const bmp = await createImageBitmap(new Blob([bytes], { type: img.mime }));
-  let lines;
+  let lines, unread;
   try {
-    lines = await (await fast).lines(bmp);
-  } catch (e) { return readSlowly(img, bytes, bmp); }
-  lines = await withTones(lines, bmp);
+    ({ lines, unread } = await (await fast).lines(bmp));
+  } catch (e) { return { blocks: await readSlowly(img, bytes, bmp), unread: false }; }
+  lines = await withArabic(await withTones(lines, bmp), bmp);
   // Czech and Slovak ť, ď and ľ look like a letter and an apostrophe, and are read so ("zistit' viac").
   if (/[čřšžěůňĺŕ]/i.test(lines.map((l) => l.text).join(' '))) {
     const soft = { t: 'ť', d: 'ď', l: 'ľ', L: 'Ľ' };
@@ -76,9 +81,10 @@ async function read(img) {
     const m = px.measure(box(l.px), l.text), s = m && SnapPixels.sample(l.text, 600, 'system-ui', m.y2 - m.y1, m.light);
     return !s || m.thick < 0.55 * s.thick || m.thick > 2 * s.thick || m.soft > 0.42; // or of more colours than two
   };
-  return inBlocks(lines.filter((l) => !icon(l) && !(foreign && signs(l.text) && l.text.length <= 4) && /\p{L}/u.test(l.text) && (l.text.match(/[\p{L}\d]/gu) || []).length >= (/[\p{Script=Han}]/u.test(l.text) ? 1 : 2))
+  const blocks = inBlocks(lines.filter((l) => !icon(l) && !(foreign && signs(l.text) && l.text.length <= 4) && /\p{L}/u.test(l.text) && (l.text.match(/[\p{L}\d]/gu) || []).length >= (/[\p{Script=Han}]/u.test(l.text) ? 1 : 2))
     // A tilted line also says how tall it really is (its box is taller) and its slope (lib/typeset.js).
     .map((l) => ({ lines: [{ text: l.text, box: box(l.px), ...(l.px.tilt && { tilt: { angle: l.px.tilt.angle, high: l.px.tilt.h / bmp.height } }) }] })), bmp.height / bmp.width, px);
+  return { blocks, unread: unread > 0 && unread >= blocks.reduce((n, b) => n + b.lines.length, 0) };
 }
 
 // Paragraphs of lines, as the readers give them, into blocks to translate, top to bottom.
@@ -164,6 +170,38 @@ function together(known, toned) {
     else { i--; if (/[\p{L}\d]/u.test(a[i])) out = a[i] + out; }
   }
   return out.replace(/\s+/g, ' ').trim();
+}
+
+// ---------- Arabic and Persian ----------
+
+// The fast reader finds Arabic and reads it even on a photo, but skips commas and dots, misses letters in small
+// print and writes Persian with Arabic letters. Tesseract gets those right and is lost on a photo, which it says itself:
+// each line is Tesseract's when it is sure, else the fast one's. Persian has four letters Arabic hasn't; when
+// none was seen (small print), the longest line is read both ways, and the surer one says which it is.
+const arabic = {}; // Tesseract's readers of Arabic and Persian, each started once
+async function withArabic(lines, bmp) {
+  const again = lines.filter((l) => l.arabic || /\p{Script=Arabic}{2}/u.test(l.text));
+  if (!again.length) return lines;
+  const read = new Map();
+  try {
+    const { cut, sizeOf } = await fast;
+    const by = async (lang, l) => (await (arabic[lang] ||= startReader(lang))).recognize(lineCopy((g, w, h) => cut(g, bmp, l.place, w, h), sizeOf(l.place))); // with its margin: on faint text the trimmed place cuts into letters
+    let lang = 'fas';
+    if (!again.some((l) => /[پچژگ]/.test(l.text))) {
+      const longest = again.reduce((a, b) => (sizeOf(b.px).w > sizeOf(a.px).w ? b : a));
+      const ara = await by('ara', longest), fas = await by('fas', longest);
+      if (fas.data.confidence <= ara.data.confidence + 3) lang = 'ara';
+    }
+    for (const l of again) {
+      const { data } = await by(lang, l);
+      const text = data.text.replace(/[\u200e\u200f\u202a-\u202e]/g, '').replace(/\s+/g, ' ').trim(); // marks of direction, not letters
+      // Tesseract takes Latin words for numbers ("iPhone" for "108026") and "50%" for "9650": with any other
+      // numbers or Latin than the fast one saw, the fast one's reading stays.
+      const others = (t) => (t.match(/[\p{Script=Latin}\d]+/gu) || []).join(' ');
+      if (data.confidence >= 70 && /\p{Script=Arabic}/u.test(text) && (!l.text || others(l.text) === others(text))) read.set(l, text);
+    }
+  } catch (e) { for (const k in arabic) delete arabic[k]; } // the fast one's reading then
+  return lines.map((l) => (read.has(l) ? { ...l, text: read.get(l) } : l)).filter((l) => l.text);
 }
 
 // One line on its own as Tesseract likes it: dark on light, in grey, with a margin. As grey pixels (PGM).
@@ -263,11 +301,12 @@ function flows(lines, ratio, parted = () => false) {
     // closes the paragraph even when it would have fitted above (people break lines by hand).
     const long = out.at(-1).length >= 3, running = long || signs || up.text.split(' ').length >= 8;
     const startsNew = /^\p{Lu}/u.test(l.text) && !caps(l.text) && !running;
-    const closes = long && i === lines.length - 1 && Math.abs(up.box[1] - l.box[1]) < 0.5 * tall;
+    const edge = /[\p{Script=Arabic}]/u.test(l.text) ? 3 : 1; // where lines start: on the right in Arabic
+    const closes = long && i === lines.length - 1 && Math.abs(up.box[edge] - l.box[edge]) < 0.5 * tall;
     // Prices or numbers under one another are a column, each its own ("65.000đ", "55.000đ").
     const number = (x) => /^\d\S*( \p{L}{1,3}|\s?\p{Sc})?$/u.test(x.text);
     if (number(up) && number(l)) { out.push([l]); continue; }
-    const centred = Math.abs(up.box[1] + up.box[3] - l.box[1] - l.box[3]) / 2 < 0.5 * tall && Math.abs(up.box[1] - l.box[1]) > 0.5 * tall;
+    const centred = Math.abs(up.box[1] + up.box[3] - l.box[1] - l.box[3]) / 2 < 0.5 * tall && Math.abs(up.box[edge] - l.box[edge]) > 0.5 * tall;
     if (close && !parted(up, l) && (((fellOff || closes) && !finished && !startsNew) || (centred && lines.length <= 3 && !finished))) out.at(-1).push(l);
     else out.push([l]);
   }

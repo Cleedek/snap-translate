@@ -219,5 +219,7 @@
  "Only your answer is sent, and only when you press Send.": "Kun dit svar sendes, og kun når du trykker på \"Send\".",
  "Thank you, that helps a lot": "Tak, det hjælper meget",
  "Enjoy Snap Translate.": "God fornøjelse med Snap Translate.",
- "(optional)": "(valgfri)"
+ "(optional)": "(valgfri)",
+ "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "Der ser ud til at være tekst her, som Hurtig ikke kan læse. En AI-oversætter læser næsten alle sprog.",
+ "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "Hurtig læser nu også koreansk, russisk, ukrainsk, bulgarsk, serbisk, arabisk og persisk."
 }

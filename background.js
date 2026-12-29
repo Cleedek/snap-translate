@@ -208,7 +208,7 @@ async function ask(img) {
   if (s.provider === 'local') {
     // Local vision models read and translate well but only guess where the text is. The reader
     // Quick uses (also on this computer) finds each line exactly, at the same time.
-    const [text, read] = await Promise.all([askOpenAI(img, lang, 'local', cfg), readText(img).catch(() => [])]);
+    const [text, read] = await Promise.all([askOpenAI(img, lang, 'local', cfg), readPicture(img).then((r) => r.blocks).catch(() => [])]);
     return labelled(placeAt(parse(text), read), s.target, cfg.model);
   }
   let text;
@@ -460,8 +460,8 @@ async function askGoogle(body, target) {
 }
 
 async function askQuick(img, target) {
-  const blocks = await readText(img);
-  if (!blocks.length) return { code: '', blocks: [] };
+  const { blocks, unread } = await readPicture(img);
+  if (!blocks.length) return { code: '', blocks: [], unread };
   // Each block is one running text (see flows in offscreen.js): its lines joined, a word broken
   // at a line's end put back together, so Google Translate sees whole sentences.
   const body = new URLSearchParams();
@@ -476,6 +476,7 @@ async function askQuick(img, target) {
   pairs.forEach((p, i) => { if (p[1]) weight[p[1]] = (weight[p[1]] || 0) + blocks[i].text.length; });
   return {
     code: Object.keys(weight).sort((a, b) => weight[b] - weight[a])[0] || '',
+    unread,
     blocks: blocks.map((b, i) => ({ text: b.text, translation: unescapeHtml(pairs[i][0]), box: b.box, lines: b.lines })),
   };
 }
@@ -511,13 +512,13 @@ async function warmReader() {
   } catch (e) { /* only a head start: reading starts it anyway */ }
 }
 
-async function readText(img) {
+async function readPicture(img) {
   await openReader();
   clearTimeout(closeTimer);
   const res = await chrome.runtime.sendMessage({ target: 'offscreen', type: 'ocr', img });
   closeTimer = setTimeout(() => chrome.offscreen.closeDocument().catch(() => {}), 5 * 60 * 1000);
   if (!res || !res.ok) throw new Error(t('Couldn’t read the text in the picture.') + (res && res.error ? ' ' + res.error : ''));
-  return res.blocks;
+  return { blocks: res.blocks, unread: res.unread };
 }
 
 // ---------- AI translators ----------

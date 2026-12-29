@@ -219,5 +219,7 @@
  "Only your answer is sent, and only when you press Send.": "Csak a válaszodat küldjük el, és csak akkor, ha megnyomod a \"Küldés\" gombot.",
  "Thank you, that helps a lot": "Köszönöm, ez sokat segít",
  "Enjoy Snap Translate.": "Jó fordítást a Snap Translate-tel!",
- "(optional)": "(nem kötelező)"
+ "(optional)": "(nem kötelező)",
+ "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "Úgy tűnik, itt olyan szöveg van, amelyet a Gyors nem tud elolvasni. Egy AI-fordító szinte bármilyen nyelvet elolvas.",
+ "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "A Gyors mostantól koreai, orosz, ukrán, bolgár, szerb, arab és perzsa szöveget is olvas."
 }

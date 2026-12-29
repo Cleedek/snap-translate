@@ -219,5 +219,7 @@
  "Only your answer is sent, and only when you press Send.": "답변만 전송되며, \"보내기\"를 누를 때만 전송돼요.",
  "Thank you, that helps a lot": "고마워요, 큰 도움이 돼요",
  "Enjoy Snap Translate.": "Snap Translate를 즐겁게 사용하세요.",
- "(optional)": "(선택 사항)"
+ "(optional)": "(선택 사항)",
+ "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "빠른 번역이 읽을 수 없는 텍스트가 있는 것 같습니다. AI 번역기는 거의 모든 언어를 읽습니다.",
+ "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "빠른 번역이 이제 한국어, 러시아어, 우크라이나어, 불가리아어, 세르비아어, 아랍어, 페르시아어도 읽습니다."
 }

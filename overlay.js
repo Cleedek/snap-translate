@@ -140,6 +140,7 @@
     .block.copied .tr::after { content: "  " attr(data-copied); color: var(--success); font-size: 11px; font-weight: 600; }
     .empty { margin: 10px 0; color: var(--muted); }
     .note { margin: 9px 0 0; padding-bottom: 9px; border-bottom: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+    .note.unread { margin: 0; padding: 8px 12px; border: 0; border-top: 1px solid var(--line); }
     .error { margin: 10px 0 8px; color: var(--danger); }
     .actions { display: flex; gap: 6px; margin-bottom: 10px; }
 
@@ -519,11 +520,24 @@
       $('.title').textContent = source ? `${name(source)} ${SnapI18n.dir === 'rtl' ? '←' : '→'} ${name(target)}` : name(target);
       $('.model').textContent = model;
       $('.foot').hidden = false;
+      // Letters Quick doesn't know (Thai, Hebrew…) are not "no text": it says so, and where to turn.
+      const unread = result.unread && t('There seems to be text here that Quick can’t read. An AI translator reads almost any language.');
       if (!blocks.length) {
-        body.innerHTML = `<p class="empty">${esc(t('No text found in this area.'))}</p>`;
+        body.innerHTML = `<p class="empty">${esc(unread || t('No text found in this area.'))}</p>`;
+        if (unread) {
+          const settings = el('button', 'primary', esc(t('Open settings')));
+          settings.addEventListener('click', () => send({ type: 'options' }));
+          const actions = el('div', 'actions');
+          actions.append(settings);
+          body.append(actions);
+        }
+        // The page's own text in the area is translated all the same.
+        if (live) setupViews(blocks, img, target, source);
         return place();
       }
       body.innerHTML = '';
+      // Some of it read, most not. Under the list, so it stays when the card folds up for "On picture".
+      if (unread && !live) $('.foot').before(el('p', 'note unread', esc(unread)));
       // The same text in several places (a product name on every card) is listed once;
       // "On picture" still shows it in each place.
       const shown = new Set();

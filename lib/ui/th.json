@@ -219,5 +219,7 @@
  "Only your answer is sent, and only when you press Send.": "ส่งเฉพาะคำตอบของคุณ และส่งเมื่อคุณกด \"ส่ง\" เท่านั้น",
  "Thank you, that helps a lot": "ขอบคุณ ช่วยได้มากเลย",
  "Enjoy Snap Translate.": "ขอให้สนุกกับ Snap Translate",
- "(optional)": "(ไม่บังคับ)"
+ "(optional)": "(ไม่บังคับ)",
+ "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "ดูเหมือนว่าตรงนี้มีข้อความที่ \"ด่วน\" อ่านไม่ได้ ตัวแปล AI อ่านได้แทบทุกภาษา",
+ "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "ตอนนี้ \"ด่วน\" อ่านภาษาเกาหลี รัสเซีย ยูเครน บัลแกเรีย เซอร์เบีย อาหรับ และเปอร์เซียได้ด้วย"
 }

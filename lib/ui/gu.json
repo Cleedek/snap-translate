@@ -219,5 +219,7 @@
   "Only your answer is sent, and only when you press Send.": "ફક્ત તમારો જવાબ મોકલાય છે, અને તે પણ તમે \"મોકલો\" દબાવો ત્યારે જ.",
   "Thank you, that helps a lot": "આભાર, આનાથી ઘણી મદદ મળે છે",
   "Enjoy Snap Translate.": "Snap Translate નો આનંદ માણો.",
-  "(optional)": "(વૈકલ્પિક)"
+  "(optional)": "(વૈકલ્પિક)",
+  "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "અહીં એવી ટેક્સ્ટ હોય એવું લાગે છે જે \"ઝડપી\" વાંચી શકતું નથી. AI અનુવાદક લગભગ કોઈપણ ભાષા વાંચે છે.",
+  "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "\"ઝડપી\" હવે કોરિયન, રશિયન, યુક્રેનિયન, બલ્ગેરિયન, સર્બિયન, અરબી અને ફારસી પણ વાંચે છે."
 }

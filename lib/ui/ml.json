@@ -219,5 +219,7 @@
   "Only your answer is sent, and only when you press Send.": "നിങ്ങളുടെ ഉത്തരം മാത്രമേ അയയ്ക്കൂ, അതും \"അയയ്ക്കുക\" അമർത്തുമ്പോൾ മാത്രം.",
   "Thank you, that helps a lot": "നന്ദി, ഇത് വളരെ സഹായകമാണ്",
   "Enjoy Snap Translate.": "Snap Translate ആസ്വദിക്കൂ.",
-  "(optional)": "(ഓപ്ഷണൽ)"
+  "(optional)": "(ഓപ്ഷണൽ)",
+  "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "\"ക്വിക്ക്\" വായിക്കാൻ കഴിയാത്ത ടെക്സ്റ്റ് ഇവിടെ ഉണ്ടെന്ന് തോന്നുന്നു. AI വിവർത്തന സേവനം മിക്കവാറും എല്ലാ ഭാഷയും വായിക്കും.",
+  "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "\"ക്വിക്ക്\" ഇപ്പോൾ കൊറിയൻ, റഷ്യൻ, യുക്രേനിയൻ, ബൾഗേറിയൻ, സെർബിയൻ, അറബിക്, പേർഷ്യൻ എന്നിവയും വായിക്കും."
 }

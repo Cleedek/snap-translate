@@ -219,5 +219,7 @@
   "Only your answer is sent, and only when you press Send.": "फक्त तुमचे उत्तर पाठवले जाते, आणि तेही तुम्ही \"पाठवा\" दाबल्यावरच.",
   "Thank you, that helps a lot": "धन्यवाद, याची खूप मदत होते",
   "Enjoy Snap Translate.": "Snap Translate चा आनंद घ्या.",
-  "(optional)": "(पर्यायी)"
+  "(optional)": "(पर्यायी)",
+  "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "इथे \"झटपट\" वाचू शकत नाही असा मजकूर दिसतो आहे. AI भाषांतरकार जवळजवळ कोणतीही भाषा वाचतो.",
+  "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "\"झटपट\" आता कोरियन, रशियन, युक्रेनियन, बल्गेरियन, सर्बियन, अरबी आणि फारसीही वाचते."
 }

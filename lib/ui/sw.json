@@ -219,5 +219,7 @@
   "Only your answer is sent, and only when you press Send.": "Jibu lako tu ndilo linalotumwa, na ni pale tu unapobonyeza \"Tuma\".",
   "Thank you, that helps a lot": "Asante, hilo linasaidia sana",
   "Enjoy Snap Translate.": "Furahia Snap Translate.",
-  "(optional)": "(si lazima)"
+  "(optional)": "(si lazima)",
+  "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "Inaonekana kuna maandishi hapa ambayo Haraka haiwezi kusoma. Mtafsiri wa AI husoma karibu lugha yoyote.",
+  "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "Haraka sasa husoma pia Kikorea, Kirusi, Kiukreni, Kibulgaria, Kiserbia, Kiarabu na Kiajemi."
 }

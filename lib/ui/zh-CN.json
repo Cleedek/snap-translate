@@ -221,5 +221,7 @@
  "Only your answer is sent, and only when you press Send.": "只会发送你的回答，而且只在你点击\"发送\"时发送。",
  "Thank you, that helps a lot": "谢谢，这很有帮助",
  "Enjoy Snap Translate.": "祝你使用 Snap Translate 愉快。",
- "(optional)": "（可选）"
+ "(optional)": "（可选）",
+ "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "这里似乎有\"快速\"无法识别的文字。AI 翻译几乎能识别任何语言。",
+ "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "\"快速\"现在还能识别韩语、俄语、乌克兰语、保加利亚语、塞尔维亚语、阿拉伯语和波斯语。"
 }

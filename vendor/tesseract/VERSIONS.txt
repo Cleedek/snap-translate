@@ -1,4 +1,5 @@
 tesseract.js 7.0.0, tesseract.js-core 7.0.0 (simd-lstm build), language data from @tesseract.js-data/vie and /eng 1.0.0 (4.0.0_best_int). All from npm. Apache-2.0.
+Arabic and Persian language data (lang/ara, lang/fas) from github.com/tesseract-ocr/tessdata_fast, tag 4.1.0, Apache-2.0, unmodified, only packed with gzip.
 
 Patched for the Chrome Web Store's Manifest V3 rule against remotely hosted code: the three fallback addresses
 that pointed at a public CDN (workerPath in tesseract.min.js; core and language data in worker.min.js)

@@ -219,5 +219,7 @@
  "Only your answer is sent, and only when you press Send.": "送信されるのは回答だけで、\"送信\" を押したときに限ります。",
  "Thank you, that helps a lot": "ありがとうございます、とても助かります",
  "Enjoy Snap Translate.": "Snap Translate をお楽しみください。",
- "(optional)": "（任意）"
+ "(optional)": "（任意）",
+ "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "クイックでは読み取れない文字があるようです。AI翻訳なら、ほぼすべての言語を読み取れます。",
+ "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "クイックが韓国語、ロシア語、ウクライナ語、ブルガリア語、セルビア語、アラビア語、ペルシア語も読めるようになりました。"
 }

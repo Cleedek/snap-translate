@@ -2,3 +2,8 @@ PP-OCRv6 small, by PaddlePaddle (Baidu), Apache-2.0, unmodified, from Hugging Fa
 det.onnx: PaddlePaddle/PP-OCRv6_small_det_onnx, revision 28fe5895c24fd108c19eb3e8479f4ab385fbfc62 (inference.onnx)
 rec.onnx: PaddlePaddle/PP-OCRv6_small_rec_onnx, revision b8f84f0b80c529de40b4fbb3544b84fa7233a513 (inference.onnx)
 dict.txt: the character_dict of that revision's inference.yml, one character per line.
+PP-OCRv5 mobile, the reading models for other letters, also by PaddlePaddle, Apache-2.0, unmodified, from Hugging Face:
+korean.onnx: PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx, revision 5c6f574b8e2230adf4287b33e736d71b9fabd28e (inference.onnx)
+cyrillic.onnx: PaddlePaddle/cyrillic_PP-OCRv5_mobile_rec_onnx, revision 2cef88145434beb8afa9dd82d77d799eb1ad7b29 (inference.onnx)
+arabic.onnx: PaddlePaddle/arabic_PP-OCRv5_mobile_rec_onnx, revision 14aaedcd75825982689ecf5cd64ab33ee083215a (inference.onnx)
+korean.txt, cyrillic.txt, arabic.txt: the character_dict of each revision's inference.yml, one character per line.

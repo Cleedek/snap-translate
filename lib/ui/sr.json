@@ -219,5 +219,7 @@
  "Only your answer is sent, and only when you press Send.": "Шаље се само твој одговор, и то тек кад притиснеш \"Пошаљи\".",
  "Thank you, that helps a lot": "Хвала, то много помаже",
  "Enjoy Snap Translate.": "Уживај уз Snap Translate.",
- "(optional)": "(опционо)"
+ "(optional)": "(опционо)",
+ "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "Изгледа да овде има текста који Брзи не може да прочита. AI преводилац чита скоро сваки језик.",
+ "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "Брзи сада чита и корејски, руски, украјински, бугарски, српски, арапски и персијски."
 }

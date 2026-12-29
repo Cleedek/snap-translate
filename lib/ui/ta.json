@@ -219,5 +219,7 @@
   "Only your answer is sent, and only when you press Send.": "உங்கள் பதில் மட்டுமே அனுப்பப்படும், அதுவும் நீங்கள் \"அனுப்பு\" அழுத்தும்போது மட்டுமே.",
   "Thank you, that helps a lot": "நன்றி, இது மிகவும் உதவுகிறது",
   "Enjoy Snap Translate.": "Snap Translate ஐப் பயன்படுத்தி மகிழுங்கள்.",
-  "(optional)": "(விருப்பத்திற்குரியது)"
+  "(optional)": "(விருப்பத்திற்குரியது)",
+  "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "\"விரைவு\" படிக்க முடியாத உரை இங்கே இருப்பதாகத் தெரிகிறது. AI மொழிபெயர்ப்பான் கிட்டத்தட்ட எந்த மொழியையும் படிக்கும்.",
+  "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "\"விரைவு\" இப்போது கொரியன், ரஷ்யன், உக்ரைனியன், பல்கேரியன், செர்பியன், அரபு, பாரசீகம் ஆகியவற்றையும் படிக்கும்."
 }

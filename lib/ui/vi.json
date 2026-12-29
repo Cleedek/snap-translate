@@ -219,5 +219,7 @@
  "Only your answer is sent, and only when you press Send.": "Chỉ câu trả lời của bạn được gửi, và chỉ khi bạn nhấn \"Gửi\".",
  "Thank you, that helps a lot": "Cảm ơn bạn, điều này giúp mình rất nhiều",
  "Enjoy Snap Translate.": "Chúc bạn dùng Snap Translate vui vẻ.",
- "(optional)": "(không bắt buộc)"
+ "(optional)": "(không bắt buộc)",
+ "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "Có vẻ ở đây có chữ mà Nhanh không đọc được. Trình dịch AI đọc được hầu hết mọi ngôn ngữ.",
+ "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "Nhanh giờ đọc được cả tiếng Hàn, Nga, Ukraina, Bulgaria, Serbia, Ả Rập và Ba Tư."
 }

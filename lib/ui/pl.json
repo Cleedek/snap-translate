@@ -219,5 +219,7 @@
  "Only your answer is sent, and only when you press Send.": "Wysyłana jest tylko Twoja odpowiedź i tylko po naciśnięciu \"Wyślij\".",
  "Thank you, that helps a lot": "Dziękuję, to bardzo pomaga",
  "Enjoy Snap Translate.": "Miłego korzystania ze Snap Translate.",
- "(optional)": "(opcjonalnie)"
+ "(optional)": "(opcjonalnie)",
+ "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "Wygląda na to, że jest tu tekst, którego Szybki nie potrafi odczytać. Tłumacz AI czyta prawie każdy język.",
+ "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "Szybki czyta teraz także po koreańsku, rosyjsku, ukraińsku, bułgarsku, serbsku, arabsku i persku."
 }

@@ -219,5 +219,7 @@
   "Only your answer is sent, and only when you press Send.": "የሚላከው መልስዎ ብቻ ነው፣ እሱም \"ላክ\"ን ሲጫኑ ብቻ።",
   "Thank you, that helps a lot": "እናመሰግናለን፣ ይህ በጣም ይረዳል",
   "Enjoy Snap Translate.": "በSnap Translate ይደሰቱ።",
-  "(optional)": "(አማራጭ)"
+  "(optional)": "(አማራጭ)",
+  "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "እዚህ \"ፈጣን\" ማንበብ የማይችለው ጽሑፍ ያለ ይመስላል። የAI ተርጓሚ ሁሉንም ቋንቋዎች ማለት ይቻላል ያነባል።",
+  "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "\"ፈጣን\" አሁን ኮሪያኛ፣ ሩሲያኛ፣ ዩክሬንኛ፣ ቡልጋሪያኛ፣ ሰርቢያኛ፣ ዓረብኛ እና ፋርስኛም ያነባል።"
 }

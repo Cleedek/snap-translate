@@ -219,5 +219,7 @@
   "Only your answer is sent, and only when you press Send.": "మీ సమాధానం మాత్రమే పంపబడుతుంది, అదీ మీరు \"పంపండి\" నొక్కినప్పుడు మాత్రమే.",
   "Thank you, that helps a lot": "ధన్యవాదాలు, ఇది చాలా సహాయపడుతుంది",
   "Enjoy Snap Translate.": "Snap Translateను ఆస్వాదించండి.",
-  "(optional)": "(ఐచ్ఛికం)"
+  "(optional)": "(ఐచ్ఛికం)",
+  "There seems to be text here that Quick can’t read. An AI translator reads almost any language.": "\"క్విక్\" చదవలేని టెక్స్ట్ ఇక్కడ ఉన్నట్లుంది. AI అనువాద సర్వీస్ దాదాపు ఏ భాషనైనా చదువుతుంది.",
+  "Quick now also reads Korean, Russian, Ukrainian, Bulgarian, Serbian, Arabic and Persian.": "\"క్విక్\" ఇప్పుడు కొరియన్, రష్యన్, ఉక్రేనియన్, బల్గేరియన్, సెర్బియన్, అరబిక్, పర్షియన్ కూడా చదువుతుంది."
 }
