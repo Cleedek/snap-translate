@@ -56,7 +56,7 @@ Původně: připraveno pro první odeslání Snap Translate 1.1.0, až obchod po
 
 ## Store listing tab
 
-**Name:** Snap Translate (z `_locales`, v každém jazyce zvlášť)
+**Name:** Snap Translate: Translate Text in Images & Web Pages (od příští verze po 1.3.2; z `_locales` (`extName`), v každém jazyce zvlášť, limit 75 znaků)
 
 **Summary / short description:** z `_locales/<jazyk>/messages.json` (`extDescription`), obchod ho bere z balíčku. EN:
 Translate text in pictures right where it is, or the whole page in one go. Right-click a picture or drag over any part.
