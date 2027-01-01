@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "Snap Translate"
+    "message": "Snap Translate：翻译图片和网页中的文字"
   },
   "extDescription": {
     "message": "原地翻译图片中的文字，或一次翻译整个页面。右键点击图片，或拖动框选页面任意区域。"

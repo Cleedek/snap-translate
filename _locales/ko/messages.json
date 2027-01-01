@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "Snap Translate"
+    "message": "Snap Translate: 이미지와 웹페이지 속 텍스트 번역"
   },
   "extDescription": {
     "message": "이미지 속 텍스트를 그 자리에서, 페이지 전체는 한 번에 번역합니다. 이미지를 마우스 오른쪽 버튼으로 클릭하거나 원하는 부분을 드래그하세요."
